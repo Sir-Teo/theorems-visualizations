@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "3321d61915f8bad374b1e2112370699887254571",
-  "snapshotDigest": "f105c40a72edfc8b247bd1b47fb8c34edb31439377df07c1657755acb5eb1ae3",
+  "acceptedCommit": "adf1f46c008e846a56bea0679d4fd237f38bee35",
+  "snapshotDigest": "f4f77fd0c5a8b19e167a04911d45f66d4fbf9592b21172af3e775cfd36c5b98e",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -4820,6 +4820,15 @@
     "ml-8.1e",
     "ml-8.1f",
     "ml-8.2",
+    "ml-9.1",
+    "ml-9.1a",
+    "ml-9.1b",
+    "ml-9.1c",
+    "ml-9.2",
+    "ml-9.3",
+    "ml-9.3a",
+    "ml-9.3c",
+    "ml-9.3e",
     "music-1.1",
     "music-1.10",
     "music-1.11",
@@ -9394,12 +9403,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "b84ca3b8d851fedfe04c9adfe6cc4870c162cdf97e02499866817ca7477a247a",
+  "dataDigest": "d9758aead94fa3811807e0b74b0b1abad5343d4cba18caa504185108b14c9528",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of nt-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-nt7-content.json",
-    "evidenceSha256": "4031f472d0192c65e11a679897f48c2320832a141203267d5933ff535c814523",
-    "verificationPath": "docs/verification/wave-nt7.md"
+    "basis": "Source-backed author verification of ml-9; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-ml9-content.json",
+    "evidenceSha256": "61095ebe5e1489299ea68682fa0e2b124bc3d0fb15a89bf76a072c38fddb03e3",
+    "verificationPath": "docs/verification/wave-ml9.md"
   }
 }
