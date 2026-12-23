@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "3c3f9eeb2dbdeaacc8e44f6c3ea059d83f3861da",
-  "snapshotDigest": "751666eecf4d6bf0ff674c066c79cd1908ec99540e811e7fddc26144ba79aaea",
+  "acceptedCommit": "dd97d9addf2463579b031e6eeedfb5902f851488",
+  "snapshotDigest": "25b40504dfb25690966fc473fb3583e549c797d17695c574a59bde93200d8dd3",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -7836,6 +7836,12 @@
     "soc-6.6",
     "soc-6.7",
     "soc-6.8",
+    "soc-7.1",
+    "soc-7.2",
+    "soc-7.3",
+    "soc-7.4",
+    "soc-7.5",
+    "soc-7.6",
     "solid-1.1",
     "solid-1.10",
     "solid-1.11",
@@ -9138,12 +9144,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "5a9cf555d3e20e0e31b89f9e63ef88c9ccf8233d935e45703ea33efe5e14d199",
+  "dataDigest": "5a45995be2a712bc6ff612351e815aaa3418dd05f52b590b2027f139b317f00e",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of geog-9; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-geog9-content.json",
-    "evidenceSha256": "ef5b4a19a78133d051179e6430a29d4a7bcf49190723af431caf0bd3754df4d5",
-    "verificationPath": "docs/verification/wave-geog9.md"
+    "basis": "Source-backed author verification of soc-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-soc7-content.json",
+    "evidenceSha256": "d973a304d85c0f3bfa19c24b0ed17452160a79c387f74ee62ee2de9aca804c0b",
+    "verificationPath": "docs/verification/wave-soc7.md"
   }
 }
