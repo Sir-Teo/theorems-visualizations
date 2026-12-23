@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "fb00099507c84db94e23e74a5f2e6712710ea679",
-  "snapshotDigest": "6c0161646a16cab1f9f45040ae5a887abd7f3d828a35ba734592c9bde5daa4c5",
+  "acceptedCommit": "8379d2776f488aef6706291f6e29b2f5bbc9b915",
+  "snapshotDigest": "a479f01a0f6eeb80c80eb542a174552612d2bd973e32163154bd30fa2e921ad3",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -1374,6 +1374,19 @@
     "comb-6.7",
     "comb-6.8",
     "comb-6.9",
+    "comb-7.1",
+    "comb-7.10",
+    "comb-7.11",
+    "comb-7.12",
+    "comb-7.13",
+    "comb-7.2",
+    "comb-7.3",
+    "comb-7.4",
+    "comb-7.5",
+    "comb-7.6",
+    "comb-7.7",
+    "comb-7.8",
+    "comb-7.9",
     "cplx-1.1",
     "cplx-1.10",
     "cplx-1.11",
@@ -9412,12 +9425,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "2c73394ca7cab0385f1d884dff11d268eb1f3d2e7824f403bd03b8bb43422f94",
+  "dataDigest": "ae8f4fefaedf512fd8fadf70414c8ba02e1091a3f0f6815cdb5b9ad5ae88f186",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of epi-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-epi8-content.json",
-    "evidenceSha256": "aaa192c6cac30a8bfa139efe11c5f57ad979a5bbde459b3b79b2f2002c367ba1",
-    "verificationPath": "docs/verification/wave-epi8.md"
+    "basis": "Source-backed author verification of comb-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-comb7-content.json",
+    "evidenceSha256": "03d01bbf597c6d81eb76281ab4d213c2f00d599210423ddf6027303f5e4b48f1",
+    "verificationPath": "docs/verification/wave-comb7.md"
   }
 }
