@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "cd38ddd3b18cb8988980de9fa314a171cbba784b",
-  "snapshotDigest": "456cf59227e4f6c3bf401341cca4e71269eab16244640d070d1f88cfdef95f76",
+  "acceptedCommit": "3a1073abb827529e8954fb4b5d046e51d6203db7",
+  "snapshotDigest": "4982faaa4b5bd5a22f616082fe64b45931aa908c5486a18e6d03c77f08652b86",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -4760,6 +4760,22 @@
     "ml-6.7",
     "ml-6.8",
     "ml-6.9",
+    "ml-7.1",
+    "ml-7.2",
+    "ml-7.3",
+    "ml-7.3a",
+    "ml-7.4",
+    "ml-7.4a",
+    "ml-7.5",
+    "ml-7.5a",
+    "ml-7.5b",
+    "ml-7.6",
+    "ml-7.7",
+    "ml-7.7a",
+    "ml-7.7b",
+    "ml-7.8",
+    "ml-7.8a",
+    "ml-7.8b",
     "music-1.1",
     "music-1.10",
     "music-1.11",
@@ -9256,12 +9272,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "9eededfeec76b44515f4a99f5a9a993294ea3f499871400573fb6a874d10339e",
+  "dataDigest": "bb2318c09652f88005f1418d17639916c63eed6cef6399066d30166e319ba586",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of ling-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-ling8-content.json",
-    "evidenceSha256": "e46307e05b6af558f10c05fd612d421c79c21504b0b3728cfc2663b15350cc93",
-    "verificationPath": "docs/verification/wave-ling8.md"
+    "basis": "Source-backed author verification of ml-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-ml7-content.json",
+    "evidenceSha256": "0c479975fd33433f6dafc3d53c2086bb62b2ebc8e403fd622cc77993918e3b6f",
+    "verificationPath": "docs/verification/wave-ml7.md"
   }
 }
