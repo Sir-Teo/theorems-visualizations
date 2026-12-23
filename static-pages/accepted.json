@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "3a1073abb827529e8954fb4b5d046e51d6203db7",
-  "snapshotDigest": "4982faaa4b5bd5a22f616082fe64b45931aa908c5486a18e6d03c77f08652b86",
+  "acceptedCommit": "7752ee3ae8c90a75f5a1833fc8ea8dcbc8efaa63",
+  "snapshotDigest": "1164a4ca0968001418bd54e91414bcd7cd679281798e5eedaa338cc09a4d8d03",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -9272,12 +9272,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "bb2318c09652f88005f1418d17639916c63eed6cef6399066d30166e319ba586",
+  "dataDigest": "dee3a81a376b3b65cf7356ef7bfe9ff3040d466e99ace3a1ce5d13891272e226",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of ml-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-ml7-content.json",
-    "evidenceSha256": "0c479975fd33433f6dafc3d53c2086bb62b2ebc8e403fd622cc77993918e3b6f",
-    "verificationPath": "docs/verification/wave-ml7.md"
+    "basis": "Correction of info-4.3 from their sources; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-info4-kraft-content.json",
+    "evidenceSha256": "6e627eadbed764c26cc90e1b5745a0e928116ed3169948d8d802a77ce52c4a28",
+    "verificationPath": "docs/verification/wave-info4-kraft.md"
   }
 }

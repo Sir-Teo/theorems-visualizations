@@ -1,0 +1,205 @@
+{
+ "sourceCommit": "7752ee3ae8c90a75f5a1833fc8ea8dcbc8efaa63",
+ "addedIds": [],
+ "corrected": {
+  "info-4.3": {
+   "credit": {
+    "before": "L. G. Kraft, 1949 (MIT M.S. thesis; the converse and the extension to UD codes: McMillan, 1956)",
+    "after": "d40c1a254fff38057dc8e5ac83634e00c68339056236cae46bde59861c472221"
+   }
+  }
+ },
+ "bindings": {
+  "content/info/ch04.js": {
+   "before": "46d95c80d867f1f3caa9b3357e686d97182577f8447398529d7a97d8a8948aca",
+   "after": "234ec3857529624a62838a3d23c195e246f51db16199ad530f5c3b777e58c032",
+   "replacements": [
+    [
+     "      credit: 'L. G. Kraft, 1949 (MIT M.S. thesis: both directions for prefix codes, with an analysis Kraft credits to R. M. Redheffer); the extension to uniquely decodable codes: B. McMillan, 1956',",
+     "      credit: 'L. G. Kraft, 1949 (MIT M.S. thesis; the converse and the extension to UD codes: McMillan, 1956)',"
+    ]
+   ]
+  },
+  "static-pages/accepted.json": {
+   "before": "af7e405ce1d73de54117343b0694b26e3bdf7d40e99b65b6e90116988e1ba797",
+   "after": "40d76b163fd0c04b7c5fd383528328503646494a15c593d13001a431b118f653",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "3a1073abb827529e8954fb4b5d046e51d6203db7",
+     "after": "1f8063e8f165399813506c4082737b93ee242126ff19f0fc23dce6f7e4a0d5b5"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "4982faaa4b5bd5a22f616082fe64b45931aa908c5486a18e6d03c77f08652b86",
+     "after": "615bc89cb3e107c810d0c8d4502fd985dc3449c8542e23840b37ea850d4a9f5b"
+    },
+    {
+     "path": [
+      "dataDigest"
+     ],
+     "kind": "value",
+     "before": "bb2318c09652f88005f1418d17639916c63eed6cef6399066d30166e319ba586",
+     "after": "086beb222e918cd221a17e482e8829e5a5e8d94b8f9445ddfb660823dd917301"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "basis"
+     ],
+     "kind": "value",
+     "before": "Source-backed author verification of ml-7; no additional independent review claimed",
+     "after": "d6176de9165df204935986542e75e740a16bbfcae60e14484c6bbd07636060e6"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/integration/wave-ml7-content.json",
+     "after": "67afc100670544e293893a1cc8236602c15457132a06ebfeea9f15787ac6d762"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidenceSha256"
+     ],
+     "kind": "value",
+     "before": "0c479975fd33433f6dafc3d53c2086bb62b2ebc8e403fd622cc77993918e3b6f",
+     "after": "435dacdcfe04ae119435e268abd7be9c1cb4e83305d05954d00d69cbb33c657e"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "verificationPath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-ml7.md",
+     "after": "d1717ea5820b3a737b43d684ca7ad783d1b84908f21363460e9c6890b0822221"
+    }
+   ]
+  },
+  "docs/journeys/targets.json": {
+   "before": "58bdc042ff318a7420c7931329ea9f245a9882b1e6fca26773502218d8b300da",
+   "after": "cf65668a0367fd9a73502b546ab2e222882c06dc179fdaad0e0027e94bd4f6f5",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "3a1073abb827529e8954fb4b5d046e51d6203db7",
+     "after": "1f8063e8f165399813506c4082737b93ee242126ff19f0fc23dce6f7e4a0d5b5"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "4982faaa4b5bd5a22f616082fe64b45931aa908c5486a18e6d03c77f08652b86",
+     "after": "615bc89cb3e107c810d0c8d4502fd985dc3449c8542e23840b37ea850d4a9f5b"
+    }
+   ]
+  },
+  "docs/journeys/plans.json": {
+   "before": "440ac29609ba8d06496980ddfcac7a7411bdfbb993f9be48ded33b333dbe88be",
+   "after": "7a6eead9d9f5d0d217ff463aca764a857ff3484607a4b080e4852ecc3e92c23e",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "authorVerification",
+      "contentDigest"
+     ],
+     "kind": "value",
+     "before": "dd3d885952538576aee2c8e81dd39c0e7f3ecebd0be53e57302b19a41a3723ca",
+     "after": "f40350c1b453fc30b7b1d3032e6029401dd73ce80fbcbf10ab67887e0a5322ce"
+    },
+    {
+     "path": [
+      "authorVerification",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-ml7.md",
+     "after": "d1717ea5820b3a737b43d684ca7ad783d1b84908f21363460e9c6890b0822221"
+    }
+   ]
+  },
+  "curriculum/introductory.json": {
+   "before": "de6b9b8ab69a1b5597d9ee864f19dc68f042c0b3d2be43fd5e099299fae06003",
+   "after": "a2bebabc224e5df5718e7527bd7a707fd2839c698e4fc387eb24970870e86cbd",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "4982faaa4b5bd5a22f616082fe64b45931aa908c5486a18e6d03c77f08652b86",
+     "after": "615bc89cb3e107c810d0c8d4502fd985dc3449c8542e23840b37ea850d4a9f5b"
+    }
+   ]
+  },
+  "program/deeper-routes.json": {
+   "before": "957e85c2952613b221e4ace84a435454c7210bd14bae4c4c3be23a060202eacc",
+   "after": "196ea4e21a65b7c51c349cb02ae5893d6ed43d0510375798a71ba6084827c67a",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "4982faaa4b5bd5a22f616082fe64b45931aa908c5486a18e6d03c77f08652b86",
+     "after": "615bc89cb3e107c810d0c8d4502fd985dc3449c8542e23840b37ea850d4a9f5b"
+    },
+    {
+     "path": [
+      "introductorySha256"
+     ],
+     "kind": "value",
+     "before": "de6b9b8ab69a1b5597d9ee864f19dc68f042c0b3d2be43fd5e099299fae06003",
+     "after": "63e2ec51e477494a4dba412e3cd13889a392adadaf08500e40b4fb34e7bf013f"
+    }
+   ]
+  }
+ },
+ "data": {
+  "before": "bb2318c09652f88005f1418d17639916c63eed6cef6399066d30166e319ba586",
+  "after": "dee3a81a376b3b65cf7356ef7bfe9ff3040d466e99ace3a1ce5d13891272e226",
+  "files": {
+   "col/info.json": {
+    "before": "b4aa53083b7a1a562be397d8ca060737b37adda84b4415cb89ef428523fd6653",
+    "after": "9ca46f44411e608c1193ac84c332af852008338c857e34b7543e6d86c37ef4e9",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "info-4.3",
+       "credit"
+      ],
+      "kind": "value",
+      "before": "L. G. Kraft, 1949 (MIT M.S. thesis; the converse and the extension to UD codes: McMillan, 1956)",
+      "after": "d40c1a254fff38057dc8e5ac83634e00c68339056236cae46bde59861c472221"
+     }
+    ]
+   }
+  }
+ }
+}
