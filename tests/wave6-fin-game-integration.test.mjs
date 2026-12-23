@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {loadAll,ROOT} from '../scripts/lib.mjs';
+import {previousLoadAll as loadAll} from './wave6-bighist-pins.shared.mjs';import {ROOT} from '../scripts/lib.mjs';
 import {projectIdeas,selectFrozenIdeas,digest} from '../scripts/static-ideas.mjs';
 test('FIN7/GAME6 reading integration adds exactly21 frozen lessons and retains every earlier complete projection',async()=>{
  const old=JSON.parse(execFileSync('git',['show','b7f625b0bf2934385a4835e8c5f03b8f7370652d:static-pages/accepted.json'],{cwd:ROOT,encoding:'utf8'}));

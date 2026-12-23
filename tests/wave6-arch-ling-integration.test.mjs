@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
-import {ROOT} from '../scripts/lib.mjs';
+import {previousBytes} from './wave6-bighist-pins.shared.mjs';import {ROOT} from '../scripts/lib.mjs';
 import {historicalLoadAll as loadAll,historicalSnapshotBytes} from './wave6-phil-tech-pins.shared.mjs';
 import {projectIdeas,selectFrozenIdeas,digest} from '../scripts/static-ideas.mjs';
 import {historicalGeneratedDataDigest as generatedDataDigest} from './wave6-phil-tech-pins.shared.mjs';
@@ -20,7 +20,7 @@ test('ARCH/LING allfour ordered route arrays and their nonmetadata fields stay e
  const plans=read('docs/journeys/plans.json'),targets=read('docs/journeys/targets.json');assert.equal(plans.authorVerification.contentDigest,journeyAuthorDigest(plans,read('docs/journeys/sources.json'),targets));
 });
 test('ARCH/LING all7234other tracked files stay raw-byte-exact; three original sources reconstruct entirely',()=>{
- const p=read('docs/integration/wave6-arch-ling-preservation.json');assert.equal(p.pinnedFiles,7234);assert.equal(Object.keys(p.pins).length,7234);for(const[path,h]of Object.entries(p.pins))assert.equal(sha(fs.readFileSync(ROOT+'/'+path)),h,path);
+ const p=read('docs/integration/wave6-arch-ling-preservation.json');assert.equal(p.pinnedFiles,7234);assert.equal(Object.keys(p.pins).length,7234);for(const[path,h]of Object.entries(p.pins))assert.equal(sha(previousBytes(path)),h,path);
  for(const[path,before]of Object.entries(integrationBefore.adapterFiles)){const bytes=fs.readFileSync(ROOT+'/'+path);assert.equal(sha(restoreCurrentPinAdapter(path,bytes)),before.sha256);assert.equal(sha(execFileSync('git',['show',integrationBefore.sourceCommit+':'+path],{cwd:ROOT})),before.sha256);}
 });
 test('ARCH/LING the current and original39-entry guards return only their exact proved preimages',()=>{

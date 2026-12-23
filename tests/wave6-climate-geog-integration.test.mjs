@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {loadAll,ROOT} from '../scripts/lib.mjs';
+import {previousLoadAll as loadAll} from './wave6-bighist-pins.shared.mjs';import {ROOT} from '../scripts/lib.mjs';
 import {projectIdeas,selectFrozenIdeas,digest} from '../scripts/static-ideas.mjs';
 test('CLIMATE6/GEOG8 reading integration adds exactly seventeen frozen lessons and retains every earlier projection',async()=>{
  const old=JSON.parse(execFileSync('git',['show','a5c0d50be3dcd37fbb7dcac48ca1676db5f64417:static-pages/accepted.json'],{cwd:ROOT,encoding:'utf8'}));

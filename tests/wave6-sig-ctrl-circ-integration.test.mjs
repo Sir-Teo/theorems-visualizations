@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {loadAll,ROOT} from '../scripts/lib.mjs';
+import {previousLoadAll as loadAll} from './wave6-bighist-pins.shared.mjs';import {ROOT} from '../scripts/lib.mjs';
 import {projectIdeas,selectFrozenIdeas,digest} from '../scripts/static-ideas.mjs';
 test('SIG6/CTRL6/CIRC6 reading integration adds exactly thirty-four frozen lessons and retains every earlier projection',async()=>{
  const old=JSON.parse(execFileSync('git',['show','e29fb1079d2f3dcc617ff39a4fe896bc9900cd59:static-pages/accepted.json'],{cwd:ROOT,encoding:'utf8'}));

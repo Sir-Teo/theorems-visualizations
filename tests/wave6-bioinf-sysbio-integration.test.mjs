@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {loadAll,ROOT} from '../scripts/lib.mjs';
+import {previousLoadAll as loadAll} from './wave6-bighist-pins.shared.mjs';import {ROOT} from '../scripts/lib.mjs';
 import {projectIdeas,selectFrozenIdeas,digest} from '../scripts/static-ideas.mjs';
 test('BIOINF6/SYSBIO6 reading integration adds exactly seventeen frozen lessons and retains every earlier projection',async()=>{
  const old=JSON.parse(execFileSync('git',['show','6fa7d904674c29a28b72c8f766def96eaab7b95f:static-pages/accepted.json'],{cwd:ROOT,encoding:'utf8'}));

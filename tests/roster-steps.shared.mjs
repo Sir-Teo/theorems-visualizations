@@ -22,8 +22,19 @@ export function undo(value, edits) {
   }
   return holder.root;
 }
+/** A correction step changes finished lessons: `replacements` holds [now, before] passages of a source file, each found exactly once. */
+export function undoText(text, replacements) {
+  for (const [now, before] of replacements.toReversed()) { const at = text.indexOf(now); assert.ok(at >= 0 && text.indexOf(now, at + 1) < 0, 'passage found exactly once'); text = text.slice(0, at) + before + text.slice(at + now.length); }
+  return text;
+}
+/** The same for loaded lessons: `corrected` maps an id to its changed fields as { field: { before, after: hash } }. */
+export function undoLessons(items, corrected = {}) {
+  for (const id of Object.keys(corrected)) assert.ok(items.some((i) => i.id === id), 'corrected lesson exists: ' + id);
+  return items.map((i) => (Object.hasOwn(corrected, i.id) ? { ...i, ...Object.fromEntries(Object.entries(corrected[i.id]).map(([k, c]) => { assert.equal(sha(JSON.stringify(i[k])), c.after, `recorded ${k} of ${i.id}`); return [k, c.before]; })) } : i));
+}
 function original(name, bytes, row) {
   assert.equal(sha(bytes), row.after, 'recorded bytes after the step: ' + name);
+  if (row.replacements) { const text = undoText(String(bytes), row.replacements); assert.equal(sha(text), row.before, 'exact bytes before the step: ' + name); return Buffer.from(text); }
   const text = JSON.stringify(undo(JSON.parse(bytes), row.edits), null, row.indent) + row.end;
   assert.equal(sha(text), row.before, 'exact bytes before the step: ' + name); return Buffer.from(text);
 }
@@ -48,7 +59,7 @@ export function stateAt(name, { after = false } = {}) {
     assert.equal(hashes(was), t.data.before, 'complete generated tree before the step'); return was;
   }, files);
   const load = async () => {
-    const data = await loadAll(), roster = JSON.parse(bytes('static-pages/accepted.json')), later = undone.flatMap((t) => t.addedIds), gone = new Set(later);
+    const all = await loadAll(), data = { ...all, items: undone.reduce((items, t) => undoLessons(items, t.corrected), all.items) }, roster = JSON.parse(bytes('static-pages/accepted.json')), later = undone.flatMap((t) => t.addedIds), gone = new Set(later);
     assert.equal(digest(projectIdeas(data, roster.ids, roster.aliases)), roster.snapshotDigest, 'every lesson of this state is unchanged');
     assert.deepEqual(data.items.map((i) => i.id).sort(), [...roster.ids, ...later].sort());
     return { ...data, items: data.items.filter((i) => !gone.has(i.id)) };

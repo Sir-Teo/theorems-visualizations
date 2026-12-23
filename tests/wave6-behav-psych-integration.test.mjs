@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {loadAll,ROOT} from '../scripts/lib.mjs';
+import {previousLoadAll as loadAll} from './wave6-bighist-pins.shared.mjs';import {ROOT} from '../scripts/lib.mjs';
 import {projectIdeas,selectFrozenIdeas,digest} from '../scripts/static-ideas.mjs';
 test('BEHAV7/PSYCH6 reading integration adds exactly25 frozen lessons and retains every earlier complete projection',async()=>{
  const old=JSON.parse(execFileSync('git',['show','019944fb3335f86d3501348cbf819fcecb1e7d22:static-pages/accepted.json'],{cwd:ROOT,encoding:'utf8'}));

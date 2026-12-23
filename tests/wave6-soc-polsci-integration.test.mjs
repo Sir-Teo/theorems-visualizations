@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {loadAll,ROOT} from '../scripts/lib.mjs';
+import {previousLoadAll as loadAll} from './wave6-bighist-pins.shared.mjs';import {ROOT} from '../scripts/lib.mjs';
 import {projectIdeas,selectFrozenIdeas,digest} from '../scripts/static-ideas.mjs';
 test('SOC6/POLSCI7 reading integration adds exactly19 frozen lessons and retains every earlier complete projection',async()=>{
  const old=JSON.parse(execFileSync('git',['show','32b07974eb5c7cb9840459250c5c6d4febbaab0a:static-pages/accepted.json'],{cwd:ROOT,encoding:'utf8'}));

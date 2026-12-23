@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {loadAll,ROOT} from '../scripts/lib.mjs';
+import {previousLoadAll as loadAll} from './wave6-bighist-pins.shared.mjs';import {ROOT} from '../scripts/lib.mjs';
 import {projectIdeas,selectFrozenIdeas,digest} from '../scripts/static-ideas.mjs';
 test('ECOL6/NEURO6 reading integration adds exactly thirty-one frozen lessons and retains every earlier projection',async()=>{
  const old=JSON.parse(execFileSync('git',['show','64ec149cdaf44195de90507a9698b391bcd9bc84:static-pages/accepted.json'],{cwd:ROOT,encoding:'utf8'}));

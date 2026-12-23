@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
-import {loadAll,ROOT} from '../scripts/lib.mjs';
+import {previousLoadAll as loadAll} from './wave6-bighist-pins.shared.mjs';import {ROOT} from '../scripts/lib.mjs';
 import {projectIdeas,selectFrozenIdeas,digest} from '../scripts/static-ideas.mjs';
 test('MICRO12/MACRO6 reading integration adds exactly23 frozen lessons and retains every earlier complete projection',async()=>{
  const old=JSON.parse(execFileSync('git',['show','ff692f721d8d6930c7ee1cd4938b85ea06249067:static-pages/accepted.json'],{cwd:ROOT,encoding:'utf8'}));
