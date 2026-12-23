@@ -1,0 +1,26 @@
+{
+  "checkedOn": "2026-12-23",
+  "sourceCommit": "3c3f9eeb2dbdeaacc8e44f6c3ea059d83f3861da",
+  "baseManifestSha256": "e702d8738e301b29c9be61f9126218dcd04a4a7ec8fe48f9848244bbe3d4701d",
+  "retainedIdeas": 8817,
+  "addedIdeas": 11,
+  "mergedIdeas": 8828,
+  "addedIds": [
+    "geog-9.1",
+    "geog-9.2",
+    "geog-9.3",
+    "geog-9.4",
+    "geog-9.5",
+    "geog-9.6",
+    "geog-9.7",
+    "geog-9.8",
+    "geog-9.9",
+    "geog-9.10",
+    "geog-9.11"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "751666eecf4d6bf0ff674c066c79cd1908ec99540e811e7fddc26144ba79aaea",
+  "dataDigest": "5a9cf555d3e20e0e31b89f9e63ef88c9ccf8233d935e45703ea33efe5e14d199",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "4c4e3a4d21f5e985f74a22afa210eeb0599f6ec1",
-  "snapshotDigest": "b8aef1dabf3acab1d000f7b67c5a942e4821aa3ff9301153fb1621c0a6256e86",
+  "acceptedCommit": "3c3f9eeb2dbdeaacc8e44f6c3ea059d83f3861da",
+  "snapshotDigest": "751666eecf4d6bf0ff674c066c79cd1908ec99540e811e7fddc26144ba79aaea",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -2853,6 +2853,17 @@
     "geog-8.6",
     "geog-8.7",
     "geog-8.8",
+    "geog-9.1",
+    "geog-9.10",
+    "geog-9.11",
+    "geog-9.2",
+    "geog-9.3",
+    "geog-9.4",
+    "geog-9.5",
+    "geog-9.6",
+    "geog-9.7",
+    "geog-9.8",
+    "geog-9.9",
     "geol-1.1",
     "geol-1.10",
     "geol-1.2",
@@ -9127,12 +9138,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "bb2321c77f7447bd6de9d73bb088e8198dafea499de1e665baff6fdbb7f1bcb9",
+  "dataDigest": "5a9cf555d3e20e0e31b89f9e63ef88c9ccf8233d935e45703ea33efe5e14d199",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of climate-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-climate8-content.json",
-    "evidenceSha256": "29104df03789dda069f7629678504ad85b7598f45f854af4b960512d9ac556bb",
-    "verificationPath": "docs/verification/wave-climate8.md"
+    "basis": "Source-backed author verification of geog-9; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-geog9-content.json",
+    "evidenceSha256": "ef5b4a19a78133d051179e6430a29d4a7bcf49190723af431caf0bd3754df4d5",
+    "verificationPath": "docs/verification/wave-geog9.md"
   }
 }
