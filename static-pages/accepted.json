@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "e0749971035d53dda97b7c9d5c31255b0c67042b",
-  "snapshotDigest": "dff6a6ba9fa4a0e515aaae17a63f89842fbfadd2dc1de9fd7b8d0a37f56623b3",
+  "acceptedCommit": "a344a83ae2a6ebc5f693adf049f973decad2c4fb",
+  "snapshotDigest": "2692d60031edfedd9e6efe8ab14ab6bf478d0bc425be44a8e2674812974b389e",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -8103,6 +8103,17 @@
     "solid-6.7",
     "solid-6.8",
     "solid-6.9",
+    "solid-7.1",
+    "solid-7.10",
+    "solid-7.11",
+    "solid-7.2",
+    "solid-7.3",
+    "solid-7.4",
+    "solid-7.5",
+    "solid-7.6",
+    "solid-7.7",
+    "solid-7.8",
+    "solid-7.9",
     "stat-1.1",
     "stat-1.10",
     "stat-1.11",
@@ -9369,12 +9380,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "fde09bbc8b7f9a228e13f89124f5ccbfadd4a65b8a7f5ce49eab91c8e251d8e9",
+  "dataDigest": "619b2c5ae15ebc3e311b51f06b95291e5cd282337f37ed8937eaf924a4f46460",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of stoch-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-stoch7-content.json",
-    "evidenceSha256": "83510be3e4cb60e31dbabcf8dc4de12846ea69151016a10316d2f3da62ad662c",
-    "verificationPath": "docs/verification/wave-stoch7.md"
+    "basis": "Source-backed author verification of solid-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-solid7-content.json",
+    "evidenceSha256": "356c151946495d180298af3d9a321122cf10366d06939e51dbd6bb02903edc50",
+    "verificationPath": "docs/verification/wave-solid7.md"
   }
 }
