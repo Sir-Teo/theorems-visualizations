@@ -1,6 +1,6 @@
 # TOC7: Turing machines
 
-Twelve lessons with interactive views, 33 modes. Lessons 7.13 and 7.14, on papers of Turing and Church, already existed and are unchanged. Written and checked by their authors, then reviewed by separate read-only agents. **No independent human acceptance is claimed.**
+Twelve lessons with interactive views, 33 modes. Lessons 7.13 and 7.14, on papers of Turing and von Neumann, already existed and are unchanged. Written and checked by their authors, then reviewed by separate read-only agents. **No independent human acceptance is claimed.**
 
 ## Data shipped, with licences
 
@@ -67,4 +67,4 @@ Three reviewers and a source checker raised 32 findings, and a look at all pictu
 
 ## Limits
 
-That 92 machines of 7.3 never halt rests on the published computer-checked proof, not on our runs. The open question about deterministic and nondeterministic linear space is stated after the introduction of a preprint that itself claims to settle it; that claim was not checked. The equivalence of a queue machine rests on an encyclopedia article and our own tested machine. Post 1936, 1944 and 1947, Rado 1962, Lin 1963, Brady 1983, Hennie 1965, Hennie and Stearns 1966, Chomsky 1959 and Kuroda 1964 were not read in the original.
+That 92 machines of 7.3 never halt rests on the published computer-checked proof, not on our runs. The open question about deterministic and nondeterministic linear space is stated after the introduction of a preprint that itself claims to settle it; that claim was not checked. The equivalence of a queue machine rests on an encyclopedia article and our own tested machine. Post 1936, 1944 and 1947, Rado 1962, Lin 1963, Brady 1983, Hennie 1965, Hennie and Stearns 1966 and Kuroda 1964 were not read in the original.
