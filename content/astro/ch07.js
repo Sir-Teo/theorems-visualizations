@@ -5,7 +5,7 @@ const NOTES = 'https://arxiv.org/pdf/1511.03457';
 
 export default {
   collection: 'astro', chapter: 7,
-  title: 'Birth and life of stars',
+  title: 'Star formation and stellar evolution',
   summary: String.raw`A cold cloud of gas falls together where its own gravity beats its pressure. The fall sets clocks, breaks the cloud into pieces and spins what is left into a disk. A young star then shrinks, settles down to burn hydrogen, and leaves that calm life at a time set mostly by its mass. Several steps are still open questions, and the lessons say which: why stars have the masses they have, why clouds make them so slowly, and how the gas gets rid of its spin.`,
   items: [
     {
