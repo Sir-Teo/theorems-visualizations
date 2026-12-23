@@ -380,8 +380,8 @@
     "scope": "local-preview",
     "author": "atlas-editor",
     "checkedOn": "2026-12-23",
-    "contentDigest": "0780103b0bb4611c80f4b04ae6749ac9128a0da6fd94a9820f02682d9ac81c1b",
+    "contentDigest": "02a7f07a0c52270c6413bc4f26a3b8877d4ae7efe0e302bbb4f602c815ac9187",
     "artifactDigest": "ff19c4a9828fd3b260c199c4963c1f85265be51d9cf59bd0c7e9e94aadd9f56e",
-    "evidencePath": "docs/verification/wave-climate8-paper.md"
+    "evidencePath": "docs/verification/wave-climate8.md"
   }
 }
