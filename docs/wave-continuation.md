@@ -30,7 +30,11 @@
 - **PSYCH7, motion and multisensory perception, is written, reviewed and integrated** (10 lessons; roster 8,886 entries, 76 aliases). Evidence: [report](verification/wave-psych7.md) and [receipt](integration/wave-psych7-content.json).
 - **ASTRO7, star formation and stellar evolution, is written, reviewed and integrated** (13 lessons; roster 8,899 entries, 76 aliases). Evidence: [report](verification/wave-astro7.md) and [receipt](integration/wave-astro7-content.json). Full suite over these six chapters: 6,050 of 6,050. Smoke test: 272 routes in each theme, 0 errors.
 - EPI 7.10 was corrected a second time ([report](verification/wave-epi7-paper2.md)).
-- In progress next: GEOL7 (seismic waves, 10 lessons) and PHYSIO7 (the kidney, 12), being written. In research: LING8 (language change, 16) and AERO7 (propulsion, 9).
+- **GEOL7, seismic waves and the inside of the Earth, is written, reviewed and integrated** (10 lessons; roster 8,909 entries, 76 aliases). Evidence: [report](verification/wave-geol7.md) and [receipt](integration/wave-geol7-content.json).
+- **PHYSIO7, the kidney, is written, reviewed and integrated** (12 lessons; roster 8,921 entries, 76 aliases). Evidence: [report](verification/wave-physio7.md) and [receipt](integration/wave-physio7-content.json).
+- **AERO7, propulsion, is written, reviewed and integrated** (9 lessons; roster 8,930 entries, 76 aliases). Evidence: [report](verification/wave-aero7.md) and [receipt](integration/wave-aero7-content.json).
+- **LING8, how languages change, is written, reviewed and integrated** (16 lessons; roster 8,946 entries, 76 aliases). Evidence: [report](verification/wave-ling8.md) and [receipt](integration/wave-ling8-content.json). Full suite over these four chapters: 6,222 of 6,222. Smoke test: 272 routes in each theme, 0 errors.
+- In progress next: ML7 (nonuniform learnability, 16 lessons), TOC7 (Turing machines, 12) and EM7 (magnetostatics, 20), written and in review. Researched: STOCH7 (Markov chain Monte Carlo, 11), SIG7 (sampling, 17) and REL7 (curved spacetime, 13).
 - Work is on branch `claude/serene-shannon-1r8xw0`. No pull request was opened.
 
 The notes below are older; this section replaces their status lines. Source stops and quality rules below still apply.
