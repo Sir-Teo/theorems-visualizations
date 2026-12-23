@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "d41bcc01dd33ddfee0b141eb2c22b49949129732",
-  "snapshotDigest": "0cd4e81f4749b0dad986a3cf541014e0a67c00544267ff65076161f47ffef58a",
+  "acceptedCommit": "79453e304143692ea48d7c27d0db7f823043fd3c",
+  "snapshotDigest": "f15440502438bcda51f736125689b51fd0e0a84c4537f009debc409b86ec2005",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -8990,6 +8990,23 @@
     "top-6.7",
     "top-6.8",
     "top-6.9",
+    "top-7.1",
+    "top-7.10",
+    "top-7.11",
+    "top-7.12",
+    "top-7.13",
+    "top-7.14",
+    "top-7.15",
+    "top-7.16",
+    "top-7.17",
+    "top-7.2",
+    "top-7.3",
+    "top-7.4",
+    "top-7.5",
+    "top-7.6",
+    "top-7.7",
+    "top-7.8",
+    "top-7.9",
     "vcalc-1.1",
     "vcalc-1.11",
     "vcalc-1.2",
@@ -9506,12 +9523,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "96c4a877f23d7175e42523986312f427a0fd7813a540b513ef9365bbfc2f9cde",
+  "dataDigest": "2db74e92d9978e76a407e68b7f956f2926d41b23b9dec2dd0fd18e76b3806ab1",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of ml-10; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-ml10-content.json",
-    "evidenceSha256": "fa2f8e471660e81c84e81cddac98d24cc8cfb54813788723c5189002102ffda4",
-    "verificationPath": "docs/verification/wave-ml10.md"
+    "basis": "Source-backed author verification of top-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-top7-content.json",
+    "evidenceSha256": "acbd7442b32f616558eddf9ab65209e7d99b54e11e56f89d34abcfa293b64f1d",
+    "verificationPath": "docs/verification/wave-top7.md"
   }
 }
