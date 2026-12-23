@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "3be28d049fc4a98d5a124449723c1957c4cc69f6",
-  "snapshotDigest": "cdefb3a33325ed075ea8bb356292e82e0770cc3dc8cab18eb3479f260209b170",
+  "acceptedCommit": "ebc2749c3a7425c90115890be2912666505cc41f",
+  "snapshotDigest": "50a30e827976f013d776eacbc104cd8a17be7cdb90de190f53b2fc40b1def4be",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -9157,8 +9157,8 @@
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
     "basis": "Correction of epi-7.10 from their sources; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-epi7-paper-content.json",
-    "evidenceSha256": "e031abaab052572c5e24a4bf80ce6a528c1e8e7547140fd9feca7d0466806969",
-    "verificationPath": "docs/verification/wave-epi7-paper.md"
+    "evidencePath": "docs/integration/wave-epi7-paper2-content.json",
+    "evidenceSha256": "93bc92d4c5461a308d5dee541890a118b29b28eae025d2ce39cde79f51d8005d",
+    "verificationPath": "docs/verification/wave-epi7-paper2.md"
   }
 }

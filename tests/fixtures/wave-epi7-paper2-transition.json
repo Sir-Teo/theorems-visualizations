@@ -1,0 +1,170 @@
+{
+ "sourceCommit": "ebc2749c3a7425c90115890be2912666505cc41f",
+ "addedIds": [],
+ "corrected": {
+  "epi-7.10": {
+   "idea": {
+    "before": "Statisticians had long warned that $p < 0.05$ is not the probability that a hypothesis is true (the base-rate logic of screening tests, epi-2.2, and the false positive report probability of Wacholder et al. 2004). Ioannidis put it in the form of a 2×2 table of probed relationships, added bias and multiple teams, and listed six corollaries: findings are less likely true in fields with smaller studies, smaller effects, more tested relationships, more flexible designs and analyses, more financial interest, and hotter competition. The essay, one of the most read papers ever published, became the manifesto of meta-research (epi-7.8), and the large replication projects that followed found replication rates of roughly 10–60% depending on the field. Such a rate is not the PPV itself: a true finding can fail to replicate, and a false one can succeed. The model is disputed. Goodman and Greenland (2007) agree that false claims are common, but call the proof partly circular: it counts only whether $p \\le 0.05$, not how small $p$ is, and its bias term weakens all evidence so much that only designs given even prior odds or better come out above ½. They also reject the claim about \"hot\" fields. Ioannidis (2007) replied that $\\alpha$ can be set to any value, that PPV often stays below ½ without any bias, and that real bias must be modelled, not ignored. Jager and Leek (2014) estimated from the p-values in the abstracts of five leading medical journals that about 14% of the significant results there were false, a figure that rests on assumptions of its own.",
+    "after": "a573a37d946fb2459f6b58c6547f4f132ea5d40f1b740291b5f2524409286695"
+   }
+  }
+ },
+ "bindings": {
+  "content/epi/ch07-papers.js": {
+   "before": "64245a7ddc0ef393cc3ccb249868c071e478beb04684f094519eddabfddba5b5",
+   "after": "e4581280be1bbe4447a61cb89a15bca759201bfeda975308dbf8be1ba687c3f9",
+   "replacements": [
+    [
+     "      idea: String.raw`Statisticians had long warned that $p < 0.05$ is not the probability that a hypothesis is true (the base-rate logic of screening tests, epi-2.2, and the false positive report probability of Wacholder et al. 2004). Ioannidis put it in the form of a 2×2 table of probed relationships, added bias and multiple teams, and listed six corollaries: findings are less likely true in fields with smaller studies, smaller effects, more tested relationships, more flexible designs and analyses, more financial interest, and hotter competition. The essay, one of the most read papers ever published, became the manifesto of meta-research (epi-7.8), and the large replication projects that followed found replication rates of roughly 10–60% depending on the field. Such a rate is not the PPV itself: a true finding can fail to replicate, and a false one can succeed. The model is disputed. Goodman and Greenland (2007) agree that false claims are common, but call the proof partly circular: it counts only whether $p \\le 0.05$, not how small $p$ is, and its bias term weakens all evidence so much that, in Ioannidis’s own examples, only designs given even prior odds or better reach ½. They also reject the claim about \"hot\" fields. Ioannidis (2007) replied that $\\alpha$ can be set to any value, that PPV often stays below ½ without any bias, and that real bias must be modelled, not ignored. Jager and Leek (2014) estimated from the p-values in the abstracts of five leading medical journals that about 14% of the significant results there were false, a figure that rests on assumptions of its own.`,",
+     "      idea: String.raw`Statisticians had long warned that $p < 0.05$ is not the probability that a hypothesis is true (the base-rate logic of screening tests, epi-2.2, and the false positive report probability of Wacholder et al. 2004). Ioannidis put it in the form of a 2×2 table of probed relationships, added bias and multiple teams, and listed six corollaries: findings are less likely true in fields with smaller studies, smaller effects, more tested relationships, more flexible designs and analyses, more financial interest, and hotter competition. The essay, one of the most read papers ever published, became the manifesto of meta-research (epi-7.8), and the large replication projects that followed found replication rates of roughly 10–60% depending on the field. Such a rate is not the PPV itself: a true finding can fail to replicate, and a false one can succeed. The model is disputed. Goodman and Greenland (2007) agree that false claims are common, but call the proof partly circular: it counts only whether $p \\le 0.05$, not how small $p$ is, and its bias term weakens all evidence so much that only designs given even prior odds or better come out above ½. They also reject the claim about \"hot\" fields. Ioannidis (2007) replied that $\\alpha$ can be set to any value, that PPV often stays below ½ without any bias, and that real bias must be modelled, not ignored. Jager and Leek (2014) estimated from the p-values in the abstracts of five leading medical journals that about 14% of the significant results there were false, a figure that rests on assumptions of its own.`,"
+    ]
+   ]
+  },
+  "static-pages/accepted.json": {
+   "before": "b40f2a5eebf498b526f87905808fd939c4d680cf7e0ba5378e8135624ace91a3",
+   "after": "cfe2f384317d6c652eccea2cd55b2c821addce33fa5039454669a1f91966ad20",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "3be28d049fc4a98d5a124449723c1957c4cc69f6",
+     "after": "4f2cb721bdad819ca077a96449107362db03cd4e6b0a7a8ec89e528cdf3a44df"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "cdefb3a33325ed075ea8bb356292e82e0770cc3dc8cab18eb3479f260209b170",
+     "after": "7d556a11478a502b826499b96c5a4f147d4f49aad1ef93b7b0877e9c585bc447"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/integration/wave-epi7-paper-content.json",
+     "after": "84aa81144134d29a37183eb78cf793349e0dc2018f7f5bb634b6bafacd9e5b19"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidenceSha256"
+     ],
+     "kind": "value",
+     "before": "e031abaab052572c5e24a4bf80ce6a528c1e8e7547140fd9feca7d0466806969",
+     "after": "e5777b2e650c77e483481c0fd8b13f8c5ea5c47cc2c860c65067ad60c1edf4b5"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "verificationPath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-epi7-paper.md",
+     "after": "88f2d8add9e7226a30c7c38bb9b6e8cad93b06460a1399b41e2727c7adf1878d"
+    }
+   ]
+  },
+  "docs/journeys/targets.json": {
+   "before": "5318ffbe3f2934120d3f3ce709818b04f93cb1f00401799482020f433257f34f",
+   "after": "be23fdfa8ed4e95587a60965aa45a26ef81096fafef9b328b42be3359144652e",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "3be28d049fc4a98d5a124449723c1957c4cc69f6",
+     "after": "4f2cb721bdad819ca077a96449107362db03cd4e6b0a7a8ec89e528cdf3a44df"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "cdefb3a33325ed075ea8bb356292e82e0770cc3dc8cab18eb3479f260209b170",
+     "after": "7d556a11478a502b826499b96c5a4f147d4f49aad1ef93b7b0877e9c585bc447"
+    }
+   ]
+  },
+  "docs/journeys/plans.json": {
+   "before": "e1c25e9f8eeade311cca5d9e4a08e8091e0efacd76fa564d3e04ea73ce34a213",
+   "after": "776ec54f7675ca48f9cf6052b508834beaaf44fc57fd46dda7d236224e17e8d4",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "authorVerification",
+      "contentDigest"
+     ],
+     "kind": "value",
+     "before": "5c3e5ff94f20df4d94bd816488b0c3d8f1bd42f778667b69a3930d075604995d",
+     "after": "2988b067f013e08ea30427acdddf01cee546e44779a14b0b2dd4165e27f5f0e6"
+    },
+    {
+     "path": [
+      "authorVerification",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-epi7-paper.md",
+     "after": "88f2d8add9e7226a30c7c38bb9b6e8cad93b06460a1399b41e2727c7adf1878d"
+    }
+   ]
+  },
+  "curriculum/introductory.json": {
+   "before": "4f3a1b3a2679a7f271299c2e3969907d10164ab5dd9132dfeed95d8c0df88cac",
+   "after": "ed9dc854904540c81202da89379eccbd85c6c1f71b9f1e6283fbb24c70bbc8c5",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "cdefb3a33325ed075ea8bb356292e82e0770cc3dc8cab18eb3479f260209b170",
+     "after": "7d556a11478a502b826499b96c5a4f147d4f49aad1ef93b7b0877e9c585bc447"
+    }
+   ]
+  },
+  "program/deeper-routes.json": {
+   "before": "adffeca529bee839ee24ef736b025434273e5e9f57a3c71375f3fb5d273a0f0a",
+   "after": "24893d824dc23fbbe301d29ec84299e2a8f1242595a586f34d0d65ac6c9ef1d6",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "cdefb3a33325ed075ea8bb356292e82e0770cc3dc8cab18eb3479f260209b170",
+     "after": "7d556a11478a502b826499b96c5a4f147d4f49aad1ef93b7b0877e9c585bc447"
+    },
+    {
+     "path": [
+      "introductorySha256"
+     ],
+     "kind": "value",
+     "before": "4f3a1b3a2679a7f271299c2e3969907d10164ab5dd9132dfeed95d8c0df88cac",
+     "after": "ac7a928e6cea1f2b091ec055afc2b12d97e6101c33120914e508d0b6cdf40378"
+    }
+   ]
+  }
+ },
+ "data": {
+  "before": "8deb2e5f8629fda57226a18efa971b5d188dc3e443eb062ff679e7d6257d8748",
+  "after": "8deb2e5f8629fda57226a18efa971b5d188dc3e443eb062ff679e7d6257d8748",
+  "files": {}
+ }
+}
