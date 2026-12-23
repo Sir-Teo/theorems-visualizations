@@ -1,0 +1,23 @@
+{
+  "checkedOn": "2026-12-23",
+  "sourceCommit": "db5f64526f2f3d2c2f9543a944c3a15489fc2074",
+  "baseManifestSha256": "8c529c79abd7060da94137ce72a7679e1faa694684957c03f030f72ab67bb5cc",
+  "retainedIdeas": 9141,
+  "addedIdeas": 8,
+  "mergedIdeas": 9149,
+  "addedIds": [
+    "crypto-7.2",
+    "crypto-7.6",
+    "crypto-7.7",
+    "crypto-7.8",
+    "crypto-7.9",
+    "crypto-7.10",
+    "crypto-7.12",
+    "crypto-7.13"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "1573a062f2c45cdf5976010c9148bba0dae56149afe689fa4e0049e54d75abb8",
+  "dataDigest": "21c96ff7d14148d433942ef042333fcf1e70cb18bd0c92335f63f0b0d43a368f",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}

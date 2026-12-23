@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "8298732981366d69d9e119e0bbe4c34f6a9f842b",
-  "snapshotDigest": "a53d095dfeb890de30a8dd6e0688ab8a20df638b76a5aa36546664fe63bdcec6",
+  "acceptedCommit": "db5f64526f2f3d2c2f9543a944c3a15489fc2074",
+  "snapshotDigest": "1573a062f2c45cdf5976010c9148bba0dae56149afe689fa4e0049e54d75abb8",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -1541,6 +1541,14 @@
     "crypto-6.7",
     "crypto-6.8",
     "crypto-6.9",
+    "crypto-7.10",
+    "crypto-7.12",
+    "crypto-7.13",
+    "crypto-7.2",
+    "crypto-7.6",
+    "crypto-7.7",
+    "crypto-7.8",
+    "crypto-7.9",
     "ctrl-1.1",
     "ctrl-1.10",
     "ctrl-1.11",
@@ -9451,12 +9459,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "b3bfa517d7b1fc045de8e9d61b0f8827c5e241bc5d1a0a4d2e8415847d81118a",
+  "dataDigest": "21c96ff7d14148d433942ef042333fcf1e70cb18bd0c92335f63f0b0d43a368f",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of psych-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-psych8-content.json",
-    "evidenceSha256": "e2d8f60d8bc0e3849718a74bb787ec1b2c80197bc3be3a3efb942fd5ade87829",
-    "verificationPath": "docs/verification/wave-psych8.md"
+    "basis": "Source-backed author verification of crypto-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-crypto7-content.json",
+    "evidenceSha256": "af9d7ab543099ed31d570a3e64d3f3984f0be0d98a58eb7d12858414c724f9bf",
+    "verificationPath": "docs/verification/wave-crypto7.md"
   }
 }
