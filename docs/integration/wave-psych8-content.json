@@ -1,0 +1,29 @@
+{
+  "checkedOn": "2026-12-23",
+  "sourceCommit": "8298732981366d69d9e119e0bbe4c34f6a9f842b",
+  "baseManifestSha256": "5dac7af7dbc80008a2525ab142fe1a1cf9165ff82c162c46af4696b40088380f",
+  "retainedIdeas": 9127,
+  "addedIdeas": 14,
+  "mergedIdeas": 9141,
+  "addedIds": [
+    "psych-8.1",
+    "psych-8.2",
+    "psych-8.3",
+    "psych-8.4",
+    "psych-8.5",
+    "psych-8.6",
+    "psych-8.7",
+    "psych-8.8",
+    "psych-8.9",
+    "psych-8.10",
+    "psych-8.11",
+    "psych-8.12",
+    "psych-8.13",
+    "psych-8.14"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "a53d095dfeb890de30a8dd6e0688ab8a20df638b76a5aa36546664fe63bdcec6",
+  "dataDigest": "b3bfa517d7b1fc045de8e9d61b0f8827c5e241bc5d1a0a4d2e8415847d81118a",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}
