@@ -1,0 +1,26 @@
+{
+  "checkedOn": "2026-12-23",
+  "sourceCommit": "e0749971035d53dda97b7c9d5c31255b0c67042b",
+  "baseManifestSha256": "1df29cbd34f72863d0cc9902d5f2e4c9fea84504f7d49f0f4453452d4af77f2e",
+  "retainedIdeas": 9048,
+  "addedIdeas": 11,
+  "mergedIdeas": 9059,
+  "addedIds": [
+    "stoch-7.1",
+    "stoch-7.2",
+    "stoch-7.3",
+    "stoch-7.4",
+    "stoch-7.5",
+    "stoch-7.6",
+    "stoch-7.7",
+    "stoch-7.8",
+    "stoch-7.9",
+    "stoch-7.10",
+    "stoch-7.11"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "dff6a6ba9fa4a0e515aaae17a63f89842fbfadd2dc1de9fd7b8d0a37f56623b3",
+  "dataDigest": "fde09bbc8b7f9a228e13f89124f5ccbfadd4a65b8a7f5ce49eab91c8e251d8e9",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}
