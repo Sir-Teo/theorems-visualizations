@@ -1,0 +1,24 @@
+{
+  "checkedOn": "2026-12-23",
+  "sourceCommit": "644a80cbdbd0e9055bbd430d381983fa6b64d24a",
+  "baseManifestSha256": "37696c223214ff24310d0bd26f0d75027ff6a6986023c4ccaae1ba68a0d27781",
+  "retainedIdeas": 8921,
+  "addedIdeas": 9,
+  "mergedIdeas": 8930,
+  "addedIds": [
+    "aero-7.1",
+    "aero-7.2",
+    "aero-7.3",
+    "aero-7.4",
+    "aero-7.5",
+    "aero-7.6",
+    "aero-7.7",
+    "aero-7.8",
+    "aero-7.9"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "ab76eb6544dd9001d63ef47330a26c4a0e7417a06964cb32d4d844a83e9fb82c",
+  "dataDigest": "940fe880da11ecb4d960db29014f56e58de36701c53d453f177151fee181b1ac",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}

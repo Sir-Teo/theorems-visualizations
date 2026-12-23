@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "6436e5f2eca3dc3fe4b8074c91081ed8c8a7da31",
-  "snapshotDigest": "0acb4abc0326b9b0818a45389be3db8cee8507d14e05377cc117906083857775",
+  "acceptedCommit": "644a80cbdbd0e9055bbd430d381983fa6b64d24a",
+  "snapshotDigest": "ab76eb6544dd9001d63ef47330a26c4a0e7417a06964cb32d4d844a83e9fb82c",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -53,6 +53,15 @@
     "aero-6.7",
     "aero-6.8",
     "aero-6.9",
+    "aero-7.1",
+    "aero-7.2",
+    "aero-7.3",
+    "aero-7.4",
+    "aero-7.5",
+    "aero-7.6",
+    "aero-7.7",
+    "aero-7.8",
+    "aero-7.9",
     "alg-1.14a",
     "alg-1.15",
     "alg-1.15a",
@@ -9231,12 +9240,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "84479cf012227a557bce4c3ea7d4982c0ee89ad2b2df7686d99bb577ad582ff5",
+  "dataDigest": "940fe880da11ecb4d960db29014f56e58de36701c53d453f177151fee181b1ac",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of physio-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-physio7-content.json",
-    "evidenceSha256": "8fac33e5b84e3b57b46df50389e6f8c9e4fe078db7d47e0db3a3a118f91ebe9d",
-    "verificationPath": "docs/verification/wave-physio7.md"
+    "basis": "Source-backed author verification of aero-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-aero7-content.json",
+    "evidenceSha256": "94d0f553fac7d404f6e572a758b5b141a3de61ff49c6cd15fd14917e6b1ffbfd",
+    "verificationPath": "docs/verification/wave-aero7.md"
   }
 }
