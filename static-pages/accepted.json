@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "8379d2776f488aef6706291f6e29b2f5bbc9b915",
-  "snapshotDigest": "a479f01a0f6eeb80c80eb542a174552612d2bd973e32163154bd30fa2e921ad3",
+  "acceptedCommit": "e60bd907813d3f38b2b0cffde4c8cc8a657045c1",
+  "snapshotDigest": "c2d8a685f5b43b85c26368ac9b06f9d7b75c938d04c213e1fe51d4d2ddd33415",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -5665,6 +5665,18 @@
     "pde-6.7",
     "pde-6.8",
     "pde-6.9",
+    "pde-7.1",
+    "pde-7.10",
+    "pde-7.11",
+    "pde-7.12",
+    "pde-7.2",
+    "pde-7.3",
+    "pde-7.4",
+    "pde-7.5",
+    "pde-7.6",
+    "pde-7.7",
+    "pde-7.8",
+    "pde-7.9",
     "pharm-1.1",
     "pharm-1.2",
     "pharm-1.3",
@@ -9425,12 +9437,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "ae8f4fefaedf512fd8fadf70414c8ba02e1091a3f0f6815cdb5b9ad5ae88f186",
+  "dataDigest": "f188a1ab7a9c31b121e2ce8dfb344b00128ed0a2455e2874cd6f66e1b84cd4a2",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of comb-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-comb7-content.json",
-    "evidenceSha256": "03d01bbf597c6d81eb76281ab4d213c2f00d599210423ddf6027303f5e4b48f1",
-    "verificationPath": "docs/verification/wave-comb7.md"
+    "basis": "Source-backed author verification of pde-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-pde7-content.json",
+    "evidenceSha256": "33746029ac49726ebfb2ce8ed79e520fbfcd7f1e2a888c8b790c64211f679b3b",
+    "verificationPath": "docs/verification/wave-pde7.md"
   }
 }
