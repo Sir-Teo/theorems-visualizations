@@ -8,7 +8,7 @@ const MAY_CHANGE = { [ACCEPTED]: ['acceptedCommit', 'snapshotDigest', 'dataDiges
 
 test('the reading roster gains exactly the nine ML9 lessons and keeps all 9,084 earlier projections', async () => {
   const data = await after.load(), a = now(ACCEPTED), b = was(ACCEPTED);
-  assert.deepEqual(addedIds, ['1a','1b','1c','1','2','3','3a','3c','3e'].map((n) => `ml-9.${n}`)); assert.equal(b.ids.length, 9084);
+  assert.deepEqual(addedIds, ['1','1a','1b','1c','2','3','3a','3c','3e'].map((n) => `ml-9.${n}`)); assert.equal(b.ids.length, 9084);
   assert.deepEqual(a.ids, [...b.ids, ...addedIds].sort()); assert.equal(new Set(a.ids).size, 9093); assert.deepEqual(data.items.map((i) => i.id).sort(), a.ids);
   assert.equal(digest(projectIdeas(data, b.ids, b.aliases)), b.snapshotDigest); assert.equal(selectFrozenIdeas(data, a).selected.length, 9093);
   assert.equal(after.dataDigest(), a.dataDigest); assert.equal(a.acceptedCommit, sourceCommit);
