@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "8f69f7d5c3aa8baf42a3957013cb028c4e280428",
-  "snapshotDigest": "5faffb47e0d982a8566e6ac148adf33f6852402c9d3a26664b4711468adade7f",
+  "acceptedCommit": "7a7e7357622155c352b7e578d415ab7b87a72528",
+  "snapshotDigest": "f7f1d76d44685ad4adcc43a8a7e5869730e8f01e16dfa7bae70b5b1722cb2deb",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -6841,6 +6841,16 @@
     "psych-6.7",
     "psych-6.8",
     "psych-6.9",
+    "psych-7.1",
+    "psych-7.10",
+    "psych-7.2",
+    "psych-7.3",
+    "psych-7.4",
+    "psych-7.5",
+    "psych-7.6",
+    "psych-7.7",
+    "psych-7.8",
+    "psych-7.9",
     "psych-9.17",
     "qchem-1.1",
     "qchem-1.10",
@@ -9186,12 +9196,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "e508dead1281a2a0f71494b1f8a5ecdcdd941de803d58498e31c5bc8f6882e0a",
+  "dataDigest": "9525e85ff8eb33f8115b64b345217965d52954149a67f2d4fba67b793825adc2",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of phil-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-phil7-content.json",
-    "evidenceSha256": "3bd9bfb9e9b5a54dda2be66376d28b9fd0dbf86b6a1d819eff20ff70e0129a3f",
-    "verificationPath": "docs/verification/wave-phil7.md"
+    "basis": "Source-backed author verification of psych-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-psych7-content.json",
+    "evidenceSha256": "bfd76eae0e8d1c59a9510e73f9ff789e5686e81add8709c17f57a23627efc986",
+    "verificationPath": "docs/verification/wave-psych7.md"
   }
 }
