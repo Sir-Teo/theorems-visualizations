@@ -11,7 +11,7 @@ Fourteen lessons with interactive views (9.1, 9.2 and 9.4–9.15; 9.3 is an alia
 | Strongest wind (9.2) | [NCEP/NCAR reanalysis](https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html) | Highest near-surface speed on 12 April 2018, 12 UTC, 20–65°N, 150°E–130°W |
 | 37 ship wakes (9.4) | Rabaud & Moisy 2013 | Read from the vector figure |
 | 16 bore speeds (9.6) | Nielsen et al. 2022, CC BY 4.0 | Digitised from figure 6 |
-| 4 channel jumps, 49+ sink radii (9.7) | Hu & Chanson 2024, figure 6; Bhagat et al. 2020, figure 6, CC BY 4.0 | Read by eye, about ±0.2 in depth ratio; digitised |
+| 4 channel jumps, 101 sink-jump radii (49 water, 17 surfactant, 35 silicone oil; 9.7) | Hu & Chanson 2024, figure 6; Bhagat et al. 2020, figure 6, CC BY 4.0 | Read by eye, about ±0.2 in depth ratio; digitised |
 | 29 solitary waves (9.8) | Russell 1844, Table III, public domain | Typed from the page image |
 | Planetary-wave periods (9.10) | Madden 2007, CC BY 4.0 | Tables 1 and 4 |
 | Speed of sound in argon (9.11) | Moldover et al. 1999 (NIST) | Computed from its tables |
@@ -101,6 +101,8 @@ A reviewer compared the arrays with their source files by script. Oil radii matc
 | `node scripts/check.mjs fluid/9 --modes --quiet` | 14 lessons run in every mode, 0 failed, 0 warnings |
 | Control sweep at 320 and 1200 px | 168 settings: no script error, overflow or broken number. 140 share links reopened with the same text and controls |
 | Looking | Every mode at 1200 px in light theme and at 320 px in dark theme, with extreme settings. Not every mode was seen in all four combinations |
+| Full suite, 12 shards from the working tree after integration | 5,358 of 5,358 tests pass |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | 0 errors |
 
 ## Defects found and repaired
 

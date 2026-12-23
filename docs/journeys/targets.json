@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "44213e38adf36eccbf7d07741dd4ada3ddd0c479",
-  "snapshotDigest": "9365ca45356a8bc058f07c29dcdb36471d95116a98b1d3be9b7433962003b146",
+  "acceptedCommit": "96a4d9dacd83a2a5ad949a0a9b4c1adf813eec47",
+  "snapshotDigest": "bf501308dc4754576097d0e7b76246061722fdfee6f9c51ef54e5b7d1f001d07",
   "targets": [
     {
       "id": "fluid-2.9",

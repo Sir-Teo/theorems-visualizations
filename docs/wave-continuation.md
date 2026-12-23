@@ -11,7 +11,8 @@
 - **GEO6 is written and integrated** (7 lessons; roster 8,738 entries, 76 aliases). Evidence: [report](verification/wave6-geo.md) and [receipt](integration/wave6-geo-content.json). A desktop GEO6 draft may exist elsewhere; it was not seen or used. Full suite: 5,306 of 5,306. Smoke test: 272 routes in each theme, 0 errors.
 - Still unwritten in Wave 6 (34): ODE6 (17) and ALG9 (17), whose unaccepted drafts live in an older shipping worktree.
 - **How to integrate a new chapter without breaking older proofs:** commit the chapter, write its transition fixture, and add the fixture's name to `STEPS` in `tests/roster-steps.shared.mjs`. Older integration tests then rebuild their own state by undoing the later steps. Integrate last: any later edit to a rostered lesson changes the generated data.
-- In progress beyond Wave 6: FLUID9, waves and compressible flow (14 lessons).
+- **FLUID9, waves and compressible flow, is written, reviewed and integrated** (14 lessons; roster 8,752 entries, 76 aliases). Evidence: [report](verification/wave-fluid9.md) and [receipt](integration/wave-fluid9-content.json). Full suite: 5,358 of 5,358. Smoke test: 272 routes in each theme, 0 errors.
+- In progress next: LING7 (writing systems, 11 lessons) and BIGHIST7 (cycles, contact and exchange, 9), then CLIMATE9 and ART7.
 - Work is on branch `claude/serene-shannon-1r8xw0`. No pull request was opened.
 
 The notes below are older; this section replaces their status lines. Source stops and quality rules below still apply.
