@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "ff386e6a32ae5a38ead7e7d6828e172475b87e8b",
-  "snapshotDigest": "c8943ccf071e4811d357ef6286205734a1da6058ef2f5d5f06910e6b6e85b3cc",
+  "acceptedCommit": "839c757ab81d59196a3851cd4e3bf008b7cdb23e",
+  "snapshotDigest": "c0315de06147aefe34c1673e1c6212e48423175375d7585f1f1a7dc59860c3c8",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -6547,6 +6547,16 @@
     "popgen-6.7",
     "popgen-6.8",
     "popgen-6.9",
+    "popgen-7.1",
+    "popgen-7.10",
+    "popgen-7.2",
+    "popgen-7.3",
+    "popgen-7.4",
+    "popgen-7.5",
+    "popgen-7.6",
+    "popgen-7.7",
+    "popgen-7.8",
+    "popgen-7.9",
     "prob-1.1.1",
     "prob-1.1.10",
     "prob-1.1.11",
@@ -9488,12 +9498,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "7cda0dcb7209011ff54e12c43cf89b7909ebb1985a755e072c4993a420d7d5ce",
+  "dataDigest": "0670a68f2d8d791e144374af8cc4c7b67216c6e8558ddce9bf97a985ace5e758",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of cplx-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-cplx7-content.json",
-    "evidenceSha256": "30b2f6c7a4863ffc05b59a2e0a7de690546c0815d77aa0b36b05ec131cea4c8f",
-    "verificationPath": "docs/verification/wave-cplx7.md"
+    "basis": "Source-backed author verification of popgen-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-popgen7-content.json",
+    "evidenceSha256": "1812128c40d26aa88e386e58c1373c5656367d7ff97d5ac3ada69d619b065df3",
+    "verificationPath": "docs/verification/wave-popgen7.md"
   }
 }
