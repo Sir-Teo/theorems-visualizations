@@ -69,6 +69,8 @@ The positions of the three amphidromic areas (52.4°N 2.7°E, 55.5°N 5.4°E, 58
 | `node scripts/check.mjs geo/6 --modes --quiet` | 7 lessons run in every mode, 0 failed, 0 warnings |
 | Control sweep at 320 and 1200 px | 84 settings (both ends of every slider, and random ones in random modes): no script error, no overflow, no broken number. 70 were opened again from a share link and gave the same text and picture. In one, a logarithmic slider that was hidden in that mode came back 0.8% off, because links round such values |
 | Looking | Every mode at desktop width in light theme and at 320 px, with dark theme and extreme settings for the views that changed |
+| Full test suite | 5,306 of 5,306 pass, run in shards from the working tree (one shard was split and rerun after a machine restart) |
+| Smoke test | 272 routes in each theme, 0 errors |
 
 ## Defects found and repaired
 

@@ -2,14 +2,13 @@
 
 ## Current state — 2026-12-23
 
-**BIGHIST6, "The Malthusian world", is written, reviewed and in the reading roster: 8,731 entries, 76 aliases.** All 8,720 earlier lesson projections are unchanged. Availability is 1,016 of 1,057: 36 historical independent acceptances plus 980 author-verified lessons. No new independent acceptance is claimed. `bighist-6.10` keeps `verify: true` because its paper was not read.
+**BIGHIST6, "The Malthusian world", is written, reviewed and integrated (8,731 entries at that step).** All 8,720 earlier lesson projections are unchanged. Availability is 1,016 of 1,057: 36 historical independent acceptances plus 980 author-verified lessons. No new independent acceptance is claimed. `bighist-6.10` keeps `verify: true` because its paper was not read.
 
 - Evidence, sources and limits: [wave6-bighist.md](verification/wave6-bighist.md).
 - Full suite: 5,286 of 5,286 pass, run in shards from the working tree. Smoke test: 272 routes in each theme, 0 errors.
-- `tests/wave6-bighist-pins.shared.mjs` undoes this integration for the older PHIL/TECH proofs. The next integration should add one such layer in front of it, not edit the recorded transition. Any edit to a rostered lesson changes the generated-data digest and needs the same step.
 - About 20 older tests read past commits with `git show`; in a shallow clone run `git fetch --unshallow origin` first.
 - `scripts/check-author-continuation.mjs` stops on `MASTER_PLAN.md`, which changed long before this work and was not touched here.
-- **GEO6 is written and integrated** (7 lessons; roster 8,738 entries, 76 aliases). Evidence: [report](verification/wave6-geo.md) and [receipt](integration/wave6-geo-content.json). A desktop GEO6 draft may exist elsewhere; it was not seen or used.
+- **GEO6 is written and integrated** (7 lessons; roster 8,738 entries, 76 aliases). Evidence: [report](verification/wave6-geo.md) and [receipt](integration/wave6-geo-content.json). A desktop GEO6 draft may exist elsewhere; it was not seen or used. Full suite: 5,306 of 5,306. Smoke test: 272 routes in each theme, 0 errors.
 - Still unwritten in Wave 6 (34): ODE6 (17) and ALG9 (17), whose unaccepted drafts live in an older shipping worktree.
 - **How to integrate a new chapter without breaking older proofs:** commit the chapter, write its transition fixture, and add the fixture's name to `STEPS` in `tests/roster-steps.shared.mjs`. Older integration tests then rebuild their own state by undoing the later steps. Integrate last: any later edit to a rostered lesson changes the generated data.
 - In progress beyond Wave 6: FLUID9, waves and compressible flow (14 lessons).
