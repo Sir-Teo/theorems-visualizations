@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "bc063827f5cca749280bcf430a2232dfdce901c5",
-  "snapshotDigest": "3f0ea804f9be92aa92410a917364d44695ddc3ac1ccd03369eaed9e4b19037a6",
+  "acceptedCommit": "1ae80d6940803718abcf470301270c73caba1045",
+  "snapshotDigest": "b2a360e1c4cc15f2e38d6dd3700284a09d6ec8fc89c13ddc8c29389543934394",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -568,6 +568,16 @@
     "art-6.7",
     "art-6.8",
     "art-6.9",
+    "art-7.1",
+    "art-7.10",
+    "art-7.2",
+    "art-7.3",
+    "art-7.4",
+    "art-7.5",
+    "art-7.6",
+    "art-7.7",
+    "art-7.8",
+    "art-7.9",
     "astro-1.1",
     "astro-1.2",
     "astro-1.3",
@@ -9082,12 +9092,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "5d711803099621de064c893028887ac0921805559d7f8d609bcee0d03539d310",
+  "dataDigest": "383432a41f49e5f2eb5030c4036c5db026449f6521702debf4f121f5e55bcead",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of bighist-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-bighist7-content.json",
-    "evidenceSha256": "79d0e11fc44e5558f78b67be20ee6bc9dadc06a7826e7ccc54fb9a0141cb69dc",
-    "verificationPath": "docs/verification/wave-bighist7.md"
+    "basis": "Source-backed author verification of art-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-art7-content.json",
+    "evidenceSha256": "f8ce536791528e93cfb399d0b31c4a4f54ad63cf2b870f4b3d0612efbc21724b",
+    "verificationPath": "docs/verification/wave-art7.md"
   }
 }
