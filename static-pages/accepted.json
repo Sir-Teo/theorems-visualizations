@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "1ae80d6940803718abcf470301270c73caba1045",
-  "snapshotDigest": "b2a360e1c4cc15f2e38d6dd3700284a09d6ec8fc89c13ddc8c29389543934394",
+  "acceptedCommit": "5a73212ffcade0ccc1b5cc5f2e8cfc67e6440ed6",
+  "snapshotDigest": "62296218c11ae5b5c83246b932ee2cb2fc60cb78d46a75696f7d96624a8c3541",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -9092,12 +9092,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "383432a41f49e5f2eb5030c4036c5db026449f6521702debf4f121f5e55bcead",
+  "dataDigest": "1ed0a7604282ef565b1f6b50307a8dd6959367a1af7c0f227e9d6a22ce9c192e",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of art-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-art7-content.json",
-    "evidenceSha256": "f8ce536791528e93cfb399d0b31c4a4f54ad63cf2b870f4b3d0612efbc21724b",
-    "verificationPath": "docs/verification/wave-art7.md"
+    "basis": "Correction of climate-2.11, climate-2.16, climate-7.15 from their sources; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-climate-corrections-content.json",
+    "evidenceSha256": "3bc35c4c95a67877558439876206d7033b28b09884312328ae82553f1bc62cfa",
+    "verificationPath": "docs/verification/wave-climate-corrections.md"
   }
 }

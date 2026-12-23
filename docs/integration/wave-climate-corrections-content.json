@@ -1,0 +1,18 @@
+{
+  "checkedOn": "2026-12-23",
+  "sourceCommit": "5a73212ffcade0ccc1b5cc5f2e8cfc67e6440ed6",
+  "baseManifestSha256": "31a49afaf14c71db7afa2c5bf6659550b5759fd834f87814eef2d29cd0e30344",
+  "retainedIdeas": 8782,
+  "addedIdeas": 0,
+  "mergedIdeas": 8782,
+  "addedIds": [],
+  "changedRetainedItems": [
+    "climate-2.11",
+    "climate-2.16",
+    "climate-7.15"
+  ],
+  "snapshotDigest": "62296218c11ae5b5c83246b932ee2cb2fc60cb78d46a75696f7d96624a8c3541",
+  "dataDigest": "1ed0a7604282ef565b1f6b50307a8dd6959367a1af7c0f227e9d6a22ce9c192e",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}
