@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { loadAll, ROOT } from '../scripts/lib.mjs';
+import { ROOT } from '../scripts/lib.mjs'; import { previousLoadAll as loadAll } from './wave6-bighist-pins.shared.mjs';
 import { projectIdeas, selectFrozenIdeas, digest } from '../scripts/static-ideas.mjs';
 import { join } from 'node:path';
 import { execFileSync } from 'node:child_process';

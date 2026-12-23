@@ -44,7 +44,7 @@ export function restoreIntegrationAdapter(p,bytes){
  const row=integrationBefore.adapterFiles[p];assert.ok(row,'only four explicitly listed source adapters');assert.equal(sha(bytes),row.afterSHA256,'no extra edit to adapted source '+p);let text=bytes.toString();for(const r of row.replacements.toReversed()){if(r.prefixOnly){assert.ok(text.startsWith(r.after));text=text.slice(r.after.length);}else{assert.equal(text.split(r.after).length,2,'one exact reverse source hook');text=text.replace(r.after,r.before);}}assert.equal(text,row.text,'complete original source');const original=Buffer.from(text);assert.equal(sha(original),row.sha256);return original;
 }
 export function resolveLaterPin(url,expected){
- const bytes=previousBytes(fileURLToPath(url));if(sha(bytes)===expected)return null;const p=path.relative(ROOT,fileURLToPath(url));
+ const bytes=previousBytes(fileURLToPath(url));if(sha(bytes)===expected)return bytes;const p=path.relative(ROOT,fileURLToPath(url));
  if(Object.hasOwn(integrationBefore.files,p)){
   validateAllCurrent();validateArchLing(p,JSON.parse(archBefore.files[p].text),JSON.parse(integrationBefore.files[p].text));validateDemoMusicArt(p,JSON.parse(legacyBefore.files[p].text),JSON.parse(archBefore.files[p].text));const row=[integrationBefore,archBefore,legacyBefore].map(x=>x.files[p]).find(x=>x.sha256===expected);assert.ok(row,'only exact known historical snapshot hash '+p);const original=Buffer.from(row.text);assert.equal(sha(original),expected);return original;
  }
