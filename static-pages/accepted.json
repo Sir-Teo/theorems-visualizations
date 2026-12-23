@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "369f2b111b346c2ac58dee64798ee9539c8f457b",
-  "snapshotDigest": "d9f4f6d83e4fce7830ff2370b382d41a301846ac8cd129558c5e9d98319c96bb",
+  "acceptedCommit": "fbc5f72b4157faa0aa1766828b224a74fafb6778",
+  "snapshotDigest": "84d28dc57f2f65d6c1f3d1c974a6c4e5336a8414c58133c6fce1c2b217acae4d",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -2960,6 +2960,16 @@
     "geol-6.6",
     "geol-6.7",
     "geol-6.8",
+    "geol-7.1",
+    "geol-7.10",
+    "geol-7.2",
+    "geol-7.3",
+    "geol-7.4",
+    "geol-7.5",
+    "geol-7.6",
+    "geol-7.7",
+    "geol-7.8",
+    "geol-7.9",
     "geol-9.12",
     "graph-1.1.1a",
     "graph-1.1.1b",
@@ -9209,12 +9219,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "9bde96c9e58380333f1a2a5a8e5f7ba1f9f9e07fc4bc944e79e3258ea3db404c",
+  "dataDigest": "16e70c8d3f5dd0f09b2afb8789c3e6177c8c5471eabd21fbb0d7a7cdb783eac4",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of astro-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-astro7-content.json",
-    "evidenceSha256": "32576b24c42028367620e3cd95bb7f0a163f1782e01a43db638991e4527ff44b",
-    "verificationPath": "docs/verification/wave-astro7.md"
+    "basis": "Source-backed author verification of geol-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-geol7-content.json",
+    "evidenceSha256": "4a38bcdad852c25303c72a3539d5e1d6d9e9489ebd7121433b998e8d6b7b60be",
+    "verificationPath": "docs/verification/wave-geol7.md"
   }
 }
