@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "2e9524742aa4180700406c914c7d20b4312483d2",
-  "snapshotDigest": "474f9685018dadf15d47b3de0d489ca13ae12021762026bef1379ef9948c8cc4",
+  "acceptedCommit": "8f69f7d5c3aa8baf42a3957013cb028c4e280428",
+  "snapshotDigest": "5faffb47e0d982a8566e6ac148adf33f6852402c9d3a26664b4711468adade7f",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -5640,6 +5640,17 @@
     "phil-6.7",
     "phil-6.8",
     "phil-6.9",
+    "phil-7.1",
+    "phil-7.10",
+    "phil-7.11",
+    "phil-7.2",
+    "phil-7.3",
+    "phil-7.4",
+    "phil-7.5",
+    "phil-7.6",
+    "phil-7.7",
+    "phil-7.8",
+    "phil-7.9",
     "physio-1.1",
     "physio-1.10",
     "physio-1.11",
@@ -9175,12 +9186,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "7b03e7ffcf598ab37a86ab4eb1e4565099d293e5f04e01ae125e0974aae3d5a3",
+  "dataDigest": "e508dead1281a2a0f71494b1f8a5ecdcdd941de803d58498e31c5bc8f6882e0a",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of geo-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-geo7-content.json",
-    "evidenceSha256": "3a4c25fa1fdb685488aeb080ed5cebc024740fadfae8acce96ba136e893022d3",
-    "verificationPath": "docs/verification/wave-geo7.md"
+    "basis": "Source-backed author verification of phil-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-phil7-content.json",
+    "evidenceSha256": "3bd9bfb9e9b5a54dda2be66376d28b9fd0dbf86b6a1d819eff20ff70e0129a3f",
+    "verificationPath": "docs/verification/wave-phil7.md"
   }
 }
