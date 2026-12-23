@@ -1,0 +1,237 @@
+{
+ "sourceCommit": "99a4d52905b8c7c92b62d08660d12d1d7dba8825",
+ "addedIds": [],
+ "corrected": {
+  "climate-8.13": {
+   "statement": {
+    "before": "In two deep-sea cores from the southern Indian Ocean, covering about the last 450,000 years, the oxygen-isotope ratio of foraminifera (a measure of global ice volume), the sea-surface temperature estimated from radiolaria and the abundance of one radiolarian species all vary with most of their variance concentrated in spectral peaks near **100,000, 42,000 and 23,000 years**, with the precession peak split into about 23,000 and 19,000 years. These are the periods of the eccentricity of Earth's orbit, the obliquity of its axis and the precession of the equinoxes, and the obliquity and precession components are in phase with the corresponding orbital forcing. Changes in the Earth's orbital geometry are therefore the fundamental cause of the succession of Quaternary ice ages.\n\nIn modern terms this confirmed Milankovitch's astronomical theory (climate-8.5) as the **pacemaker** of glacial cycles. Its scope: the orbital forcing sets the timing; the size of the 100-kyr cycle, whose direct insolation forcing is weak, needs amplification inside the climate system (ice sheets, CO₂), which the paper could not explain and which is still debated.",
+    "after": "9d95c5d7699165ce7482be4b916c7fde7512f43a8afee09cca49f39c5b9789d4"
+   },
+   "idea": {
+    "before": "Croll and then Milankovitch (1920s–40s) had computed how the orbital elements (climate-8.1) change the seasonal and latitudinal distribution of sunlight (climate-8.4), but there was no long, well-dated climate record to test the theory, and by the 1960s it was widely doubted. Emiliani's oxygen-isotope stratigraphy and the CLIMAP project changed that: Hays (radiolaria), Shackleton (isotopes) and Imbrie (statistics) chose two cores with high accumulation rates, dated them with radiocarbon, the Brunhes–Matuyama reversal and a constant-accumulation assumption that did not use orbital theory, and computed power spectra (climate-8.12). The peaks fell where Berger's orbital calculations put them, including the predicted splitting of precession. The paper made orbital forcing the organising idea of paleoclimatology; later records (SPECMAP, Antarctic ice cores, LR04) confirmed it, and orbitally tuned time scales built on it now date the whole Cenozoic.",
+    "after": "5000d6543763b1b36b68eaceaa2b54acb773246c69a5e9556d4da3f8403068cc"
+   }
+  }
+ },
+ "bindings": {
+  "content/climate/ch08-papers.js": {
+   "before": "6aa53cc0a247f99cab3f64a43bb71e8eb42a34124db10d6374864fdd1f71ce84",
+   "after": "dc0d1807008bae05c8e953d0febd91a03d80b4c656c5223c3da3d60cccc9a1ff",
+   "replacements": [
+    [
+     "      statement: String.raw`In two deep-sea cores from the southern Indian Ocean, covering about the last 450,000 years, the oxygen-isotope ratio of foraminifera (a measure of global ice volume, mixed with the temperature of the water; climate-8.4), the sea-surface temperature estimated from radiolaria and the abundance of one radiolarian species all vary with most of their variance concentrated in spectral peaks near **100,000, 42,000 and 23,000 years**, with the precession peak split into about 23,000 and 19,000 years. These are the periods of the eccentricity of Earth's orbit, the obliquity of its axis and the precession of the equinoxes, and the obliquity and precession components are in phase with the corresponding orbital forcing. Changes in the Earth's orbital geometry are therefore the fundamental cause of the succession of Quaternary ice ages.",
+     "      statement: String.raw`In two deep-sea cores from the southern Indian Ocean, covering about the last 450,000 years, the oxygen-isotope ratio of foraminifera (a measure of global ice volume), the sea-surface temperature estimated from radiolaria and the abundance of one radiolarian species all vary with most of their variance concentrated in spectral peaks near **100,000, 42,000 and 23,000 years**, with the precession peak split into about 23,000 and 19,000 years. These are the periods of the eccentricity of Earth's orbit, the obliquity of its axis and the precession of the equinoxes, and the obliquity and precession components are in phase with the corresponding orbital forcing. Changes in the Earth's orbital geometry are therefore the fundamental cause of the succession of Quaternary ice ages."
+    ],
+    [
+     "In modern terms this confirmed Milankovitch's astronomical theory (climate-8.3, climate-8.12) as the **pacemaker** of glacial cycles. Its scope: the orbital forcing sets the timing; the size of the 100-kyr cycle, whose direct insolation forcing is weak, needs amplification inside the climate system (ice sheets, CO₂), which the paper could not explain and which is still debated.`,",
+     "In modern terms this confirmed Milankovitch's astronomical theory (climate-8.5) as the **pacemaker** of glacial cycles. Its scope: the orbital forcing sets the timing; the size of the 100-kyr cycle, whose direct insolation forcing is weak, needs amplification inside the climate system (ice sheets, CO₂), which the paper could not explain and which is still debated.`,"
+    ],
+    [
+     "      idea: String.raw`Croll and then Milankovitch (1920s–40s) had computed how the orbital elements (climate-8.1) change the seasonal and latitudinal distribution of sunlight (climate-8.3), but there was no long, well-dated climate record to test the theory, and by the 1960s it was widely doubted. Emiliani's oxygen-isotope stratigraphy and the CLIMAP project changed that: Hays (radiolaria), Shackleton (isotopes) and Imbrie (statistics) chose two cores with high accumulation rates, dated them with radiocarbon, the Brunhes–Matuyama reversal and a constant-accumulation assumption that did not use orbital theory, and computed power spectra (climate-8.5). The peaks fell where Berger's orbital calculations put them, including the predicted splitting of precession. The paper made orbital forcing the organising idea of paleoclimatology; later records (SPECMAP, Antarctic ice cores, LR04) confirmed it, and orbitally tuned time scales built on it now date the whole Cenozoic.`,",
+     "      idea: String.raw`Croll and then Milankovitch (1920s–40s) had computed how the orbital elements (climate-8.1) change the seasonal and latitudinal distribution of sunlight (climate-8.4), but there was no long, well-dated climate record to test the theory, and by the 1960s it was widely doubted. Emiliani's oxygen-isotope stratigraphy and the CLIMAP project changed that: Hays (radiolaria), Shackleton (isotopes) and Imbrie (statistics) chose two cores with high accumulation rates, dated them with radiocarbon, the Brunhes–Matuyama reversal and a constant-accumulation assumption that did not use orbital theory, and computed power spectra (climate-8.12). The peaks fell where Berger's orbital calculations put them, including the predicted splitting of precession. The paper made orbital forcing the organising idea of paleoclimatology; later records (SPECMAP, Antarctic ice cores, LR04) confirmed it, and orbitally tuned time scales built on it now date the whole Cenozoic.`,"
+    ]
+   ]
+  },
+  "tests/wave6-main-merge.test.mjs": {
+   "before": "499e4fa0827d5299acaac079f671598163ae7f24983531328d11d347b3310b35",
+   "after": "3c0291543370b449a4f2169c4e40702d90ec6c84031078754090b1cc0cbc3e5a",
+   "replacements": [
+    [
+     "import { ROOT } from '../scripts/lib.mjs'; import { previousLoadAll as loadAll } from './wave6-bighist-pins.shared.mjs';",
+     "import { loadAll, ROOT } from '../scripts/lib.mjs';"
+    ]
+   ]
+  },
+  "tests/wave6-phil-tech-pins.shared.mjs": {
+   "before": "32e87bf141f5a1cff9c09c31817818b0423db9faafe50b8c34bcf8a87df2fcdc",
+   "after": "5c5295f2fb257e024c149d54f06ed0b25f2effeca6bad637e4fac01ac5e5d3ca",
+   "replacements": [
+    [
+     " const bytes=previousBytes(fileURLToPath(url));if(sha(bytes)===expected)return bytes;const p=path.relative(ROOT,fileURLToPath(url));",
+     " const bytes=previousBytes(fileURLToPath(url));if(sha(bytes)===expected)return null;const p=path.relative(ROOT,fileURLToPath(url));"
+    ]
+   ]
+  },
+  "static-pages/accepted.json": {
+   "before": "398aa708209c4ea1bcb9ea10aa7dc3eb08987c5fb49e679afab79ddfd166eb38",
+   "after": "f29807e2c06908928584d7256c66802b35d37fb59a07430890072459277e455f",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "a3592d8d52efd5df813b587805c5dcf3cca818ec",
+     "after": "3104fb1ed891337f0cca0ee5d540e32080db44a01a5f1824d8d5c76fe7cf7f2f"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "a89de6c2d6780cb405dfb413a4c425d677f04b6e32c38341ef3b831e523cc1f6",
+     "after": "bcadaa3e35d56c2e7dd64f8839fc71999eecd2e0ae2245dc65d67b22aa0c5c02"
+    },
+    {
+     "path": [
+      "dataDigest"
+     ],
+     "kind": "value",
+     "before": "fe4d4461685f8114fb36e251669a52c4d83534f4d66811dca9ec72a182e8dc57",
+     "after": "8586ad14449da12b74b48166ee63b6b3d8e2f94e4587dcf90b09e4ec0191e8cc"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "basis"
+     ],
+     "kind": "value",
+     "before": "Source-backed author verification of climate-7; no additional independent review claimed",
+     "after": "8a65f4a1f3c8f31a9a0d108508217b58f0b035f60fa41001ff5de09570296acf"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/integration/wave-climate7-content.json",
+     "after": "aecc4a552da47741bb55797024b41f92089ca95aca076dfb7d045dabdae868ea"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidenceSha256"
+     ],
+     "kind": "value",
+     "before": "318a8115a8ddec05702b14e70aabdf05d4f6a007ec1abf6b14a3756a035ce14e",
+     "after": "4e57c89f04d93762215dffea2316dffc926a445899aebd951867aadfe24fb6ba"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "verificationPath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-climate7.md",
+     "after": "258886d2047a396494004c5b1ccd41187f531676730112caeab1072db518b74a"
+    }
+   ]
+  },
+  "docs/journeys/targets.json": {
+   "before": "12c3e646f65ff80fda85a5b74e89492c95cbd3579cd768a76f36d285e79b3eaa",
+   "after": "8f005315aa95cb52d7c9e33799967dd94e9b48b9e51209751c033c8557cb17ab",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "a3592d8d52efd5df813b587805c5dcf3cca818ec",
+     "after": "3104fb1ed891337f0cca0ee5d540e32080db44a01a5f1824d8d5c76fe7cf7f2f"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "a89de6c2d6780cb405dfb413a4c425d677f04b6e32c38341ef3b831e523cc1f6",
+     "after": "bcadaa3e35d56c2e7dd64f8839fc71999eecd2e0ae2245dc65d67b22aa0c5c02"
+    }
+   ]
+  },
+  "docs/journeys/plans.json": {
+   "before": "39dc5942c109c9d285f7cb596e9eb5124cd23b06efb4db543fa09a829728faf2",
+   "after": "a14bbd3bd9d991f69ed63e4c5176fac30316a51060e79350f0620846684c4ec4",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "authorVerification",
+      "contentDigest"
+     ],
+     "kind": "value",
+     "before": "eda5f7f78641ff524c537fc6dc9efea261498dfddbec57cb2e1050f4f4bcd369",
+     "after": "76e797eaf6adec632a1597bc5663b00d5b3810f26ef67858482855eb9c531264"
+    },
+    {
+     "path": [
+      "authorVerification",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-climate7.md",
+     "after": "258886d2047a396494004c5b1ccd41187f531676730112caeab1072db518b74a"
+    }
+   ]
+  },
+  "curriculum/introductory.json": {
+   "before": "11b888ea049e07f33622c7a7219955152782cb9bd741e444104ad0748cefad90",
+   "after": "ab9cdfce89f5912810d8f69f1bf004357599a9d9c7ddfc80ebc62a80ca71c7c3",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "a89de6c2d6780cb405dfb413a4c425d677f04b6e32c38341ef3b831e523cc1f6",
+     "after": "bcadaa3e35d56c2e7dd64f8839fc71999eecd2e0ae2245dc65d67b22aa0c5c02"
+    }
+   ]
+  },
+  "program/deeper-routes.json": {
+   "before": "9693c031f58134f132c0ab10a1d7e5037fc29cc2402315f040aa64a47422bf73",
+   "after": "3fe9015ad69be60b2e828f33dbcbffd821113ff47ba0a8305160c950c87fd53e",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "a89de6c2d6780cb405dfb413a4c425d677f04b6e32c38341ef3b831e523cc1f6",
+     "after": "bcadaa3e35d56c2e7dd64f8839fc71999eecd2e0ae2245dc65d67b22aa0c5c02"
+    },
+    {
+     "path": [
+      "introductorySha256"
+     ],
+     "kind": "value",
+     "before": "11b888ea049e07f33622c7a7219955152782cb9bd741e444104ad0748cefad90",
+     "after": "f1f3de95862a70fe0c6fbd71c9ec793456e18cbf0788c9e5ae75b67f587dce8b"
+    }
+   ]
+  }
+ },
+ "data": {
+  "before": "fe4d4461685f8114fb36e251669a52c4d83534f4d66811dca9ec72a182e8dc57",
+  "after": "051cc59e8a6990045b3f8d48a6ee182fd1ba2b7b74f851f012956e019d6efdc8",
+  "files": {
+   "col/climate.json": {
+    "before": "9e006c16328641b44c8292d71063ac75a47a21d7642428ec65cdc2a02e71799a",
+    "after": "82a7346df9a8109a7d09ab165c3351b2212045e5f28c20d4ae0f753fefe77e3d",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "climate-8.13",
+       "st"
+      ],
+      "kind": "value",
+      "before": "In two deep-sea cores from the southern Indian Ocean, covering about the last 450,000 years, the oxygen-isotope ratio of foraminifera (a measure of global ice volume), the sea-surface temperature estimated from radiolaria and the abundance of one radiolarian species all vary with most of their variance concentrated in spectral peaks near **100,000, 42,000 and 23,000 years**, with the precession peak split into about 23,000 and 19,000 years. These are the periods of the eccentricity of Earth's orbit, the obliquity of its axis and the precession of the equinoxes, and the obliquity and precession components are in phase with the corresponding orbital forcing. Changes in the Earth's orbital geometry are therefore the fundamental cause of the succession of Quaternary ice ages.\n\nIn modern terms this confirmed Milankovitch's astronomical theory (climate-8.5) as the **pacemaker** of glacial cycles. Its scope: the orbital forcing sets the timing; the size of the 100-kyr cycle, whose direct insolation forcing is weak, needs amplification inside the climate system (ice sheets, CO₂), which the paper could not explain and which is still debated.",
+      "after": "9d95c5d7699165ce7482be4b916c7fde7512f43a8afee09cca49f39c5b9789d4"
+     }
+    ]
+   }
+  }
+ }
+}
