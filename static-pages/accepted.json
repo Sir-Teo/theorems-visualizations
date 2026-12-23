@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "7d5b49534fb82efcdec7e361a872e9cea2f038c1",
-  "snapshotDigest": "c569e0c4ab89e651287ed98fa7764cbce955c32bc639d380d1286178ab172b92",
+  "acceptedCommit": "bc063827f5cca749280bcf430a2232dfdce901c5",
+  "snapshotDigest": "3f0ea804f9be92aa92410a917364d44695ddc3ac1ccd03369eaed9e4b19037a6",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -778,6 +778,15 @@
     "bighist-6.7",
     "bighist-6.8",
     "bighist-6.9",
+    "bighist-7.1",
+    "bighist-7.2",
+    "bighist-7.3",
+    "bighist-7.4",
+    "bighist-7.5",
+    "bighist-7.6",
+    "bighist-7.7",
+    "bighist-7.8",
+    "bighist-7.9",
     "bioinf-1.1",
     "bioinf-1.10",
     "bioinf-1.11",
@@ -9073,12 +9082,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "f14773281e4dbf6510a8db89bd7bb0fb52f586b9e79f9d2015c9198d9e11fee8",
+  "dataDigest": "5d711803099621de064c893028887ac0921805559d7f8d609bcee0d03539d310",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of ling-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-ling7-content.json",
-    "evidenceSha256": "47e21dd48be1919878ebb7cc16ff73380d02ff6cc0a6021393b10a32c339502c",
-    "verificationPath": "docs/verification/wave-ling7.md"
+    "basis": "Source-backed author verification of bighist-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-bighist7-content.json",
+    "evidenceSha256": "79d0e11fc44e5558f78b67be20ee6bc9dadc06a7826e7ccc54fb9a0141cb69dc",
+    "verificationPath": "docs/verification/wave-bighist7.md"
   }
 }

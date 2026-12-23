@@ -1,0 +1,24 @@
+{
+  "checkedOn": "2026-12-23",
+  "sourceCommit": "bc063827f5cca749280bcf430a2232dfdce901c5",
+  "baseManifestSha256": "2bc66c30236cc991061c046d61ba8585b3b559120775125ed0f5fa72644fe7a1",
+  "retainedIdeas": 8763,
+  "addedIdeas": 9,
+  "mergedIdeas": 8772,
+  "addedIds": [
+    "bighist-7.1",
+    "bighist-7.2",
+    "bighist-7.3",
+    "bighist-7.4",
+    "bighist-7.5",
+    "bighist-7.6",
+    "bighist-7.7",
+    "bighist-7.8",
+    "bighist-7.9"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "3f0ea804f9be92aa92410a917364d44695ddc3ac1ccd03369eaed9e4b19037a6",
+  "dataDigest": "5d711803099621de064c893028887ac0921805559d7f8d609bcee0d03539d310",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}
