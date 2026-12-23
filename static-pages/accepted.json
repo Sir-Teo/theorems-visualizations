@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "dd97d9addf2463579b031e6eeedfb5902f851488",
-  "snapshotDigest": "25b40504dfb25690966fc473fb3583e549c797d17695c574a59bde93200d8dd3",
+  "acceptedCommit": "11cab3b2aa3852d75b17b8b40f2a62825d40836d",
+  "snapshotDigest": "7ea8d84ba9001644354ca8c229badd1375837a52973eae401ffa081cc58bb6c0",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -733,6 +733,15 @@
     "behav-7.6",
     "behav-7.7",
     "behav-7.8",
+    "behav-8.1",
+    "behav-8.2",
+    "behav-8.3",
+    "behav-8.4",
+    "behav-8.5",
+    "behav-8.6",
+    "behav-8.7",
+    "behav-8.8",
+    "behav-8.9",
     "bighist-1.1",
     "bighist-1.2",
     "bighist-1.3",
@@ -9144,12 +9153,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "5a45995be2a712bc6ff612351e815aaa3418dd05f52b590b2027f139b317f00e",
+  "dataDigest": "362d16df2307a446b52b97536eedde6ae8bc7bc7979d0e2664c8e126927cc216",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of soc-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-soc7-content.json",
-    "evidenceSha256": "d973a304d85c0f3bfa19c24b0ed17452160a79c387f74ee62ee2de9aca804c0b",
-    "verificationPath": "docs/verification/wave-soc7.md"
+    "basis": "Source-backed author verification of behav-8; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-behav8-content.json",
+    "evidenceSha256": "e3e7a56ccc777e1c3497813107c10adc477867c4fc87199ab3583de343de751e",
+    "verificationPath": "docs/verification/wave-behav8.md"
   }
 }

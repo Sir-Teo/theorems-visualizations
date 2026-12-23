@@ -1,0 +1,24 @@
+{
+  "checkedOn": "2026-12-23",
+  "sourceCommit": "11cab3b2aa3852d75b17b8b40f2a62825d40836d",
+  "baseManifestSha256": "c78ddbb24f0d131eb4b35ecb78f6d04e1fc4a55990aaad819cb9f8cbef5bc39a",
+  "retainedIdeas": 8834,
+  "addedIdeas": 9,
+  "mergedIdeas": 8843,
+  "addedIds": [
+    "behav-8.1",
+    "behav-8.2",
+    "behav-8.3",
+    "behav-8.4",
+    "behav-8.5",
+    "behav-8.6",
+    "behav-8.7",
+    "behav-8.8",
+    "behav-8.9"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "7ea8d84ba9001644354ca8c229badd1375837a52973eae401ffa081cc58bb6c0",
+  "dataDigest": "362d16df2307a446b52b97536eedde6ae8bc7bc7979d0e2664c8e126927cc216",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}
