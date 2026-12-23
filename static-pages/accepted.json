@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "839c757ab81d59196a3851cd4e3bf008b7cdb23e",
-  "snapshotDigest": "c0315de06147aefe34c1673e1c6212e48423175375d7585f1f1a7dc59860c3c8",
+  "acceptedCommit": "d41bcc01dd33ddfee0b141eb2c22b49949129732",
+  "snapshotDigest": "0cd4e81f4749b0dad986a3cf541014e0a67c00544267ff65076161f47ffef58a",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -4812,6 +4812,14 @@
     "micro-9.9",
     "ml-1.1a",
     "ml-1.1b",
+    "ml-10.1",
+    "ml-10.1a",
+    "ml-10.1b",
+    "ml-10.1c",
+    "ml-10.2",
+    "ml-10.2a",
+    "ml-10.3",
+    "ml-10.3a",
     "ml-2.1",
     "ml-2.1a",
     "ml-2.1b",
@@ -9498,12 +9506,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "0670a68f2d8d791e144374af8cc4c7b67216c6e8558ddce9bf97a985ace5e758",
+  "dataDigest": "96c4a877f23d7175e42523986312f427a0fd7813a540b513ef9365bbfc2f9cde",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of popgen-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-popgen7-content.json",
-    "evidenceSha256": "1812128c40d26aa88e386e58c1373c5656367d7ff97d5ac3ada69d619b065df3",
-    "verificationPath": "docs/verification/wave-popgen7.md"
+    "basis": "Source-backed author verification of ml-10; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-ml10-content.json",
+    "evidenceSha256": "fa2f8e471660e81c84e81cddac98d24cc8cfb54813788723c5189002102ffda4",
+    "verificationPath": "docs/verification/wave-ml10.md"
   }
 }
