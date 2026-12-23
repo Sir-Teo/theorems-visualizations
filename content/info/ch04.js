@@ -176,7 +176,7 @@ Moreover, when the sum is at most $1$ the code can be built greedily by listing 
       deps: ['info-4.1'],
       refs: ['Cover–Thomas §5.2'],
       tags: ['Kraft inequality', 'prefix codes'],
-      credit: 'L. G. Kraft, 1949 (MIT M.S. thesis; the converse and the extension to UD codes: McMillan, 1956)',
+      credit: 'L. G. Kraft, 1949 (MIT M.S. thesis: both directions for prefix codes, with an analysis Kraft credits to R. M. Redheffer); the extension to uniquely decodable codes: B. McMillan, 1956',
       links: { wikipedia: 'https://en.wikipedia.org/wiki/Kraft%E2%80%93McMillan_inequality' },
       viz(v) {
         const D = 5;
