@@ -380,8 +380,8 @@
     "scope": "local-preview",
     "author": "atlas-editor",
     "checkedOn": "2026-12-23",
-    "contentDigest": "56d3b8c357def61f3961d2c38e0e7e0d6fb6b43a188a53eba2cada9a7512bffc",
+    "contentDigest": "76aa5fac815fd3103a95630bcbacd0384c0563a2ae102731fb07e4aca1409d2c",
     "artifactDigest": "ff19c4a9828fd3b260c199c4963c1f85265be51d9cf59bd0c7e9e94aadd9f56e",
-    "evidencePath": "docs/verification/wave-epi7-paper2.md"
+    "evidencePath": "docs/verification/wave-tech8.md"
   }
 }

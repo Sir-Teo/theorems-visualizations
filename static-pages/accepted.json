@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "ebc2749c3a7425c90115890be2912666505cc41f",
-  "snapshotDigest": "50a30e827976f013d776eacbc104cd8a17be7cdb90de190f53b2fc40b1def4be",
+  "acceptedCommit": "8f57012abf47e1a8fd60a1a82bc53d2476eacf60",
+  "snapshotDigest": "44a14c2355ba2e49dee681d0be762000f22b22b97a1ead9fe9660a299ebb9185",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -8298,6 +8298,16 @@
     "tech-7.7",
     "tech-7.8",
     "tech-7.9",
+    "tech-8.1",
+    "tech-8.10",
+    "tech-8.2",
+    "tech-8.3",
+    "tech-8.4",
+    "tech-8.5",
+    "tech-8.6",
+    "tech-8.7",
+    "tech-8.8",
+    "tech-8.9",
     "thermo-1.1",
     "thermo-1.10",
     "thermo-1.11",
@@ -9153,12 +9163,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "8deb2e5f8629fda57226a18efa971b5d188dc3e443eb062ff679e7d6257d8748",
+  "dataDigest": "c4a9a8e526429296ec1399a54f5ddb04ab5f9671e74cb9122fcdfbf16ac1110b",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Correction of epi-7.10 from their sources; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-epi7-paper2-content.json",
-    "evidenceSha256": "93bc92d4c5461a308d5dee541890a118b29b28eae025d2ce39cde79f51d8005d",
-    "verificationPath": "docs/verification/wave-epi7-paper2.md"
+    "basis": "Source-backed author verification of tech-8; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-tech8-content.json",
+    "evidenceSha256": "4a5f86fbfe2b8025169ac932e8b2c91588d1674f7b66bbeaadd1ce0606501f0a",
+    "verificationPath": "docs/verification/wave-tech8.md"
   }
 }
