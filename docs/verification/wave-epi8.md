@@ -96,4 +96,4 @@ Three reviewers and a source check raised 41 findings, and a look at all picture
 
 ## Limits
 
-The pages explain methods and history and give no medical advice. Four small tables come from R packages under the GPL. They hold counts printed in medical papers; whether the owner wants to keep them on these terms or retype them from the papers is the owner’s decision. The words of several studies are known only from abstracts, and the pages say which. Links were requested once each.
+The pages explain methods and history and give no medical advice. Four small tables come from R packages under the GPL. They hold counts printed in medical papers; they are kept, with credit to the papers and the packages, under the rule for data in AUTHORING.md. The words of several studies are known only from abstracts, and the pages say which. Links were requested once each.
