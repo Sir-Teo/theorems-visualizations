@@ -56,8 +56,8 @@ Eight lessons with interactive views, 23 modes: weak learning, a class that is w
 | Control sweep at 320 and 1200 px | 96 settings: no script error, broken number, overflow or empty picture |
 | Share links | 80 links made in one page and opened in another: every readout and shown value the same; in 4 cases the stored position of a slider differed before rounding to the same step |
 | Looking | All 23 modes at 1200 px in light and at 320 px in dark |
-| Full suite, 12 shards from the working tree after integration | @@SUITE@@ |
-| `node scripts/smoke.mjs`, 272 routes, light and dark | @@SMOKE@@ |
+| Full suite, 12 shards from the working tree after integration | 7,327 tests at commit 4c68d963, on a quiet machine: 7,326 passed. The one failure was in the test of TOP 7.15 and not in a lesson: random moves can push vertices onto one border line, where the rule “the number of crossings is odd” does not apply, and the page says so. The test now allows for this; it passed 300 repeats |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | All 272 passed, no page error |
 
 ## Defects found and repaired
 
