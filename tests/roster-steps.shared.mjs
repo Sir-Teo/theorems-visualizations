@@ -1,0 +1,57 @@
+// The reading roster grows chapter by chapter. Older proofs must keep seeing the repository exactly as it was at their own step.
+// Each step has a fixture recording which bytes changed. Undoing the steps from the newest back rebuilds any earlier state,
+// and every state on the way is checked against its recorded hash. To integrate a new chapter, add its fixture name to STEPS.
+import fs from 'node:fs'; import path from 'node:path'; import assert from 'node:assert/strict'; import { createHash } from 'node:crypto';
+import { ROOT, loadAll } from '../scripts/lib.mjs'; import { projectIdeas, digest } from '../scripts/static-ideas.mjs';
+export const STEPS = ['wave6-bighist', 'wave6-geo'];
+export const sha = (b) => createHash('sha256').update(b).digest('hex');
+const loaded = new Map();
+export const step = (name) => { assert.ok(STEPS.includes(name), 'known roster step: ' + name); if (!loaded.has(name)) loaded.set(name, JSON.parse(fs.readFileSync(`${ROOT}/tests/fixtures/${name}-transition.json`))); return loaded.get(name); };
+
+/** Undo recorded edits. Each either replaces one value or swaps a run of array elements or object entries. */
+export function undo(value, edits) {
+  const holder = { root: structuredClone(value) };
+  for (const e of edits.toReversed()) {
+    const at = ['root', ...e.path], key = at.pop(), parent = at.reduce((o, k) => o[k], holder), now = parent[key];
+    if (e.kind === 'value') { assert.equal(sha(JSON.stringify(now)), e.after); parent[key] = e.before; }
+    else {
+      assert.equal(Array.isArray(now), e.kind === 'array'); const list = e.kind === 'array' ? now : Object.entries(now);
+      const removed = list.splice(e.start, e.count, ...structuredClone(e.before)); assert.equal(sha(JSON.stringify(removed)), e.after);
+      if (e.kind === 'object') parent[key] = Object.fromEntries(list);
+    }
+  }
+  return holder.root;
+}
+function original(name, bytes, row) {
+  assert.equal(sha(bytes), row.after, 'recorded bytes after the step: ' + name);
+  const text = JSON.stringify(undo(JSON.parse(bytes), row.edits), null, row.indent) + row.end;
+  assert.equal(sha(text), row.before, 'exact bytes before the step: ' + name); return Buffer.from(text);
+}
+const hashes = (map) => sha(JSON.stringify(Object.fromEntries(Object.entries(map).map(([k, b]) => [k, sha(b)]))));
+/** Generated data tree as path → bytes, with build timestamps removed, in the order the digest uses. */
+export function generatedTree(dir = ROOT + '/data') {
+  const files = {}; (function visit(pre) {
+    for (const e of fs.readdirSync(path.join(dir, pre), { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
+      const p = pre ? pre + '/' + e.name : e.name; if (e.isDirectory()) { visit(p); continue; }
+      let b = fs.readFileSync(path.join(dir, p)); if (['index.json', 'home.json'].includes(p)) { const x = JSON.parse(b); delete x.generated; b = Buffer.from(JSON.stringify(x)); } files[p] = b;
+    }
+  })(''); return files;
+}
+/** The repository as it was before (or, with after: true, just after) a roster step. */
+export function stateAt(name, { after = false } = {}) {
+  assert.ok(STEPS.includes(name), 'known roster step: ' + name);
+  const undone = STEPS.slice(STEPS.indexOf(name) + (after ? 1 : 0)).map(step).toReversed(); // newest first
+  const bytes = (file) => { const rel = path.relative(ROOT, path.resolve(ROOT, file)); return undone.reduce((b, t) => (Object.hasOwn(t.bindings, rel) ? original(rel, b, t.bindings[rel]) : b), fs.readFileSync(path.resolve(ROOT, file))); };
+  const generated = (files = generatedTree()) => undone.reduce((now, t) => {
+    assert.equal(hashes(now), t.data.after, 'complete generated tree after the step');
+    const was = Object.fromEntries(Object.entries(now).map(([k, b]) => [k, t.data.files[k] ? original(k, b, t.data.files[k]) : b]));
+    assert.equal(hashes(was), t.data.before, 'complete generated tree before the step'); return was;
+  }, files);
+  const load = async () => {
+    const data = await loadAll(), roster = JSON.parse(bytes('static-pages/accepted.json')), later = undone.flatMap((t) => t.addedIds), gone = new Set(later);
+    assert.equal(digest(projectIdeas(data, roster.ids, roster.aliases)), roster.snapshotDigest, 'every lesson of this state is unchanged');
+    assert.deepEqual(data.items.map((i) => i.id).sort(), [...roster.ids, ...later].sort());
+    return { ...data, items: data.items.filter((i) => !gone.has(i.id)) };
+  };
+  return { bytes, generated, load, dataDigest: () => hashes(generated()) };
+}

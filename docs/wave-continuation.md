@@ -9,7 +9,10 @@
 - `tests/wave6-bighist-pins.shared.mjs` undoes this integration for the older PHIL/TECH proofs. The next integration should add one such layer in front of it, not edit the recorded transition. Any edit to a rostered lesson changes the generated-data digest and needs the same step.
 - About 20 older tests read past commits with `git show`; in a shallow clone run `git fetch --unshallow origin` first.
 - `scripts/check-author-continuation.mjs` stops on `MASTER_PLAN.md`, which changed long before this work and was not touched here.
-- Still unwritten in Wave 6 (41): GEO6 (7), plus ODE6 (17) and ALG9 (17), whose unaccepted drafts live in an older shipping worktree. GEO6 is the natural next chapter.
+- **GEO6 is written and integrated** (7 lessons; roster 8,738 entries, 76 aliases). Evidence: [report](verification/wave6-geo.md) and [receipt](integration/wave6-geo-content.json). A desktop GEO6 draft may exist elsewhere; it was not seen or used.
+- Still unwritten in Wave 6 (34): ODE6 (17) and ALG9 (17), whose unaccepted drafts live in an older shipping worktree.
+- **How to integrate a new chapter without breaking older proofs:** commit the chapter, write its transition fixture, and add the fixture's name to `STEPS` in `tests/roster-steps.shared.mjs`. Older integration tests then rebuild their own state by undoing the later steps. Integrate last: any later edit to a rostered lesson changes the generated data.
+- In progress beyond Wave 6: FLUID9, waves and compressible flow (14 lessons).
 - Work is on branch `claude/serene-shannon-1r8xw0`. No pull request was opened.
 
 The notes below are older; this section replaces their status lines. Source stops and quality rules below still apply.

@@ -379,9 +379,9 @@
     "kind": "author-check",
     "scope": "local-preview",
     "author": "atlas-editor",
-    "checkedOn": "2026-12-22",
-    "contentDigest": "b74e1909e3bab2a83c69ac5249e70361e779f1a30a86eb4c9e27d495c29a2e4e",
+    "checkedOn": "2026-12-23",
+    "contentDigest": "a65fa70b4563f0048a13032c3aa09aa9082465e12628f21440f075abe7edefd3",
     "artifactDigest": "ff19c4a9828fd3b260c199c4963c1f85265be51d9cf59bd0c7e9e94aadd9f56e",
-    "evidencePath": "docs/verification/wave6-bighist.md"
+    "evidencePath": "docs/verification/wave6-geo.md"
   }
 }

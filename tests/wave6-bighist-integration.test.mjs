@@ -1,17 +1,18 @@
-import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
-import { ROOT, loadAll } from '../scripts/lib.mjs'; import { projectIdeas, selectFrozenIdeas, digest } from '../scripts/static-ideas.mjs';
-import { generatedDataDigest } from '../scripts/build-static-ideas.mjs'; import { journeyAuthorDigest } from '../scripts/check-journey-plans.mjs';
+import test from 'node:test'; import assert from 'node:assert/strict';
+import { projectIdeas, selectFrozenIdeas, digest } from '../scripts/static-ideas.mjs';
+import { stateAt } from './roster-steps.shared.mjs'; import { journeyAuthorDigest } from '../scripts/check-journey-plans.mjs';
 import { sha, transition, addedIds, undo, previousBytes, previousLoadAll } from './wave6-bighist-pins.shared.mjs';
-const bytes = (p) => fs.readFileSync(ROOT + '/' + p), now = (p) => JSON.parse(bytes(p)), was = (p) => JSON.parse(previousBytes(p));
+// "now" is the state just after this step; later chapters have grown the roster since.
+const after = stateAt('wave6-bighist', { after: true }), bytes = after.bytes, now = (p) => JSON.parse(bytes(p)), was = (p) => JSON.parse(previousBytes(p));
 const ACCEPTED = 'static-pages/accepted.json', omit = (o, keys) => Object.fromEntries(Object.entries(o).filter(([k]) => !keys.includes(k)));
 const MAY_CHANGE = { [ACCEPTED]: ['acceptedCommit', 'snapshotDigest', 'dataDigest', 'ids', 'sourceReconciliation'], 'docs/journeys/targets.json': ['acceptedCommit', 'snapshotDigest'], 'docs/journeys/plans.json': ['authorVerification'], 'curriculum/introductory.json': ['legacySnapshot'], 'program/deeper-routes.json': ['legacySnapshot', 'introductorySha256'] };
 
 test('the reading roster gains exactly the eleven BIGHIST6 lessons and keeps all 8,720 earlier projections', async () => {
-  const data = await loadAll(), a = now(ACCEPTED), b = was(ACCEPTED);
+  const data = await after.load(), a = now(ACCEPTED), b = was(ACCEPTED);
   assert.deepEqual(addedIds, Array.from({ length: 11 }, (_, i) => `bighist-6.${i + 1}`)); assert.equal(b.ids.length, 8720);
   assert.deepEqual(a.ids, [...b.ids, ...addedIds].sort()); assert.equal(new Set(a.ids).size, 8731); assert.deepEqual(data.items.map((i) => i.id).sort(), a.ids);
   assert.equal(digest(projectIdeas(data, b.ids, b.aliases)), b.snapshotDigest); assert.equal(digest(projectIdeas(data, a.ids, a.aliases)), a.snapshotDigest);
-  assert.equal(selectFrozenIdeas(data, a).selected.length, 8731); assert.equal(await generatedDataDigest(ROOT + '/data'), a.dataDigest);
+  assert.equal(selectFrozenIdeas(data, a).selected.length, 8731); assert.equal(after.dataDigest(), a.dataDigest);
   assert.equal(a.acceptedCommit, transition.sourceCommit); assert.equal(sha(bytes(a.sourceReconciliation.evidencePath)), a.sourceReconciliation.evidenceSha256); assert.ok(bytes(a.sourceReconciliation.verificationPath).length);
   assert.equal((await previousLoadAll()).items.length, 8720);
 });

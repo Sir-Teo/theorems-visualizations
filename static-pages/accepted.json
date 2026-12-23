@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "d53187cd4b9cffa345c6ac5beae51a9518891be9",
-  "snapshotDigest": "3e11e98767995d2e37f9594f51d6b0a8b899cb4293588871d099ea3ebbd392f4",
+  "acceptedCommit": "44213e38adf36eccbf7d07741dd4ada3ddd0c479",
+  "snapshotDigest": "9365ca45356a8bc058f07c29dcdb36471d95116a98b1d3be9b7433962003b146",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -2714,6 +2714,13 @@
     "geo-5.7",
     "geo-5.8",
     "geo-5.9",
+    "geo-6.1",
+    "geo-6.2",
+    "geo-6.3",
+    "geo-6.4",
+    "geo-6.5",
+    "geo-6.6",
+    "geo-6.7",
     "geog-1.1",
     "geog-1.10",
     "geog-1.2",
@@ -9041,12 +9048,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "d4993397f0413e7e093995d781c1258ebbd241e018361394e4ef913ad92f1cf1",
+  "dataDigest": "693b39d81b5149d97904399fc83c255647282b732fd014dd47712545cb75aa57",
   "sourceReconciliation": {
-    "checkedOn": "2026-12-22",
-    "basis": "Source-backed author verification of BIGHIST6; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave6-bighist-content.json",
-    "evidenceSha256": "73bb8c7dca0a3a11f67c8219eda1f9d54e9adfe0662491e361749e42e04fdec0",
-    "verificationPath": "docs/verification/wave6-bighist.md"
+    "checkedOn": "2026-12-23",
+    "basis": "Source-backed author verification of geo-6; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave6-geo-content.json",
+    "evidenceSha256": "7274de49cce7b8b6f3fc8aeaf7d79d967d2a047d49c4a9329ac565e97e20b56d",
+    "verificationPath": "docs/verification/wave6-geo.md"
   }
 }
