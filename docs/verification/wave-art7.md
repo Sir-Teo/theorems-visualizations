@@ -99,8 +99,8 @@ Ten lessons with interactive views, written and checked by their authors, then r
 | Control sweep at 320 and 1200 px | 120 settings: no script error, overflow or broken number. 100 share links reopened with the same text, except two in 7.5 where a rounded handle position moved the last figure by 0.1 line pitch |
 | Pixel accuracy | The dot pictures of 7.7 and 7.8 stay pure black and white at screen scales from 1 to 2.625 where tested; before the repair up to 28% of the pixels turned grey |
 | Looking | Every mode at 1200 px and at 320 px. Not every mode was seen in all four combinations of width and theme |
-| Full suite, 12 shards from the working tree after integration | @@SUITE@@ |
-| `node scripts/smoke.mjs`, 272 routes, light and dark | @@SMOKE@@ |
+| Full suite, 12 shards from the working tree after integration | 5,666 of 5,666 pass, in one run after CLIMATE8 was integrated (8,817 lessons). An earlier run, after CLIMATE7, had 6 failures in older byte-pin tests; see [the second correction](wave-climate8-paper.md) |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | 272 routes in each theme, 0 errors, on the same tree |
 
 ## Defects found and repaired
 

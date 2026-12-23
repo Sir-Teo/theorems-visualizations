@@ -107,8 +107,8 @@ Nine lessons with interactive views, written and checked by their authors, then 
 | `node scripts/check.mjs climate/9 --modes --quiet` | 9 lessons run in every mode, 0 failed, 0 warnings |
 | Control sweep at 320 and 1200 px | 108 settings: no script error, overflow or broken number. 90 share links reopened with the same text |
 | Looking | All 26 modes at 1200 px, in light or dark, by the integrating author; the agents also looked at narrow views. Not every mode was seen in all four combinations of width and theme |
-| Full suite, 12 shards from the working tree after integration | @@SUITE@@ |
-| `node scripts/smoke.mjs`, 272 routes, light and dark | @@SMOKE@@ |
+| Full suite, 12 shards from the working tree after integration | 5,666 of 5,666 pass, in one run after CLIMATE8 was integrated (8,817 lessons). An earlier run, after CLIMATE7, had 6 failures in older byte-pin tests; see [the second correction](wave-climate8-paper.md) |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | 272 routes in each theme, 0 errors, on the same tree |
 
 ## Defects found and repaired
 
