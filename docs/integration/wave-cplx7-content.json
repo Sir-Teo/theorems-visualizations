@@ -1,0 +1,26 @@
+{
+  "checkedOn": "2026-12-23",
+  "sourceCommit": "ff386e6a32ae5a38ead7e7d6828e172475b87e8b",
+  "baseManifestSha256": "3bb2fe428e65439258d490c4982abdaa75c30208e206ff587727e8fe72df28cc",
+  "retainedIdeas": 9167,
+  "addedIdeas": 11,
+  "mergedIdeas": 9178,
+  "addedIds": [
+    "cplx-7.1",
+    "cplx-7.2",
+    "cplx-7.3",
+    "cplx-7.4",
+    "cplx-7.5",
+    "cplx-7.6",
+    "cplx-7.7",
+    "cplx-7.8",
+    "cplx-7.9",
+    "cplx-7.10",
+    "cplx-7.11"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "c8943ccf071e4811d357ef6286205734a1da6058ef2f5d5f06910e6b6e85b3cc",
+  "dataDigest": "7cda0dcb7209011ff54e12c43cf89b7909ebb1985a755e072c4993a420d7d5ce",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}

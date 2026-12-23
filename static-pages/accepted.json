@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "760e143e336687d7b05e9b3a89619a07f92c356b",
-  "snapshotDigest": "02eebae16fcd07f60646f386ed8f1079403399c784caff09d3ad16e3195cca04",
+  "acceptedCommit": "ff386e6a32ae5a38ead7e7d6828e172475b87e8b",
+  "snapshotDigest": "c8943ccf071e4811d357ef6286205734a1da6058ef2f5d5f06910e6b6e85b3cc",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -1464,6 +1464,17 @@
     "cplx-6.7",
     "cplx-6.8",
     "cplx-6.9",
+    "cplx-7.1",
+    "cplx-7.10",
+    "cplx-7.11",
+    "cplx-7.2",
+    "cplx-7.3",
+    "cplx-7.4",
+    "cplx-7.5",
+    "cplx-7.6",
+    "cplx-7.7",
+    "cplx-7.8",
+    "cplx-7.9",
     "crypto-1.1",
     "crypto-1.10",
     "crypto-1.11",
@@ -9477,12 +9488,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "1e6e06d6f28e5c917cbc6a77e7316c370113bcd7cccbf27ae5a8ad67c1d6bb65",
+  "dataDigest": "7cda0dcb7209011ff54e12c43cf89b7909ebb1985a755e072c4993a420d7d5ce",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of ctrl-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-ctrl7-content.json",
-    "evidenceSha256": "5694553afde5274eef590cfe8c4272dab5ce3c0522a9b99fb0b97b014d670f07",
-    "verificationPath": "docs/verification/wave-ctrl7.md"
+    "basis": "Source-backed author verification of cplx-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-cplx7-content.json",
+    "evidenceSha256": "30b2f6c7a4863ffc05b59a2e0a7de690546c0815d77aa0b36b05ec131cea4c8f",
+    "verificationPath": "docs/verification/wave-cplx7.md"
   }
 }
