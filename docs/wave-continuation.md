@@ -23,7 +23,14 @@
 - **SOC7, collective intelligence, is written, reviewed and integrated** (6 lessons; roster 8,834 entries, 76 aliases). Evidence: [report](verification/wave-soc7.md) and [receipt](integration/wave-soc7-content.json).
 - **BEHAV8, nudges and choice architecture, is written, reviewed and integrated** (9 lessons; roster 8,843 entries, 76 aliases). Evidence: [report](verification/wave-behav8.md) and [receipt](integration/wave-behav8-content.json). Full suite over these three chapters: 5,787 tests, all passed, seven of them on a rerun of `tests/notebooks-ui.test.mjs` after it could not get a browser. Smoke test: 272 routes in each theme, 0 errors.
 - EPI 7.10 is [corrected](verification/wave-epi7-paper.md): it said that nobody disputed the model of Ioannidis 2005.
-- In progress next: EPI7 (statistics for epidemiology, 6 lessons), GEO7 (instabilities and turbulence, 6) and TECH8 (textiles, railways and steamships, 10), all written and under review. Researched after them: PSYCH7 (motion and multisensory perception), PHIL7 (probability puzzles) and ASTRO7 (star formation and stellar evolution).
+- **TECH8, textiles, railways and steamships, is written, reviewed and integrated** (10 lessons; roster 8,853 entries, 76 aliases). Evidence: [report](verification/wave-tech8.md) and [receipt](integration/wave-tech8-content.json).
+- **EPI7, statistics for epidemiology, is written, reviewed and integrated** (6 lessons; roster 8,859 entries, 76 aliases). Evidence: [report](verification/wave-epi7.md) and [receipt](integration/wave-epi7-content.json).
+- **GEO7, instabilities and turbulence, is written, reviewed and integrated** (6 lessons; roster 8,865 entries, 76 aliases). Evidence: [report](verification/wave-geo7.md) and [receipt](integration/wave-geo7-content.json).
+- **PHIL7, probability puzzles and self-location, is written, reviewed and integrated** (11 lessons; roster 8,876 entries, 76 aliases). Evidence: [report](verification/wave-phil7.md) and [receipt](integration/wave-phil7-content.json).
+- **PSYCH7, motion and multisensory perception, is written, reviewed and integrated** (10 lessons; roster 8,886 entries, 76 aliases). Evidence: [report](verification/wave-psych7.md) and [receipt](integration/wave-psych7-content.json).
+- **ASTRO7, star formation and stellar evolution, is written, reviewed and integrated** (13 lessons; roster 8,899 entries, 76 aliases). Evidence: [report](verification/wave-astro7.md) and [receipt](integration/wave-astro7-content.json). Full suite over these six chapters: 6,050 of 6,050. Smoke test: 272 routes in each theme, 0 errors.
+- EPI 7.10 was corrected a second time ([report](verification/wave-epi7-paper2.md)).
+- In progress next: GEOL7 (seismic waves, 10 lessons) and PHYSIO7 (the kidney, 12), being written. In research: LING8 (language change, 16) and AERO7 (propulsion, 9).
 - Work is on branch `claude/serene-shannon-1r8xw0`. No pull request was opened.
 
 The notes below are older; this section replaces their status lines. Source stops and quality rules below still apply.

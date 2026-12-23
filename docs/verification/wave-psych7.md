@@ -102,8 +102,8 @@ Ten lessons with interactive views, 28 modes. Written and checked by their autho
 | Control sweep at 320 and 1200 px | 120 settings, run three times: no script error or broken number. The first run reported once that the page of 7.5 was wider than 320 px. Two further full runs, 400 random settings and 12 fresh loads did not show it again, so its cause is not known |
 | Share links | 100 links reopened with the same readout. The reader’s own marks in 7.1 and 7.9 are left out of links on purpose, and the pages say so |
 | Looking | All 28 modes at 1200 px in light and at 320 px in dark |
-| Full suite, 12 shards from the working tree after integration | @@SUITE@@ |
-| `node scripts/smoke.mjs`, 272 routes, light and dark | @@SMOKE@@ |
+| Full suite, 12 shards from the working tree after integration | 6,050 of 6,050 tests passed, run once over the six chapters TECH8, EPI7, GEO7, PHIL7, PSYCH7 and ASTRO7 together |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | 272 of 272 passed in each theme |
 
 ## Defects found and repaired
 

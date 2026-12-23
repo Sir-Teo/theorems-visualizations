@@ -131,8 +131,8 @@ Thirteen lessons with interactive views, 39 modes. Lesson 7.15 existed before an
 | Control sweep at 320 and 1200 px | 156 settings: no script error, broken number, overflow or empty picture |
 | Share links | 130 links reopened with the same readout. In two views a slider thumb comes back shifted by less than one step |
 | Looking | All 39 modes at 1200 px in light and at 320 px in dark |
-| Full suite, 12 shards from the working tree after integration | @@SUITE@@ |
-| `node scripts/smoke.mjs`, 272 routes, light and dark | @@SMOKE@@ |
+| Full suite, 12 shards from the working tree after integration | 6,050 of 6,050 tests passed, run once over the six chapters TECH8, EPI7, GEO7, PHIL7, PSYCH7 and ASTRO7 together |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | 272 of 272 passed in each theme |
 
 ## Defects found and repaired
 

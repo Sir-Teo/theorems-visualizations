@@ -69,8 +69,8 @@ Six lessons with interactive views, 18 modes. Written and checked by their autho
 | Control sweep at 320 and 1200 px | 72 settings: no script error, overflow or broken number |
 | Share links | 60 links reopened. In nine of them, all in 7.4, the readout differed only because the simulation was still running; the reviewers compared those states after the runs had finished and found them the same |
 | Looking | All 18 modes at 1200 px in light and at 320 px in dark |
-| Full suite, 12 shards from the working tree after integration | @@SUITE@@ |
-| `node scripts/smoke.mjs`, 272 routes, light and dark | @@SMOKE@@ |
+| Full suite, 12 shards from the working tree after integration | 6,050 of 6,050 tests passed, run once over the six chapters TECH8, EPI7, GEO7, PHIL7, PSYCH7 and ASTRO7 together |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | 272 of 272 passed in each theme |
 
 ## Defects found and repaired
 
