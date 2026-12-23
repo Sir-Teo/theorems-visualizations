@@ -72,7 +72,7 @@ Twenty lessons with interactive views, 60 modes. Written and checked by their au
 
 Five reviewers and two source checks raised 72 findings, and a look at all pictures raised one group of layout faults for each of the five authors. Other agents reproduced each one before changing anything; all were upheld, at least in part, and repaired. The most serious:
 
-- **7.7:** the statement said that one piece of wire gives a field that no steady current can make; mathematically it can, if charge is fed in and taken out along all directions.
+- **7.7:** the statement said that one piece of wire gives a field that no steady current can make; mathematically it can, if the current returns evenly through a conducting medium all round.
 - **7.2:** electrons were drawn circling in the sense of positive charges, and a button for a historical run used a field that lets no ion through. Dates and radius now follow Livingston’s thesis.
 - **7.3:** a check that is true by construction was presented as a result, and an error was said to vanish with more steps when it does not within the slider’s range.
 - **7.4:** speeds above that of light were counted as passing the slit.
