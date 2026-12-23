@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "79453e304143692ea48d7c27d0db7f823043fd3c",
-  "snapshotDigest": "f15440502438bcda51f736125689b51fd0e0a84c4537f009debc409b86ec2005",
+  "acceptedCommit": "19ab962ec32bfc54f91cff9ba6dec79f0ba80b3e",
+  "snapshotDigest": "e3d835c553b7217194277d8660f8b8879b1c3c7ef5a7cda24b877b2d16935590",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -5553,6 +5553,20 @@
     "opt-6.7",
     "opt-6.8",
     "opt-6.9",
+    "opt-7.1",
+    "opt-7.10",
+    "opt-7.11",
+    "opt-7.12",
+    "opt-7.13",
+    "opt-7.14",
+    "opt-7.2",
+    "opt-7.3",
+    "opt-7.4",
+    "opt-7.5",
+    "opt-7.6",
+    "opt-7.7",
+    "opt-7.8",
+    "opt-7.9",
     "pchem-1.1",
     "pchem-1.10",
     "pchem-1.11",
@@ -9523,12 +9537,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "2db74e92d9978e76a407e68b7f956f2926d41b23b9dec2dd0fd18e76b3806ab1",
+  "dataDigest": "980cacdf62f810d840759f466212e9476d556976228595a36939460eeab2e590",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of top-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-top7-content.json",
-    "evidenceSha256": "acbd7442b32f616558eddf9ab65209e7d99b54e11e56f89d34abcfa293b64f1d",
-    "verificationPath": "docs/verification/wave-top7.md"
+    "basis": "Source-backed author verification of opt-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-opt7-content.json",
+    "evidenceSha256": "8d61bb112f8a9dda61e3ac8fced03cac3aaac36de330fbf8f3129710be5832c7",
+    "verificationPath": "docs/verification/wave-opt7.md"
   }
 }
