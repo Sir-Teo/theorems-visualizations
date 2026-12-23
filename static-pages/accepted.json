@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "96a4d9dacd83a2a5ad949a0a9b4c1adf813eec47",
-  "snapshotDigest": "bf501308dc4754576097d0e7b76246061722fdfee6f9c51ef54e5b7d1f001d07",
+  "acceptedCommit": "7d5b49534fb82efcdec7e361a872e9cea2f038c1",
+  "snapshotDigest": "c569e0c4ab89e651287ed98fa7764cbce955c32bc639d380d1286178ab172b92",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -3778,6 +3778,17 @@
     "ling-6.7",
     "ling-6.8",
     "ling-6.9",
+    "ling-7.1",
+    "ling-7.10",
+    "ling-7.11",
+    "ling-7.2",
+    "ling-7.3",
+    "ling-7.4",
+    "ling-7.5",
+    "ling-7.6",
+    "ling-7.7",
+    "ling-7.8",
+    "ling-7.9",
     "logic-1.1",
     "logic-1.10",
     "logic-1.11",
@@ -9062,12 +9073,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "f24f1bcfae40f952c485a6a9de13b60fb435e2c6ac8bdc25da3aa56bbd7477e3",
+  "dataDigest": "f14773281e4dbf6510a8db89bd7bb0fb52f586b9e79f9d2015c9198d9e11fee8",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of fluid-9; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-fluid9-content.json",
-    "evidenceSha256": "5f8445ee3a856422637b1e12f9fdf77e78c77977f4b1f7dfe12c1e967b80de95",
-    "verificationPath": "docs/verification/wave-fluid9.md"
+    "basis": "Source-backed author verification of ling-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-ling7-content.json",
+    "evidenceSha256": "47e21dd48be1919878ebb7cc16ff73380d02ff6cc0a6021393b10a32c339502c",
+    "verificationPath": "docs/verification/wave-ling7.md"
   }
 }
