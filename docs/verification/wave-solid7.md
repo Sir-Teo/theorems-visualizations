@@ -69,8 +69,8 @@ Eleven lessons with interactive views, 33 modes, from the curvature of a beam to
 | Control sweep at 320 and 1200 px | 132 settings: no script error, broken number, overflow or empty picture |
 | Share links | 110 links reopened, no difference |
 | Looking | All 33 modes at 1200 px in light and at 320 px in dark |
-| Full suite, 12 shards from the working tree after integration | @@SUITE@@ |
-| `node scripts/smoke.mjs`, 272 routes, light and dark | @@SMOKE@@ |
+| Full suite, 12 shards from the working tree after integration | 6,689 of 6,702 tests passed in the first run (6 chapters together: SIG 7, REL 7, MACRO 7, ML 8, STOCH 7, SOLID 7). The other 13, in `journeys-ui` and `notebooks-ui`, stopped before testing anything because two other browsers were open; run again alone in a clean clone of the same commit, all 13 passed |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | 0 routes with errors |
 
 ## Defects found and repaired
 
