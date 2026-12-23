@@ -1,5 +1,19 @@
 # Content waves: compact execution handoff
 
+## Current state — 2026-12-23
+
+**BIGHIST6, "The Malthusian world", is written, reviewed and in the reading roster: 8,731 entries, 76 aliases.** All 8,720 earlier lesson projections are unchanged. Availability is 1,016 of 1,057: 36 historical independent acceptances plus 980 author-verified lessons. No new independent acceptance is claimed. `bighist-6.10` keeps `verify: true` because its paper was not read.
+
+- Evidence, sources and limits: [wave6-bighist.md](verification/wave6-bighist.md).
+- Full suite: 5,286 of 5,286 pass, run in shards from the working tree. Smoke test: 272 routes in each theme, 0 errors.
+- `tests/wave6-bighist-pins.shared.mjs` undoes this integration for the older PHIL/TECH proofs. The next integration should add one such layer in front of it, not edit the recorded transition. Any edit to a rostered lesson changes the generated-data digest and needs the same step.
+- About 20 older tests read past commits with `git show`; in a shallow clone run `git fetch --unshallow origin` first.
+- `scripts/check-author-continuation.mjs` stops on `MASTER_PLAN.md`, which changed long before this work and was not touched here.
+- Still unwritten in Wave 6 (41): GEO6 (7), plus ODE6 (17) and ALG9 (17), whose unaccepted drafts live in an older shipping worktree. GEO6 is the natural next chapter.
+- Work is on branch `claude/serene-shannon-1r8xw0`. No pull request was opened.
+
+The notes below are older; this section replaces their status lines. Source stops and quality rules below still apply.
+
 ## Continuation — 2026-10-25
 
 **Current2026-10-27 release verification: PHIL6eleven and TECH7fourteen are complete; availability1005/1057=36historical independent+969additional author-verified. Reading8720/76aliases retains every8695prior complete projection and allfour ordered route arrays. The immutable export631b5e087c02493c7df56090021c2cb8f0145676 passes5269/5269Node22.23.3tests ALONE/fileconcurrency1 and272productionroutes/theme; all7316archive/sourcepins remain exact and owned jobs are closed. Finalization changes only the integration MD/JSON and this mutable handoff. TECH7 has684independent cases/69893comparisons,56current ordinary and56complete native layouts, 880trustedShares and422currentPNGtargets qualified through99actual original-detail sheets plus9whole-source views. PHIL6 has1458independent cases,44complete native layouts and340personally qualified regions. User-authorized releasePR25 https://github.com/Sir-Teo/theorems-visualizations/pull/25 is pushed and attached; perform normal expected-head main merge after final-head CI inspection, and record fetched merged-tree equality. Candidate hosted checks neverstarted dueaccount billing/spendinglimit; no hosted CI pass is claimed. Previous ARCH/LING PR24/main55241f1f is complete. Continue BIGHIST6eleven locally after this release, without stopping. All inherited source stops and highest visual-quality requirements remain binding.**

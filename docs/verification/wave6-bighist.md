@@ -27,6 +27,8 @@ Eleven lessons with interactive views, written and checked by their author, then
 | `tests/wave6-bighist-chapter.test.mjs` | Every frozen identity, prerequisite and paper record matches the wave plan and syllabus |
 | `scripts/check.mjs bighist/6 --modes` | 11 lessons, 0 failures, 0 formula, blank-panel or quality warnings |
 | Control sweep, 320 px and 1200 px | 132 states at slider minimum, maximum and random settings: no script errors, invalid numbers or overflow. 110 shared links reopened with identical controls and readouts |
+| Full test suite, in shards | 5,286 of 5,286 pass, including every earlier preservation test |
+| Smoke test | 272 routes in each theme, 0 errors |
 | Screenshots viewed | All lessons on wide and narrow screens, in light and dark themes, at default settings |
 
 ## Defects found and repaired

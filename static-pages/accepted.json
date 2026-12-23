@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "952469b156f0bb9a926ceb2f772aef2151191b56",
-  "snapshotDigest": "9baee7f62b3f22e67cd10194803127576c3d6bb0a9bb495e60681686b88fa027",
+  "acceptedCommit": "d53187cd4b9cffa345c6ac5beae51a9518891be9",
+  "snapshotDigest": "3e11e98767995d2e37f9594f51d6b0a8b899cb4293588871d099ea3ebbd392f4",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -767,6 +767,17 @@
     "bighist-5.7",
     "bighist-5.8",
     "bighist-5.9",
+    "bighist-6.1",
+    "bighist-6.10",
+    "bighist-6.11",
+    "bighist-6.2",
+    "bighist-6.3",
+    "bighist-6.4",
+    "bighist-6.5",
+    "bighist-6.6",
+    "bighist-6.7",
+    "bighist-6.8",
+    "bighist-6.9",
     "bioinf-1.1",
     "bioinf-1.10",
     "bioinf-1.11",
@@ -9030,12 +9041,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "7b664022ccd1fc5fec93c9214d0d28c219ef953c75fdb57d39786c91235de3c7",
+  "dataDigest": "d4993397f0413e7e093995d781c1258ebbd241e018361394e4ef913ad92f1cf1",
   "sourceReconciliation": {
-    "checkedOn": "2026-10-27",
-    "basis": "Source-backed author verification of PHIL6 and TECH7 under the continuous content goal; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave6-phil-tech-content.json",
-    "evidenceSha256": "b3c2433209a147b8168166b28fcf49f10e1fe5277d919c23504df9066fdf49b8",
-    "verificationPath": "docs/verification/wave6-phil-tech-integration.md"
+    "checkedOn": "2026-12-22",
+    "basis": "Source-backed author verification of BIGHIST6; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave6-bighist-content.json",
+    "evidenceSha256": "73bb8c7dca0a3a11f67c8219eda1f9d54e9adfe0662491e361749e42e04fdec0",
+    "verificationPath": "docs/verification/wave6-bighist.md"
   }
 }
