@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "db5f64526f2f3d2c2f9543a944c3a15489fc2074",
-  "snapshotDigest": "1573a062f2c45cdf5976010c9148bba0dae56149afe689fa4e0049e54d75abb8",
+  "acceptedCommit": "760e143e336687d7b05e9b3a89619a07f92c356b",
+  "snapshotDigest": "02eebae16fcd07f60646f386ed8f1079403399c784caff09d3ad16e3195cca04",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -1625,6 +1625,24 @@
     "ctrl-6.7",
     "ctrl-6.8",
     "ctrl-6.9",
+    "ctrl-7.1",
+    "ctrl-7.10",
+    "ctrl-7.11",
+    "ctrl-7.12",
+    "ctrl-7.13",
+    "ctrl-7.14",
+    "ctrl-7.15",
+    "ctrl-7.16",
+    "ctrl-7.17",
+    "ctrl-7.18",
+    "ctrl-7.2",
+    "ctrl-7.3",
+    "ctrl-7.4",
+    "ctrl-7.5",
+    "ctrl-7.6",
+    "ctrl-7.7",
+    "ctrl-7.8",
+    "ctrl-7.9",
     "deep-1.1",
     "deep-1.10",
     "deep-1.2",
@@ -9459,12 +9477,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "21c96ff7d14148d433942ef042333fcf1e70cb18bd0c92335f63f0b0d43a368f",
+  "dataDigest": "1e6e06d6f28e5c917cbc6a77e7316c370113bcd7cccbf27ae5a8ad67c1d6bb65",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of crypto-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-crypto7-content.json",
-    "evidenceSha256": "af9d7ab543099ed31d570a3e64d3f3984f0be0d98a58eb7d12858414c724f9bf",
-    "verificationPath": "docs/verification/wave-crypto7.md"
+    "basis": "Source-backed author verification of ctrl-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-ctrl7-content.json",
+    "evidenceSha256": "5694553afde5274eef590cfe8c4272dab5ce3c0522a9b99fb0b97b014d670f07",
+    "verificationPath": "docs/verification/wave-ctrl7.md"
   }
 }
