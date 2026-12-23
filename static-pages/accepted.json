@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "fbc5f72b4157faa0aa1766828b224a74fafb6778",
-  "snapshotDigest": "84d28dc57f2f65d6c1f3d1c974a6c4e5336a8414c58133c6fce1c2b217acae4d",
+  "acceptedCommit": "6436e5f2eca3dc3fe4b8074c91081ed8c8a7da31",
+  "snapshotDigest": "0acb4abc0326b9b0818a45389be3db8cee8507d14e05377cc117906083857775",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -5757,6 +5757,18 @@
     "physio-6.7",
     "physio-6.8",
     "physio-6.9",
+    "physio-7.1",
+    "physio-7.10",
+    "physio-7.11",
+    "physio-7.12",
+    "physio-7.2",
+    "physio-7.3",
+    "physio-7.4",
+    "physio-7.5",
+    "physio-7.6",
+    "physio-7.7",
+    "physio-7.8",
+    "physio-7.9",
     "pl-1.1",
     "pl-1.10",
     "pl-1.11",
@@ -9219,12 +9231,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "16e70c8d3f5dd0f09b2afb8789c3e6177c8c5471eabd21fbb0d7a7cdb783eac4",
+  "dataDigest": "84479cf012227a557bce4c3ea7d4982c0ee89ad2b2df7686d99bb577ad582ff5",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of geol-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-geol7-content.json",
-    "evidenceSha256": "4a38bcdad852c25303c72a3539d5e1d6d9e9489ebd7121433b998e8d6b7b60be",
-    "verificationPath": "docs/verification/wave-geol7.md"
+    "basis": "Source-backed author verification of physio-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-physio7-content.json",
+    "evidenceSha256": "8fac33e5b84e3b57b46df50389e6f8c9e4fe078db7d47e0db3a3a118f91ebe9d",
+    "verificationPath": "docs/verification/wave-physio7.md"
   }
 }

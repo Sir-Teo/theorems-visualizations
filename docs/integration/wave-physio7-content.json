@@ -1,0 +1,27 @@
+{
+  "checkedOn": "2026-12-23",
+  "sourceCommit": "6436e5f2eca3dc3fe4b8074c91081ed8c8a7da31",
+  "baseManifestSha256": "0622880f8f21b25efaec8df36df9f8b8a8bcd3c13cc6912d04af658e70e8f2de",
+  "retainedIdeas": 8909,
+  "addedIdeas": 12,
+  "mergedIdeas": 8921,
+  "addedIds": [
+    "physio-7.1",
+    "physio-7.2",
+    "physio-7.3",
+    "physio-7.4",
+    "physio-7.5",
+    "physio-7.6",
+    "physio-7.7",
+    "physio-7.8",
+    "physio-7.9",
+    "physio-7.10",
+    "physio-7.11",
+    "physio-7.12"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "0acb4abc0326b9b0818a45389be3db8cee8507d14e05377cc117906083857775",
+  "dataDigest": "84479cf012227a557bce4c3ea7d4982c0ee89ad2b2df7686d99bb577ad582ff5",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}
