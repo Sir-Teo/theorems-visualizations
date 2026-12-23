@@ -65,8 +65,8 @@ Twenty lessons with interactive views, 60 modes. Written and checked by their au
 | Control sweep at 320 and 1200 px | 240 settings: no script error, broken number, overflow or empty picture |
 | Share links | 200 links reopened. Eight links of 7.7 came back with numbers up to about 1% different, because the page saved the preset wire with rounded coordinates; repaired, and 7.7 was swept twice more without a difference. One other link differed only in the raw position of a slider |
 | Looking | All 60 modes at 1200 px in light and at 320 px in dark |
-| Full suite, 12 shards from the working tree after integration | @@SUITE@@ |
-| `node scripts/smoke.mjs`, 272 routes, light and dark | @@SMOKE@@ |
+| Full suite, 12 shards from the working tree after integration | 6,407 tests: 6,401 passed in the run. The other six, all in `tests/domain-navigation-ui.test.mjs`, did not start, because other programs on the machine kept more than two browsers open; run again alone on a clean copy of the same version, all six passed |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | 272 routes in each theme, no errors |
 
 ## Defects found and repaired
 

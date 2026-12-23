@@ -34,7 +34,12 @@
 - **PHYSIO7, the kidney, is written, reviewed and integrated** (12 lessons; roster 8,921 entries, 76 aliases). Evidence: [report](verification/wave-physio7.md) and [receipt](integration/wave-physio7-content.json).
 - **AERO7, propulsion, is written, reviewed and integrated** (9 lessons; roster 8,930 entries, 76 aliases). Evidence: [report](verification/wave-aero7.md) and [receipt](integration/wave-aero7-content.json).
 - **LING8, how languages change, is written, reviewed and integrated** (16 lessons; roster 8,946 entries, 76 aliases). Evidence: [report](verification/wave-ling8.md) and [receipt](integration/wave-ling8-content.json). Full suite over these four chapters: 6,222 of 6,222. Smoke test: 272 routes in each theme, 0 errors.
-- In progress next: ML7 (nonuniform learnability, 16 lessons), TOC7 (Turing machines, 12) and EM7 (magnetostatics, 20), written and in review. Researched: STOCH7 (Markov chain Monte Carlo, 11), SIG7 (sampling, 17) and REL7 (curved spacetime, 13).
+- **ML7, nonuniform learnability, is written, reviewed and integrated** (16 lessons; roster 8,962 entries, 76 aliases). Evidence: [report](verification/wave-ml7.md) and [receipt](integration/wave-ml7-content.json).
+- **TOC7, Turing machines, is written, reviewed and integrated** (12 lessons; roster 8,974 entries, 76 aliases). Evidence: [report](verification/wave-toc7.md) and [receipt](integration/wave-toc7-content.json).
+- **EM7, magnetostatics, is written, reviewed and integrated** (20 lessons; roster 8,994 entries, 76 aliases). Evidence: [report](verification/wave-em7.md) and [receipt](integration/wave-em7-content.json). Full suite over the three chapters: all 6,407 tests passed, six of them in a second run because no browser was free in the first; smoke test clean.
+- INFO 4.3 was corrected: the credit for the two directions of the Kraft inequality ([report](verification/wave-info4-kraft.md)).
+- **SIG7, sampling (17 lessons), and REL7, curved spacetime (13), are written, reviewed and integrated** (roster 9,024 entries). Evidence: [SIG7](verification/wave-sig7.md), [REL7](verification/wave-rel7.md). Their full suite run follows together with STOCH7.
+- In progress next: STOCH7 (Markov chain Monte Carlo, 11 lessons), MACRO7 (the short run, 16) and ML8 (the runtime of learning, 8), written and in review; SOLID7 (beam deflection and plates, 11), written. NT7 (geometry of numbers and Diophantine approximation, 14) is being written; ML9 (linear predictors, 9) and EPI8 (randomized trials, 9) are researched.
 - Work is on branch `claude/serene-shannon-1r8xw0`. No pull request was opened.
 
 The notes below are older; this section replaces their status lines. Source stops and quality rules below still apply.
