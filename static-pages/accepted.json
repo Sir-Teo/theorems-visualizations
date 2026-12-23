@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "7752ee3ae8c90a75f5a1833fc8ea8dcbc8efaa63",
-  "snapshotDigest": "1164a4ca0968001418bd54e91414bcd7cd679281798e5eedaa338cc09a4d8d03",
+  "acceptedCommit": "8fc5af18104b96e70b9c63b30a564251b53fba54",
+  "snapshotDigest": "dca33a3bd01d69df20f41881563eb84539c8b45542c04a36607b3f301e2176e5",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -8645,8 +8645,20 @@
     "toc-6.7",
     "toc-6.8",
     "toc-6.9",
+    "toc-7.1",
+    "toc-7.10",
+    "toc-7.11",
+    "toc-7.12",
     "toc-7.13",
     "toc-7.14",
+    "toc-7.2",
+    "toc-7.3",
+    "toc-7.4",
+    "toc-7.5",
+    "toc-7.6",
+    "toc-7.7",
+    "toc-7.8",
+    "toc-7.9",
     "top-1.1",
     "top-1.10",
     "top-1.11",
@@ -9272,12 +9284,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "dee3a81a376b3b65cf7356ef7bfe9ff3040d466e99ace3a1ce5d13891272e226",
+  "dataDigest": "a32aba9a0873e617d27161e20310236689a1d942c8efe2c70d3ce7e2bcf85405",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Correction of info-4.3 from their sources; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-info4-kraft-content.json",
-    "evidenceSha256": "6e627eadbed764c26cc90e1b5745a0e928116ed3169948d8d802a77ce52c4a28",
-    "verificationPath": "docs/verification/wave-info4-kraft.md"
+    "basis": "Source-backed author verification of toc-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-toc7-content.json",
+    "evidenceSha256": "5879f7a7567eb2a35e884b97967320e9f28cff797fa26c9e03d190c96ea526e8",
+    "verificationPath": "docs/verification/wave-toc7.md"
   }
 }
