@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "7a97e6411ae2abe279f5f6e02f4e3f83d9bbc9d7",
-  "snapshotDigest": "534095b25541b1fa5ea1850d14ee7e0dbb34a9c1d9168a47b4f2b41c7384054f",
+  "acceptedCommit": "a1dd11d671e269cd5ac1ffccbc9332b2c9873848",
+  "snapshotDigest": "ec0f24c1ce507d718bc61f16ef99d791caa0c5cc729b4b981140e08810956857",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -4093,6 +4093,22 @@
     "macro-6.5",
     "macro-6.6",
     "macro-6.7",
+    "macro-7.1",
+    "macro-7.10",
+    "macro-7.11",
+    "macro-7.12",
+    "macro-7.13",
+    "macro-7.14",
+    "macro-7.15",
+    "macro-7.16",
+    "macro-7.2",
+    "macro-7.3",
+    "macro-7.4",
+    "macro-7.5",
+    "macro-7.6",
+    "macro-7.7",
+    "macro-7.8",
+    "macro-7.9",
     "macro-9.11",
     "mat-1.1",
     "mat-1.2",
@@ -9334,12 +9350,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "b0ea67d0eb92003e56f8798a5a0d9b5839ab9bf4abcb5d2a4d3d3805847359bf",
+  "dataDigest": "ce63a540f4fe9343144a11af5189f70c14a14dfe5bc49bde13b1551a0b4260d3",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of rel-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-rel7-content.json",
-    "evidenceSha256": "986c625e96990bb491569566eed61a8d3773cb095e1b179dbcc8b50ec8639c7c",
-    "verificationPath": "docs/verification/wave-rel7.md"
+    "basis": "Source-backed author verification of macro-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-macro7-content.json",
+    "evidenceSha256": "e4bab9cdcb892663ac9d1f015be7b804ba5f26f48ba75654677514cdf00d4d13",
+    "verificationPath": "docs/verification/wave-macro7.md"
   }
 }

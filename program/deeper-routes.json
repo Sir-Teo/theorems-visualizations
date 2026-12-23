@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "version": "1.0.0",
-  "legacySnapshot": "534095b25541b1fa5ea1850d14ee7e0dbb34a9c1d9168a47b4f2b41c7384054f",
-  "introductorySha256": "12bc943b35286229141fd37b4097501c7df99812f9cdbb4d4aa818e6e73cf4c7",
+  "legacySnapshot": "ec0f24c1ce507d718bc61f16ef99d791caa0c5cc729b4b981140e08810956857",
+  "introductorySha256": "da24c2fb907d23dd9b67bf9f141348761dd51327c0f6c80dd9b94b5e211579ff",
   "scope": "Thirty curated extensions with exact accepted targets and computed prerequisite paths. Method-focused links for underrepresented fields are explicitly bounded; no complete field syllabus is claimed.",
   "routes": [
     {
