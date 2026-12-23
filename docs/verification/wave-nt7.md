@@ -90,8 +90,8 @@ Fourteen lessons with interactive views, 42 modes, from lattices and Pick’s th
 | Control sweep at 320 and 1200 px | 168 settings: no script error, broken number, overflow or empty picture |
 | Share links | 140 links reopened: no text differs; in six, only the unrounded position of a slider differs |
 | Looking | All 42 modes at 1200 px in light and at 320 px in dark |
-| Full suite, 12 shards from the working tree after integration | @@SUITE@@ |
-| `node scripts/smoke.mjs`, 272 routes, light and dark | @@SMOKE@@ |
+| Full suite, 12 shards after integration | 6,854 tests, 6,854 passed, 0 failed (NT 7, ML 9 and EPI 8 together; run from a clean clone of the integrated commit) |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | 0 routes with errors |
 
 ## Defects found and repaired
 
