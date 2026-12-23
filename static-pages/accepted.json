@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "51739b83662442ad1110025fd0454846e9b0800b",
-  "snapshotDigest": "0dbe956ce8c8644c4e7bf13dea678c4de525b676b450c359bdf2e620cac891e8",
+  "acceptedCommit": "7a97e6411ae2abe279f5f6e02f4e3f83d9bbc9d7",
+  "snapshotDigest": "534095b25541b1fa5ea1850d14ee7e0dbb34a9c1d9168a47b4f2b41c7384054f",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -7692,6 +7692,19 @@
     "rel-6.7",
     "rel-6.8",
     "rel-6.9",
+    "rel-7.1",
+    "rel-7.10",
+    "rel-7.11",
+    "rel-7.12",
+    "rel-7.13",
+    "rel-7.14",
+    "rel-7.2",
+    "rel-7.3",
+    "rel-7.4",
+    "rel-7.5",
+    "rel-7.6",
+    "rel-7.7",
+    "rel-7.9",
     "rep-1.1",
     "rep-1.10",
     "rep-1.2",
@@ -9321,12 +9334,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "5f6436bd6ab2a00eeffe9e238d6bc362f6b19c1b85b3a70403cefb891979e442",
+  "dataDigest": "b0ea67d0eb92003e56f8798a5a0d9b5839ab9bf4abcb5d2a4d3d3805847359bf",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of sig-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-sig7-content.json",
-    "evidenceSha256": "0d5825467afe5924887f9760cf0d50efa46ddacc578ef74636480cb8d1fbbe97",
-    "verificationPath": "docs/verification/wave-sig7.md"
+    "basis": "Source-backed author verification of rel-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-rel7-content.json",
+    "evidenceSha256": "986c625e96990bb491569566eed61a8d3773cb095e1b179dbcc8b50ec8639c7c",
+    "verificationPath": "docs/verification/wave-rel7.md"
   }
 }
