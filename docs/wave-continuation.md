@@ -19,7 +19,11 @@
 - **CLIMATE9, detection, projections and climate models, is written, reviewed and integrated** (9 lessons; roster 8,791 entries, 76 aliases). Evidence: [report](verification/wave-climate9.md) and [receipt](integration/wave-climate9-content.json).
 - **CLIMATE7, the carbon cycle, is written, reviewed and integrated** (14 lessons; roster 8,805 entries, 76 aliases). Evidence: [report](verification/wave-climate7.md) and [receipt](integration/wave-climate7-content.json).
 - **CLIMATE8, ice ages and past climates, is written, reviewed and integrated** (12 lessons; roster 8,817 entries, 76 aliases). Evidence: [report](verification/wave-climate8.md) and [receipt](integration/wave-climate8-content.json). Full suite over these four chapters: 5,666 of 5,666. Smoke test: 272 routes in each theme, 0 errors.
-- In progress next: GEOG9 (location theory and cities, 11 lessons), SOC7 (collective intelligence, 6) and BEHAV8 (choice architecture and nudges, 9).
+- **GEOG9, location theory and cities, is written, reviewed and integrated** (11 lessons; roster 8,828 entries, 76 aliases). Evidence: [report](verification/wave-geog9.md) and [receipt](integration/wave-geog9-content.json).
+- **SOC7, collective intelligence, is written, reviewed and integrated** (6 lessons; roster 8,834 entries, 76 aliases). Evidence: [report](verification/wave-soc7.md) and [receipt](integration/wave-soc7-content.json).
+- **BEHAV8, nudges and choice architecture, is written, reviewed and integrated** (9 lessons; roster 8,843 entries, 76 aliases). Evidence: [report](verification/wave-behav8.md) and [receipt](integration/wave-behav8-content.json). Full suite over these three chapters: 5,787 tests, all passed, seven of them on a rerun of `tests/notebooks-ui.test.mjs` after it could not get a browser. Smoke test: 272 routes in each theme, 0 errors.
+- EPI 7.10 is [corrected](verification/wave-epi7-paper.md): it said that nobody disputed the model of Ioannidis 2005.
+- In progress next: EPI7 (statistics for epidemiology, 6 lessons), GEO7 (instabilities and turbulence, 6) and TECH8 (textiles, railways and steamships, 10), all written and under review. Researched after them: PSYCH7 (motion and multisensory perception), PHIL7 (probability puzzles) and ASTRO7 (star formation and stellar evolution).
 - Work is on branch `claude/serene-shannon-1r8xw0`. No pull request was opened.
 
 The notes below are older; this section replaces their status lines. Source stops and quality rules below still apply.

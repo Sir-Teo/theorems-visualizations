@@ -75,8 +75,8 @@ Nine lessons with interactive views, 24 modes. Written and checked by their auth
 | Control sweep at 320 and 1200 px | 108 settings: no script error, overflow or broken number |
 | Share links | 90 links reopened with the same readout |
 | Looking | All 24 modes at 1200 px in light and at 320 px in dark |
-| Full suite, 12 shards from the working tree after integration | @@SUITE@@ |
-| `node scripts/smoke.mjs`, 272 routes, light and dark | @@SMOKE@@ |
+| Full suite, 12 shards from the working tree after integration | 5,787 tests: 5,780 passed. The seven in `tests/notebooks-ui.test.mjs` stopped because other work held both shared browser lanes; rerun alone, all seven passed |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | 272 of 272 passed in each theme |
 
 ## Defects found and repaired
 

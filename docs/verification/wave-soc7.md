@@ -54,8 +54,8 @@ Six lessons with interactive views, 18 modes. Written and checked by their autho
 | Control sweep at 320 and 1200 px | 72 settings: no script error, overflow or broken number |
 | Share links | 60 links reopened. 57 gave the same text at once; in three (7.6) my check read the page while the teams were still being scored. The repair agent waited for the score and found all modes the same |
 | Looking | All 18 modes at 1200 px in light and at 320 px in dark |
-| Full suite, 12 shards from the working tree after integration | @@SUITE@@ |
-| `node scripts/smoke.mjs`, 272 routes, light and dark | @@SMOKE@@ |
+| Full suite, 12 shards from the working tree after integration | 5,787 tests: 5,780 passed. The seven in `tests/notebooks-ui.test.mjs` stopped because other work held both shared browser lanes; rerun alone, all seven passed |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | 272 of 272 passed in each theme |
 
 ## Defects found and repaired
 

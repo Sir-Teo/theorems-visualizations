@@ -82,8 +82,8 @@ Eleven lessons with interactive views, 33 modes. Written and checked by their au
 | Control sweep at 320 and 1200 px | 132 settings: no script error, overflow or broken number |
 | Share links | 110 links reopened with the same readout. In two the “steps taken” slider came back on the whole number it had shown |
 | Looking | All 33 modes at 1200 px in light and at 320 px in dark |
-| Full suite, 12 shards from the working tree after integration | @@SUITE@@ |
-| `node scripts/smoke.mjs`, 272 routes, light and dark | @@SMOKE@@ |
+| Full suite, 12 shards from the working tree after integration | 5,787 tests: 5,780 passed. The seven in `tests/notebooks-ui.test.mjs` stopped because other work held both shared browser lanes; rerun alone, all seven passed |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | 272 of 272 passed in each theme |
 
 ## Defects found and repaired
 
