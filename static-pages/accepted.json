@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "adf1f46c008e846a56bea0679d4fd237f38bee35",
-  "snapshotDigest": "f4f77fd0c5a8b19e167a04911d45f66d4fbf9592b21172af3e775cfd36c5b98e",
+  "acceptedCommit": "fb00099507c84db94e23e74a5f2e6712710ea679",
+  "snapshotDigest": "6c0161646a16cab1f9f45040ae5a887abd7f3d828a35ba734592c9bde5daa4c5",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -2242,6 +2242,15 @@
     "epi-7.4",
     "epi-7.6",
     "epi-7.8",
+    "epi-8.11",
+    "epi-8.12",
+    "epi-8.2",
+    "epi-8.4",
+    "epi-8.5",
+    "epi-8.6",
+    "epi-8.7",
+    "epi-8.8",
+    "epi-8.9",
     "epi-9.11",
     "fa-1.10",
     "fa-1.11",
@@ -9403,12 +9412,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "d9758aead94fa3811807e0b74b0b1abad5343d4cba18caa504185108b14c9528",
+  "dataDigest": "2c73394ca7cab0385f1d884dff11d268eb1f3d2e7824f403bd03b8bb43422f94",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of ml-9; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-ml9-content.json",
-    "evidenceSha256": "61095ebe5e1489299ea68682fa0e2b124bc3d0fb15a89bf76a072c38fddb03e3",
-    "verificationPath": "docs/verification/wave-ml9.md"
+    "basis": "Source-backed author verification of epi-8; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-epi8-content.json",
+    "evidenceSha256": "aaa192c6cac30a8bfa139efe11c5f57ad979a5bbde459b3b79b2f2002c367ba1",
+    "verificationPath": "docs/verification/wave-epi8.md"
   }
 }
