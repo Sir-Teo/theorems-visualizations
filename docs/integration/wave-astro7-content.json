@@ -1,0 +1,28 @@
+{
+  "checkedOn": "2026-12-23",
+  "sourceCommit": "369f2b111b346c2ac58dee64798ee9539c8f457b",
+  "baseManifestSha256": "0616e0c9c881539fcead97c1f40808bc69c79437b7260cf38ff61b84bf1f55cb",
+  "retainedIdeas": 8886,
+  "addedIdeas": 13,
+  "mergedIdeas": 8899,
+  "addedIds": [
+    "astro-7.1",
+    "astro-7.2",
+    "astro-7.3",
+    "astro-7.4",
+    "astro-7.5",
+    "astro-7.6",
+    "astro-7.7",
+    "astro-7.9",
+    "astro-7.10",
+    "astro-7.11",
+    "astro-7.12",
+    "astro-7.13",
+    "astro-7.14"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "d9f4f6d83e4fce7830ff2370b382d41a301846ac8cd129558c5e9d98319c96bb",
+  "dataDigest": "9bde96c9e58380333f1a2a5a8e5f7ba1f9f9e07fc4bc944e79e3258ea3db404c",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}
