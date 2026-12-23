@@ -1,0 +1,214 @@
+{
+ "sourceCommit": "3be28d049fc4a98d5a124449723c1957c4cc69f6",
+ "addedIds": [],
+ "corrected": {
+  "epi-7.10": {
+   "idea": {
+    "before": "Statisticians had long warned that $p < 0.05$ is not the probability that a hypothesis is true (the base-rate logic of screening tests, epi-2.2, and the false positive report probability of Wacholder et al. 2004). Ioannidis put it in the form of a 2×2 table of probed relationships, added bias and multiple teams, and listed six corollaries: findings are less likely true in fields with smaller studies, smaller effects, more tested relationships, more flexible designs and analyses, more financial interest, and hotter competition. The essay, one of the most read papers ever published, became the manifesto of meta-research (epi-7.8), and the large replication projects that followed found replication rates of roughly 10–60% depending on the field, in line with its warning. Critics (e.g. Goodman and Greenland 2007, Jager and Leek 2014) argued that its parameter choices were pessimistic and that \"most\" is not established; the model itself is not disputed.",
+    "after": "ac870aa1e9f6908caefbb452e09e5c418109cd6f9d07b11f724e66a4fd7d6b0d"
+   },
+   "refs": {
+    "before": [],
+    "after": "46137581476ceeea3a9fd9adb6be715e4046cf2f10482bcb3f74acecab10b94d"
+   }
+  }
+ },
+ "bindings": {
+  "content/epi/ch07-papers.js": {
+   "before": "fefa0c9506a7d4b8b61e87da90b204d59ea1f40d3b176f174ee7fd699c7ec4a1",
+   "after": "64245a7ddc0ef393cc3ccb249868c071e478beb04684f094519eddabfddba5b5",
+   "replacements": [
+    [
+     "      idea: String.raw`Statisticians had long warned that $p < 0.05$ is not the probability that a hypothesis is true (the base-rate logic of screening tests, epi-2.2, and the false positive report probability of Wacholder et al. 2004). Ioannidis put it in the form of a 2×2 table of probed relationships, added bias and multiple teams, and listed six corollaries: findings are less likely true in fields with smaller studies, smaller effects, more tested relationships, more flexible designs and analyses, more financial interest, and hotter competition. The essay, one of the most read papers ever published, became the manifesto of meta-research (epi-7.8), and the large replication projects that followed found replication rates of roughly 10–60% depending on the field. Such a rate is not the PPV itself: a true finding can fail to replicate, and a false one can succeed. The model is disputed. Goodman and Greenland (2007) agree that false claims are common, but call the proof partly circular: it counts only whether $p \\le 0.05$, not how small $p$ is, and its bias term weakens all evidence so much that only designs given even prior odds or better come out above ½. They also reject the claim about \"hot\" fields. Ioannidis (2007) replied that $\\alpha$ can be set to any value, that PPV often stays below ½ without any bias, and that real bias must be modelled, not ignored. Jager and Leek (2014) estimated from the p-values in the abstracts of five leading medical journals that about 14% of the significant results there were false, a figure that rests on assumptions of its own.`,",
+     "      idea: String.raw`Statisticians had long warned that $p < 0.05$ is not the probability that a hypothesis is true (the base-rate logic of screening tests, epi-2.2, and the false positive report probability of Wacholder et al. 2004). Ioannidis put it in the form of a 2×2 table of probed relationships, added bias and multiple teams, and listed six corollaries: findings are less likely true in fields with smaller studies, smaller effects, more tested relationships, more flexible designs and analyses, more financial interest, and hotter competition. The essay, one of the most read papers ever published, became the manifesto of meta-research (epi-7.8), and the large replication projects that followed found replication rates of roughly 10–60% depending on the field, in line with its warning. Critics (e.g. Goodman and Greenland 2007, Jager and Leek 2014) argued that its parameter choices were pessimistic and that \"most\" is not established; the model itself is not disputed.`,"
+    ],
+    [
+     "      refs: ['Goodman & Greenland 2007, PLoS Medicine 4(4): e168', 'Ioannidis 2007, PLoS Medicine 4(6): e215 (reply)', 'Jager & Leek 2014, Biostatistics 15(1) (read as the preprint arXiv:1301.3718)'],",
+     "      refs: [],"
+    ]
+   ]
+  },
+  "static-pages/accepted.json": {
+   "before": "23c348041547d8cf83ad24c705e1425c286820bbad8ba3e7c833ace0ca3d9343",
+   "after": "b40f2a5eebf498b526f87905808fd939c4d680cf7e0ba5378e8135624ace91a3",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "11cab3b2aa3852d75b17b8b40f2a62825d40836d",
+     "after": "d819883c697c8263e4249056d235c4adb45d749af4e47e7e8f0003b226c88752"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "7ea8d84ba9001644354ca8c229badd1375837a52973eae401ffa081cc58bb6c0",
+     "after": "ade696d4c7c4c935386bfdd32c7ce2eb8c943499273e3579528f12e627dbbf03"
+    },
+    {
+     "path": [
+      "dataDigest"
+     ],
+     "kind": "value",
+     "before": "362d16df2307a446b52b97536eedde6ae8bc7bc7979d0e2664c8e126927cc216",
+     "after": "c6c4efa5af901caa971da037daa593ac04bd5a45f80ecf64791ba90be670675f"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "basis"
+     ],
+     "kind": "value",
+     "before": "Source-backed author verification of behav-8; no additional independent review claimed",
+     "after": "2019b752e3a487027bdc560ed7606407182db4875bceb7a084f788bf48490428"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/integration/wave-behav8-content.json",
+     "after": "aff28609793e334ca61e0b1187f45a94fe7264e6e3f298c97b6bb8b5fe7fc3bf"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidenceSha256"
+     ],
+     "kind": "value",
+     "before": "e3e7a56ccc777e1c3497813107c10adc477867c4fc87199ab3583de343de751e",
+     "after": "b9dd218c9f38fc40ece3da1c5bedde1a82913a84c38f6bfaa7f8cafce282e94c"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "verificationPath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-behav8.md",
+     "after": "9bf845fc7524b14bd8604d157c281d5452ff08ccdb800d54149d6503570d5bf3"
+    }
+   ]
+  },
+  "docs/journeys/targets.json": {
+   "before": "590aef4c8b0e446048f1421fc1380a6c3a9c1bd35c2a78e5fb95daac767c5642",
+   "after": "5318ffbe3f2934120d3f3ce709818b04f93cb1f00401799482020f433257f34f",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "11cab3b2aa3852d75b17b8b40f2a62825d40836d",
+     "after": "d819883c697c8263e4249056d235c4adb45d749af4e47e7e8f0003b226c88752"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "7ea8d84ba9001644354ca8c229badd1375837a52973eae401ffa081cc58bb6c0",
+     "after": "ade696d4c7c4c935386bfdd32c7ce2eb8c943499273e3579528f12e627dbbf03"
+    }
+   ]
+  },
+  "docs/journeys/plans.json": {
+   "before": "5ab1dab45d99b91f693aa81732b785dee6d22997ae89636eba86e210f81b2d9e",
+   "after": "e1c25e9f8eeade311cca5d9e4a08e8091e0efacd76fa564d3e04ea73ce34a213",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "authorVerification",
+      "contentDigest"
+     ],
+     "kind": "value",
+     "before": "5888ad16b24cbeb9affacbd02116041f67c65f8c5a08730aa1370fa80bf71160",
+     "after": "d21f6107e69d1953be7b4a6aecf86cf66a5a6d14f5882091676211f3f7f0fe49"
+    },
+    {
+     "path": [
+      "authorVerification",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-behav8.md",
+     "after": "9bf845fc7524b14bd8604d157c281d5452ff08ccdb800d54149d6503570d5bf3"
+    }
+   ]
+  },
+  "curriculum/introductory.json": {
+   "before": "9c916ab1aa3c77c035ab5764e5811fae48e5d52581d7bdaae73fdbc099a3fd81",
+   "after": "4f3a1b3a2679a7f271299c2e3969907d10164ab5dd9132dfeed95d8c0df88cac",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "7ea8d84ba9001644354ca8c229badd1375837a52973eae401ffa081cc58bb6c0",
+     "after": "ade696d4c7c4c935386bfdd32c7ce2eb8c943499273e3579528f12e627dbbf03"
+    }
+   ]
+  },
+  "program/deeper-routes.json": {
+   "before": "beb3c1e292d27b7530bde12117ecebeb1e2d5579e06ede59eaa43ba4a86104ed",
+   "after": "adffeca529bee839ee24ef736b025434273e5e9f57a3c71375f3fb5d273a0f0a",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "7ea8d84ba9001644354ca8c229badd1375837a52973eae401ffa081cc58bb6c0",
+     "after": "ade696d4c7c4c935386bfdd32c7ce2eb8c943499273e3579528f12e627dbbf03"
+    },
+    {
+     "path": [
+      "introductorySha256"
+     ],
+     "kind": "value",
+     "before": "9c916ab1aa3c77c035ab5764e5811fae48e5d52581d7bdaae73fdbc099a3fd81",
+     "after": "4ce36bac86696e88d56761993c7ef9e730e7171814980b635ccf6d93e06edd5a"
+    }
+   ]
+  }
+ },
+ "data": {
+  "before": "362d16df2307a446b52b97536eedde6ae8bc7bc7979d0e2664c8e126927cc216",
+  "after": "8deb2e5f8629fda57226a18efa971b5d188dc3e443eb062ff679e7d6257d8748",
+  "files": {
+   "col/epi.json": {
+    "before": "887e10e6e7266a624665c57448a2f668dca1dd00040095c6508a72562053dc21",
+    "after": "b2c7e1e0eef7449ac52ab524dbac1a0f0fca25180d4ca30796d45199ef22d3b7",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "epi-7.10"
+      ],
+      "kind": "object",
+      "start": 1,
+      "count": 1,
+      "before": [],
+      "after": "35a94be5eca50f40f8b23c2378eed66f6d418345a2c9c4aa4d5cf33e382dd61e"
+     }
+    ]
+   }
+  }
+ }
+}

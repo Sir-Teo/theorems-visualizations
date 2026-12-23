@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "11cab3b2aa3852d75b17b8b40f2a62825d40836d",
-  "snapshotDigest": "7ea8d84ba9001644354ca8c229badd1375837a52973eae401ffa081cc58bb6c0",
+  "acceptedCommit": "3be28d049fc4a98d5a124449723c1957c4cc69f6",
+  "snapshotDigest": "cdefb3a33325ed075ea8bb356292e82e0770cc3dc8cab18eb3479f260209b170",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -9153,12 +9153,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "362d16df2307a446b52b97536eedde6ae8bc7bc7979d0e2664c8e126927cc216",
+  "dataDigest": "8deb2e5f8629fda57226a18efa971b5d188dc3e443eb062ff679e7d6257d8748",
   "sourceReconciliation": {
     "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of behav-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-behav8-content.json",
-    "evidenceSha256": "e3e7a56ccc777e1c3497813107c10adc477867c4fc87199ab3583de343de751e",
-    "verificationPath": "docs/verification/wave-behav8.md"
+    "basis": "Correction of epi-7.10 from their sources; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-epi7-paper-content.json",
+    "evidenceSha256": "e031abaab052572c5e24a4bf80ce6a528c1e8e7547140fd9feca7d0466806969",
+    "verificationPath": "docs/verification/wave-epi7-paper.md"
   }
 }
