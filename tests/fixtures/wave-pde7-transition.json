@@ -182,6 +182,16 @@
      "after": "5ddcf3b56a7de4bf26d340729b07ccda3e2d8909179cd2a2553775a460ad8c5f"
     }
    ]
+  },
+  "AUTHORING.md": {
+   "before": "b2f84f0de7966609f320931fedbcc8a4bbf6392a1fd80d16c83d7dd1a80ab373",
+   "after": "daeedb78ff9b75f7135fbea55dcc3cffb94f559347a90984b01b5563b08e5331",
+   "replacements": [
+    [
+     "- Data without an open licence, or taken from a GPL package, is never shipped raw. A lesson may ship a small table of our own counts, means or fitted numbers computed from it, or a few counts already printed in the published papers, if the page and the verification report name the source and say what is ours, no person can be recognised from it, and no code or data file of the package is copied. Prefer a source with an open licence when one says the same thing; keep the notice that a permissive licence asks for beside the data (decided in December 2026).\n",
+     ""
+    ]
+   ]
   }
  },
  "data": {

@@ -15,8 +15,11 @@ test('the reading roster gains exactly the twelve PDE7 lessons and keeps all 9,1
   assert.equal(sha(after.bytes(a.sourceReconciliation.evidencePath)), a.sourceReconciliation.evidenceSha256); assert.ok(after.bytes(a.sourceReconciliation.verificationPath).length);
   assert.equal((await before.load()).items.length, 9115);
 });
-test('only snapshot metadata changes in the five files that name the roster', () => {
-  assert.deepEqual(Object.keys(bindings).sort(), Object.keys(MAY_CHANGE).sort());
+// The rule on data without an open licence was added to the author guide in the same step: one line, nothing else.
+test('only snapshot metadata changes in the five files that name the roster, and one rule is added to the author guide', () => {
+  assert.deepEqual(Object.keys(bindings).sort(), [...Object.keys(MAY_CHANGE), 'AUTHORING.md'].sort());
+  const guide = String(after.bytes('AUTHORING.md')).split('\n'), rule = guide.filter((l) => l.startsWith('- Data without an open licence')); assert.equal(rule.length, 1);
+  assert.equal(guide.filter((l) => l !== rule[0]).join('\n'), String(before.bytes('AUTHORING.md')));
   for (const [p, keys] of Object.entries(MAY_CHANGE)) assert.deepEqual(omit(now(p), keys), omit(was(p), keys), p);
   const plans = now('docs/journeys/plans.json'), a = now(ACCEPTED), deeper = now('program/deeper-routes.json');
   assert.equal(plans.authorVerification.contentDigest, journeyAuthorDigest(plans, now('docs/journeys/sources.json'), now('docs/journeys/targets.json')));
