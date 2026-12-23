@@ -119,8 +119,8 @@ Not read, and marked so in the lessons: Turchin & Nefedov’s *Secular Cycles* a
 | `node scripts/check.mjs bighist/7 --modes --quiet` | 9 lessons run in every mode, 0 failed, 0 warnings |
 | Control sweep at 320 and 1200 px | 108 settings: no script error, overflow or broken number. 90 share links reopened: 85 with the same text; five in 7.4 were read while the chance records were still being counted, as the page says |
 | Looking | Every mode at 1200 px and most at 320 px in dark theme. Not every mode was seen in all four combinations of width and theme |
-| Full suite, 12 shards from the working tree after integration | @@SUITE@@ |
-| `node scripts/smoke.mjs`, 272 routes, light and dark | @@SMOKE@@ |
+| Full suite, 12 shards from the working tree after integration | 5,454 of 5,454 tests pass. In the full run 5,448 passed; the six subtests of `journeys-ui.test.mjs` did not start because other browsers were running on the machine, and passed when that file was run again unchanged |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | 0 errors |
 
 ## Defects found and repaired
 

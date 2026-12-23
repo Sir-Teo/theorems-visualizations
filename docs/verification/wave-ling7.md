@@ -133,8 +133,8 @@ Not read, and marked so in the lessons: Gardiner 1916, Sass, Hamilton, Lemaire a
 | `node scripts/check.mjs ling/7 --modes --quiet` | 11 lessons run in every mode, 0 failed, 0 warnings |
 | Control sweep at 320 and 1200 px | 132 settings: no script error, overflow or broken number. 110 share links reopened: 101 with the same text; one caught a count still running, and eight in 7.11 returned the same text with the slider at the rounded value it shows |
 | Looking | Every mode at 1200 px, and the changed modes at 320 px in dark theme. Not every mode was seen in all four combinations of width and theme |
-| Full suite, 12 shards from the working tree after integration | @@SUITE@@ |
-| `node scripts/smoke.mjs`, 272 routes, light and dark | @@SMOKE@@ |
+| Full suite, 12 shards from the working tree after integration | 5,454 of 5,454 tests pass. In the full run 5,448 passed; the six subtests of `journeys-ui.test.mjs` did not start because other browsers were running on the machine, and passed when that file was run again unchanged |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | 0 errors |
 
 ## Defects found and repaired
 

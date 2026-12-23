@@ -12,7 +12,9 @@
 - Still unwritten in Wave 6 (34): ODE6 (17) and ALG9 (17), whose unaccepted drafts live in an older shipping worktree.
 - **How to integrate a new chapter without breaking older proofs:** commit the chapter, write its transition fixture, and add the fixture's name to `STEPS` in `tests/roster-steps.shared.mjs`. Older integration tests then rebuild their own state by undoing the later steps. Integrate last: any later edit to a rostered lesson changes the generated data.
 - **FLUID9, waves and compressible flow, is written, reviewed and integrated** (14 lessons; roster 8,752 entries, 76 aliases). Evidence: [report](verification/wave-fluid9.md) and [receipt](integration/wave-fluid9-content.json). Full suite: 5,358 of 5,358. Smoke test: 272 routes in each theme, 0 errors.
-- In progress next: LING7 (writing systems, 11 lessons) and BIGHIST7 (cycles, contact and exchange, 9), then CLIMATE9 and ART7.
+- **LING7, writing systems and decipherment, is written, reviewed and integrated** (11 lessons; roster 8,763 entries, 76 aliases). Evidence: [report](verification/wave-ling7.md) and [receipt](integration/wave-ling7-content.json).
+- **BIGHIST7, cycles, contact and exchange, is written, reviewed and integrated** (9 lessons; roster 8,772 entries, 76 aliases). Evidence: [report](verification/wave-bighist7.md) and [receipt](integration/wave-bighist7-content.json). Full suite over both chapters: 5,454 of 5,454, six of them in a second run of one file. Smoke test: 272 routes in each theme, 0 errors.
+- In progress next: ART7 (optical mixing, halftones and digital images, 10 lessons), CLIMATE9 (detecting and projecting climate change, 9), CLIMATE7 (the carbon cycle, 14) and CLIMATE8 (ice ages, 12).
 - Work is on branch `claude/serene-shannon-1r8xw0`. No pull request was opened.
 
 The notes below are older; this section replaces their status lines. Source stops and quality rules below still apply.
