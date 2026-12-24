@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "03e6caa17ea4a7b7abdaa7ac97354cd3e6fd7d34",
-  "snapshotDigest": "9b4335eb82caa4a00e117eccb0fcd1d619723bd530f393cb9856b5ada92a546e",
+  "acceptedCommit": "b56d6b36477e03a409b26d09b50da1330f288e42",
+  "snapshotDigest": "8d1454199ba43507f84e4b4a3a19fe12cbc325e443b3f49d5fab2cb9e712121b",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -509,6 +509,16 @@
     "arch-6.7",
     "arch-6.8",
     "arch-6.9",
+    "arch-7.1",
+    "arch-7.10",
+    "arch-7.2",
+    "arch-7.3",
+    "arch-7.4",
+    "arch-7.5",
+    "arch-7.6",
+    "arch-7.7",
+    "arch-7.8",
+    "arch-7.9",
     "art-1.1",
     "art-1.10",
     "art-1.11",
@@ -9841,12 +9851,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "6b3022e8e7cecb3abd692f88c35cead78d0d30c6f55b120028b3c3c69c5493ca",
+  "dataDigest": "46446301fe1136732859e004cd332fe8da285e34979748e55976dbfdf5061b4e",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of geo-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-geo8-content.json",
-    "evidenceSha256": "0706e3132e49359b846a2565feeabccd7157aea70066b8b6792edf87ce4de539",
-    "verificationPath": "docs/verification/wave-geo8.md"
+    "basis": "Source-backed author verification of arch-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-arch7-content.json",
+    "evidenceSha256": "9e2a63ff3ffe3f37b7ce115e4e0c4346c1e53c3cc7b80c9fdc3f70a56d183413",
+    "verificationPath": "docs/verification/wave-arch7.md"
   }
 }
