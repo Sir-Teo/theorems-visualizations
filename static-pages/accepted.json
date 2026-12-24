@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "8f103f2a2e02d229d44c795bd777da1b9b6382e4",
+  "acceptedCommit": "75ae6726d12d7c074a19d76472729726ef4bc1a3",
   "snapshotDigest": "8227203bf80c94e29a1189e786d8d69d9529e694b26526de9f93996a84098522",
   "ids": [
     "aero-1.1",
@@ -9740,12 +9740,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "a00f7f713d354f1994b17e57cf95791a46fda2b9218586516e5934036409d8f2",
+  "dataDigest": "5ee52c35f9337f47e7656cbc12895d5fc62e209208a37f8e064b8b363deae3da",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of energy-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-energy7-content.json",
-    "evidenceSha256": "226e92f644ac76b33a075172596cfb6ffeea261a2b18ef489016c2b955c655ea",
-    "verificationPath": "docs/verification/wave-energy7.md"
+    "basis": "Planned inventories only; no lesson added or changed",
+    "evidencePath": "docs/integration/plan-dec24-content.json",
+    "evidenceSha256": "011517ea206095da27de919d415cb0af196a43c60faa1d74b4dbd2a56ef317cb",
+    "verificationPath": "docs/verification/plan-dec24.md"
   }
 }

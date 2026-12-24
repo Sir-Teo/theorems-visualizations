@@ -16,7 +16,7 @@ test('the step adds 51 collections, no lesson, and leaves the reading roster as 
   assert.equal(after.dataDigest(), a.dataDigest); assert.equal(before.dataDigest(), b.dataDigest); assert.notEqual(a.dataDigest, b.dataDigest);
   assert.equal(col(treeBefore).length, 85); assert.equal(data.added.length, 51); assert.deepEqual(col(treeAfter).filter((c) => !col(treeBefore).includes(c)), [...col(Object.fromEntries(data.added.map((k) => [k, 1])))]);
   for (const c of col(Object.fromEntries(data.added.map((k) => [k, 1])))) assert.ok(later.includes(c), c);
-  assert.ok(Object.keys(bindings).every((p) => !p.startsWith('content/')), 'no lesson file is bound');
+  assert.deepEqual(Object.keys(bindings).filter((p) => p.startsWith('content/')), ['content/fields.js'], 'no lesson file changes');
 });
 test('every earlier planned entry is unchanged, and no earlier collection gains or loses one', () => {
   const a = file(treeAfter, 'planned.json'), b = file(treeBefore, 'planned.json');
