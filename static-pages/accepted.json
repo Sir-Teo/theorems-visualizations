@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "409658f967962e7289bc287fe6f2a6127a5221b5",
-  "snapshotDigest": "bedcb88004c25a997327c7016ca37e88a50caafdb351ee2eb4827503c853a890",
+  "acceptedCommit": "83c55c61617ea557c9fe848a4756d836ec298e5e",
+  "snapshotDigest": "8637772b6300828de8880e597a5007aba067e23b4f7de5b5dbefebd8d20e8853",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -2857,6 +2857,16 @@
     "fluid-6.7",
     "fluid-6.8",
     "fluid-6.9",
+    "fluid-7.1",
+    "fluid-7.10",
+    "fluid-7.2",
+    "fluid-7.3",
+    "fluid-7.4",
+    "fluid-7.5",
+    "fluid-7.6",
+    "fluid-7.7",
+    "fluid-7.8",
+    "fluid-7.9",
     "fluid-9.1",
     "fluid-9.10",
     "fluid-9.11",
@@ -9822,12 +9832,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "8e19c05281b97dba944126d84baa43068d26bb45e3a80f7c3b297d1c97114e04",
+  "dataDigest": "5f1a026cba6244cde428e735f1e38e3342176d1df298abb00b382a0b7a6107ec",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of aero-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-aero8-content.json",
-    "evidenceSha256": "a6bfdd512b8aeb9cf38c4f9332ddac56e5c2b750e09b2b96a2f8797da44680d4",
-    "verificationPath": "docs/verification/wave-aero8.md"
+    "basis": "Source-backed author verification of fluid-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-fluid7-content.json",
+    "evidenceSha256": "1be94febeaf94b2f84c8ac85dc3fd82c867566ad47ab38bed18b7801f62b1903",
+    "verificationPath": "docs/verification/wave-fluid7.md"
   }
 }
