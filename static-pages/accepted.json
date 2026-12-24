@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "83c55c61617ea557c9fe848a4756d836ec298e5e",
-  "snapshotDigest": "8637772b6300828de8880e597a5007aba067e23b4f7de5b5dbefebd8d20e8853",
+  "acceptedCommit": "03e6caa17ea4a7b7abdaa7ac97354cd3e6fd7d34",
+  "snapshotDigest": "9b4335eb82caa4a00e117eccb0fcd1d619723bd530f393cb9856b5ada92a546e",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -3004,6 +3004,15 @@
     "geo-7.4",
     "geo-7.5",
     "geo-7.6",
+    "geo-8.1",
+    "geo-8.2",
+    "geo-8.3",
+    "geo-8.4",
+    "geo-8.5",
+    "geo-8.6",
+    "geo-8.7",
+    "geo-8.8",
+    "geo-8.9",
     "geog-1.1",
     "geog-1.10",
     "geog-1.2",
@@ -9832,12 +9841,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "5f1a026cba6244cde428e735f1e38e3342176d1df298abb00b382a0b7a6107ec",
+  "dataDigest": "6b3022e8e7cecb3abd692f88c35cead78d0d30c6f55b120028b3c3c69c5493ca",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of fluid-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-fluid7-content.json",
-    "evidenceSha256": "1be94febeaf94b2f84c8ac85dc3fd82c867566ad47ab38bed18b7801f62b1903",
-    "verificationPath": "docs/verification/wave-fluid7.md"
+    "basis": "Source-backed author verification of geo-8; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-geo8-content.json",
+    "evidenceSha256": "0706e3132e49359b846a2565feeabccd7157aea70066b8b6792edf87ce4de539",
+    "verificationPath": "docs/verification/wave-geo8.md"
   }
 }
