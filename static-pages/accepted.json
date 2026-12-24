@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "4836846b64f0ff1b5397636e6bcfd13d4fd4b1b7",
-  "snapshotDigest": "0f4931cdbb3c2cd7a8cf758e0134469a6698552daf30f7c36a030f0d7802b9de",
+  "acceptedCommit": "44f3b59312812b2dd0b0ab4483c45b28c0eb3c31",
+  "snapshotDigest": "89eaaf745f1501efce2dfe4597484117e8ab4f2fe1176cca8750c08621a5df81",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -4383,8 +4383,22 @@
     "mathbio-6.7",
     "mathbio-6.8",
     "mathbio-6.9",
+    "mathbio-7.1",
+    "mathbio-7.10",
+    "mathbio-7.11",
+    "mathbio-7.12",
+    "mathbio-7.13",
+    "mathbio-7.14",
     "mathbio-7.15",
     "mathbio-7.16",
+    "mathbio-7.2",
+    "mathbio-7.3",
+    "mathbio-7.4",
+    "mathbio-7.5",
+    "mathbio-7.6",
+    "mathbio-7.7",
+    "mathbio-7.8",
+    "mathbio-7.9",
     "mech-1.1",
     "mech-1.10",
     "mech-1.11",
@@ -9668,12 +9682,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "12f9f4eb88a2d9c58b6d63dc1728f153dda549477c4e6c78c0fb80fbe19ae067",
+  "dataDigest": "e546e6b1c1b5424883ddefc4dedb8e100a2d7aab4e008451bc252ef48ab605f2",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of mat-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-mat7-content.json",
-    "evidenceSha256": "47c931304e2efb66a1481472d8d15585da9b60cd5b790670487c3a832b61b371",
-    "verificationPath": "docs/verification/wave-mat7.md"
+    "basis": "Source-backed author verification of mathbio-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-mathbio7-content.json",
+    "evidenceSha256": "31b210d0a785455120981c1da7519b7fd3e9c72f851b0526699fa6e3057dd32e",
+    "verificationPath": "docs/verification/wave-mathbio7.md"
   }
 }

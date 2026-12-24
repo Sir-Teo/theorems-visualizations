@@ -1,0 +1,29 @@
+{
+  "checkedOn": "2026-12-24",
+  "sourceCommit": "44f3b59312812b2dd0b0ab4483c45b28c0eb3c31",
+  "baseManifestSha256": "afffda84bc47d664c7b8b5304bce7bd5cf2d52a21657fc408d68e504509f3295",
+  "retainedIdeas": 9358,
+  "addedIdeas": 14,
+  "mergedIdeas": 9372,
+  "addedIds": [
+    "mathbio-7.1",
+    "mathbio-7.2",
+    "mathbio-7.3",
+    "mathbio-7.4",
+    "mathbio-7.5",
+    "mathbio-7.6",
+    "mathbio-7.7",
+    "mathbio-7.8",
+    "mathbio-7.9",
+    "mathbio-7.10",
+    "mathbio-7.11",
+    "mathbio-7.12",
+    "mathbio-7.13",
+    "mathbio-7.14"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "89eaaf745f1501efce2dfe4597484117e8ab4f2fe1176cca8750c08621a5df81",
+  "dataDigest": "e546e6b1c1b5424883ddefc4dedb8e100a2d7aab4e008451bc252ef48ab605f2",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}
