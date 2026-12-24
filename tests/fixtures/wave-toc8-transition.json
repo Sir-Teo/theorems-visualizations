@@ -1,0 +1,3131 @@
+{
+ "sourceCommit": "3b215b789d04a86999df4c4955d62f64eb9d3bb2",
+ "addedIds": [
+  "toc-8.1",
+  "toc-8.2",
+  "toc-8.3",
+  "toc-8.4",
+  "toc-8.5",
+  "toc-8.6",
+  "toc-8.7",
+  "toc-8.8",
+  "toc-8.9",
+  "toc-8.10",
+  "toc-8.11",
+  "toc-8.12",
+  "toc-8.13",
+  "toc-8.14"
+ ],
+ "bindings": {
+  "static-pages/accepted.json": {
+   "before": "76c745b64e80743fbf5fc897f36791f083e40007a8c40f43023b38fcc55f759c",
+   "after": "d57146e25a32f9da9fc96c6801636c2d8d24cfd3a8ec5bc156f57c0da50ec85f",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "c35f4f44f38ab0c9f2c0cd6fb173c6e8145ec255",
+     "after": "2e37e259242dcb9d82597c09f672648b53bd986eb9f5f72a87e6ed65351717ec"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "9dc8dda2895282d569bd9fbed036ca1deb30f1575643d19c92085d9148b664da",
+     "after": "724609ba3f9368e16aee5056910f3e1b0cd374a43aa03cb1d697d4509e0119f1"
+    },
+    {
+     "path": [
+      "ids"
+     ],
+     "kind": "array",
+     "start": 8910,
+     "count": 14,
+     "before": [],
+     "after": "fcbd8ceb45c460ddc28faf24a0880e029e687ef2952d6d9d40554bc682bdb045"
+    },
+    {
+     "path": [
+      "dataDigest"
+     ],
+     "kind": "value",
+     "before": "4326ac00dffe98e1bc1c921d5d51f6a67f5e01dcbbedd878ac87fc6a0f38b289",
+     "after": "8fa94c325c6683756ba0c44721e32691a73edda9b62bf7b5d108a7cfebe8fd91"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "basis"
+     ],
+     "kind": "value",
+     "before": "Source-backed author verification of robot-7; no additional independent review claimed",
+     "after": "05c9413009b37e8ec221d38566ed7d98b31cb00c46520d12a74ae10bbef908aa"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/integration/wave-robot7-content.json",
+     "after": "ebe9a10b2e92476d70157f2487508d86052f8112af5dbd85ec9ec201715feeb9"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidenceSha256"
+     ],
+     "kind": "value",
+     "before": "d430b0692cfc5ba10e99a0d145e2c450220e39b5b03a1dfbb2e2765b5a22c2c3",
+     "after": "6e982507ba3e9339e6d570abe1c73467b497f1a53acace589d8a53068faf2277"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "verificationPath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-robot7.md",
+     "after": "831d0a431de6324b9cf809fba4b064aeeb48c1a7dbaac3a9001a715e31742db7"
+    }
+   ]
+  },
+  "docs/journeys/targets.json": {
+   "before": "4c221baf499a7738bba60c8d3e084524096450c2d4e19b6320eed86893947a3e",
+   "after": "989bcc3d534fecd73d834815e399d454d60b30a98e0ff85c0e0718775bfec0c2",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "c35f4f44f38ab0c9f2c0cd6fb173c6e8145ec255",
+     "after": "2e37e259242dcb9d82597c09f672648b53bd986eb9f5f72a87e6ed65351717ec"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "9dc8dda2895282d569bd9fbed036ca1deb30f1575643d19c92085d9148b664da",
+     "after": "724609ba3f9368e16aee5056910f3e1b0cd374a43aa03cb1d697d4509e0119f1"
+    }
+   ]
+  },
+  "docs/journeys/plans.json": {
+   "before": "921c20b96ac34ed475e9a7cf5bce431e6f2887821699b65d116908d131e0a1b1",
+   "after": "0eba860c6356843568c86f3805c8ecfbbbf4818abe977abf5543fb61a0cc32f5",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "authorVerification",
+      "contentDigest"
+     ],
+     "kind": "value",
+     "before": "c216a5750bdee1f54aac1cb308fe27fb3e382783730dea542e4d32c317e88745",
+     "after": "4948059001c72a89b51f10c950fcd8b3221213ef83f7def3ea20ac741551d2c5"
+    },
+    {
+     "path": [
+      "authorVerification",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-robot7.md",
+     "after": "831d0a431de6324b9cf809fba4b064aeeb48c1a7dbaac3a9001a715e31742db7"
+    }
+   ]
+  },
+  "curriculum/introductory.json": {
+   "before": "18142025833676333645503550355ef5e17763a4081dd859d7bf7ef6afadc842",
+   "after": "d86f37a4e3c74dffdef42b8c5f77026117860d2df0ff435d5f5981ee33e7a95d",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "9dc8dda2895282d569bd9fbed036ca1deb30f1575643d19c92085d9148b664da",
+     "after": "724609ba3f9368e16aee5056910f3e1b0cd374a43aa03cb1d697d4509e0119f1"
+    }
+   ]
+  },
+  "program/deeper-routes.json": {
+   "before": "ef97a50f5d5860b4631da210665f1406af006000755bd0400511a77f45facbe7",
+   "after": "f1ed6147a82910f97fd782968fc88a688fd9b47af5cafa2af25d97d2fb673378",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "9dc8dda2895282d569bd9fbed036ca1deb30f1575643d19c92085d9148b664da",
+     "after": "724609ba3f9368e16aee5056910f3e1b0cd374a43aa03cb1d697d4509e0119f1"
+    },
+    {
+     "path": [
+      "introductorySha256"
+     ],
+     "kind": "value",
+     "before": "18142025833676333645503550355ef5e17763a4081dd859d7bf7ef6afadc842",
+     "after": "fa0f0b720e2b1144ba7e7eaa1df659800d117e250c6d6db3c2a432ff89b8bfc9"
+    }
+   ]
+  }
+ },
+ "data": {
+  "before": "4326ac00dffe98e1bc1c921d5d51f6a67f5e01dcbbedd878ac87fc6a0f38b289",
+  "after": "5d7dcb82b19865b1e5133b418fc128417dc12a5b5f4a60f3cee1ed942c801f63",
+  "files": {
+   "col/toc.json": {
+    "before": "28e24bfa9a7e1e9ce82781be7027fe5edadb1e1081d06414e8d8a13c6eb6e511",
+    "after": "c7bdd33d873531944554139cb814f34cfc848f23ceb675552bbe6c4003c3a7be",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "toc-8.1"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "A two-counter machine stores two registers a, b as the single number 2ᵃ3ᵇ in one counter; each simulated increment is watched as a multiplication and each test as a divisibility check."
+       ]
+      ],
+      "after": "3c521733138425690d1c2acb587a5c4195918678b262c4da4294c730615da5be"
+     },
+     {
+      "path": [
+       "toc-8.1"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "3407a4c8360b10c57cea7785a331a44cb90ad4c93ace4751bdccb92caa1a92d5"
+     },
+     {
+      "path": [
+       "toc-8.1",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "Sipser §3.2"
+      ],
+      "after": "914c308509098d932a21d921501b0c3842f297d64eddc62256271036b824ba07"
+     },
+     {
+      "path": [
+       "toc-8.2"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Snap together zero, successor and projection blocks with composition and primitive recursion to build addition, multiplication and exponentiation, then evaluate them and see the recursion unfold."
+       ]
+      ],
+      "after": "0b2ef676b8ba3a676ab29e9f222f9bf2efd065867d4aa18f104d77e7884d85ad"
+     },
+     {
+      "path": [
+       "toc-8.2"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "54acfc08a44d110b4a3fa5d918c613114540e1f94f70c935137006164d64236a"
+     },
+     {
+      "path": [
+       "toc-8.2",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Sipser §3.2"
+      ],
+      "after": "d54caa1b2213db878a3eb0c54f5654a8f2f8d5b9b979d7c09f7cf1e43f9e02df"
+     },
+     {
+      "path": [
+       "toc-8.3"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Compute A(m, n) with a call counter: the table of values explodes along each row, and A(n, n) overtakes every function in a family of primitive recursive bounds the reader can extend."
+       ]
+      ],
+      "after": "eccef4a882a83842bedfa9de02198007b56e2fab3d5e2ebe3e0d715aa8e9c91f"
+     },
+     {
+      "path": [
+       "toc-8.3"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "22ededd1b154a15f977433a139dca0309c4d7be0d33e9b78001d1a8243710e0c"
+     },
+     {
+      "path": [
+       "toc-8.3",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "Sipser §3.2"
+      ],
+      "after": "fa5fd1b69a41aac6774179275d0d89fead8592f24e557f79d643f1a23981e195"
+     },
+     {
+      "path": [
+       "toc-8.4"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "The minimization operator searches n = 0, 1, 2, … for a zero of a function; for some inputs the search never ends, shown as a counter that keeps spinning."
+       ]
+      ],
+      "after": "a4a8aa2255f5983090cee03c12e9369676690486886d5679b0526b39a3274653"
+     },
+     {
+      "path": [
+       "toc-8.4"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "2e1ebb605eadf0502ecbf5ea1aeb58191aa398c9fd2744b16570b906c674a30c"
+     },
+     {
+      "path": [
+       "toc-8.4",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Sipser §3.2"
+      ],
+      "after": "cbdda5e2860b2263a58935c48945ebba3419ab940b9e04d97b0c309175679ed6"
+     },
+     {
+      "path": [
+       "toc-8.5"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "A recursive definition is compiled into a Turing machine and a Turing machine into a μ-recursive function via step-counting; both run on the same inputs and agree."
+       ]
+      ],
+      "after": "85e3b49fbd0cbfb34b8660fb8ad8d4b0e8d18d75b58fae7fdbb6b579c958b733"
+     },
+     {
+      "path": [
+       "toc-8.5"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "dfa6d8714a523111a34ef1d9512937da62f1d5d31d9ccde9bb97253816e8ff0d"
+     },
+     {
+      "path": [
+       "toc-8.5",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Sipser §3.2"
+      ],
+      "after": "3af1f246c1467526bf574e90cc3eb234c59e3a0b253e3626cad81484f9ad12b8"
+     },
+     {
+      "path": [
+       "toc-8.6"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Type a λ-term for addition or multiplication of Church numerals and watch β-reduction rewrite it, step by step, into the numeral of the answer."
+       ]
+      ],
+      "after": "23f4c591d19d0a306a207cb305c9c362a827da91db196d9638aa36f20ae179e1"
+     },
+     {
+      "path": [
+       "toc-8.6"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "27389429c9e11ead9ffedd3eb2f24c311982e819618b659bf363ee915afb8e59"
+     },
+     {
+      "path": [
+       "toc-8.6",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Sipser §3.3"
+      ],
+      "after": "12499e31e3468c7103032be6de2806f0e2752d4ffa9206093ca0282a916b2e1e"
+     },
+     {
+      "path": [
+       "toc-8.7"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Pick an elementary rule number and a seed row and watch the space-time diagram grow; Rule 110 shows the gliders whose collisions are used to build a universal system."
+       ]
+      ],
+      "after": "6d2110c3fa44b196246f1382010860c64b6de593383038240c9db7d9eb83cd8a"
+     },
+     {
+      "path": [
+       "toc-8.7"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "d15a7d147a2d6aa57844fff8b9d49f9f4ffa3e63a670ad3200f9f72910444e59"
+     },
+     {
+      "path": [
+       "toc-8.7",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Sipser §3.2"
+      ],
+      "after": "26bdcc1dbf71356a39bae27295294ceecad91e53503450977d7f68a59afa6f25"
+     },
+     {
+      "path": [
+       "toc-8.8"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "A glider gun fires across an editable grid; the reader places eaters and blocks to build a logic gate and watches glider streams carry the signals."
+       ]
+      ],
+      "after": "236173afcb2db796b38e87607ab1429c18aa7fe988bd10aa42e3ccac43fb16cf"
+     },
+     {
+      "path": [
+       "toc-8.8"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "2f05167c5578faf15ee821b69d3eeb40c635a7a8b4257e7677c14d5242af75b1"
+     },
+     {
+      "path": [
+       "toc-8.8",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "Sipser §3.2"
+      ],
+      "after": "f28b91ad68f9ae6a13146cac8683e15365852115125bb717f8edd4396c6e47d9"
+     },
+     {
+      "path": [
+       "toc-8.9"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "A 2-tag system processes a word as a queue — read the first symbol, delete two, append its production — and the reader edits the rules to see words halt, cycle or grow."
+       ]
+      ],
+      "after": "073fddca53211229fff2047574264b4a66427fc917d2c6ffbba7cac771998d70"
+     },
+     {
+      "path": [
+       "toc-8.9"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "fc208bed3af507b98751f3af47533101342c3b6cf9a8c33d35230619ee894f86"
+     },
+     {
+      "path": [
+       "toc-8.9",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 7,
+      "before": [
+       "Sipser §3.2"
+      ],
+      "after": "1e0a9f423a1989e1101770e2092fce9fb930520e1df704129341d96b53264aac"
+     },
+     {
+      "path": [
+       "toc-8.10"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Run Conway’s prime-generating program: the current integer is multiplied by the first fraction that gives an integer, and every power of 2 that appears has a prime exponent, listed live."
+       ]
+      ],
+      "after": "8cf5afd3796337069a759d3e8b07dd99755ebd3becdbb09e85c8a65161e906d9"
+     },
+     {
+      "path": [
+       "toc-8.10"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "67434db19e0776df45531ea446136cbf19b82f31136b9b0008a69ae611610da9"
+     },
+     {
+      "path": [
+       "toc-8.10",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "Sipser §3.2"
+      ],
+      "after": "412aff6b943defe582d332f8e24134cbb4e080cacb7e5058025a2c571ce1250a"
+     },
+     {
+      "path": [
+       "toc-8.11"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "One function, multiplication, computed in five models — Turing machine, counter machine, recursive definition, λ-term, cellular automaton — on the reader’s input, with translations between them run live."
+       ]
+      ],
+      "after": "f57caebfd1564d1c4eb07d8c719fa23a6d3912936dfd1d58b8ed412235ef91d0"
+     },
+     {
+      "path": [
+       "toc-8.11"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "4a7c7b950d475a06cc4afd92178d8abbbd3ea23ae10f4e5d1e4e9a8c27f7c339"
+     },
+     {
+      "path": [
+       "toc-8.11",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 3,
+      "before": [
+       "Sipser §3.3"
+      ],
+      "after": "7437d1e1e31898d162012b69bd548caba6f347d896f885631d33c4f693244080"
+     },
+     {
+      "path": [
+       "toc-8.12"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Simulation overheads between models are plotted — multitape to single tape, RAM to Turing machine — all polynomial, while classically simulating a quantum circuit costs time exponential in its qubits."
+       ]
+      ],
+      "after": "f0d7fe2aca78cc1ff229505e1833cdf274ec2dde6cb7fcc8389bf67eb0977350"
+     },
+     {
+      "path": [
+       "toc-8.12"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "85310659b68ee9df95f14032639586499599c6e4014068272c5bdd54b0cc5f90"
+     },
+     {
+      "path": [
+       "toc-8.12",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 14,
+      "before": [
+       "Sipser §3.3"
+      ],
+      "after": "eaf1c3724b614522ae15d19431671dd504723eb5ddef1c66e5872010af63ce7e"
+     },
+     {
+      "path": [
+       "toc-8.13"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Pick √2, π or e and a machine prints its binary digits one by one, each digit certified by an interval; since machines are countable, a counter shows that almost every real has no such machine."
+       ]
+      ],
+      "after": "e56e8d1ab7990c18662e4746668ccde1c7239f50f0d9e01ac9059ab04c2cb679"
+     },
+     {
+      "path": [
+       "toc-8.13"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "ee46c9af72e3f9484d57540ad1426fc7d78f119ca42813f392e873e696028729"
+     },
+     {
+      "path": [
+       "toc-8.13",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Sipser §3.3"
+      ],
+      "after": "1ce7a5927b32167239c5efe82866ec50b1e4649c94b7e08411e06636f68a8a4a"
+     },
+     {
+      "path": [
+       "toc-8.14"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 5,
+      "before": [
+       [
+        "pic",
+        "β-reduce λ-terms on Church numerals step by step, then pose Church’s question “does this term have a normal form?” and watch his diagonal term defeat any proposed decision procedure the reader plugs in."
+       ]
+      ],
+      "after": "32faf6361b8ef5d24eecd858443b3a062734654e71fb9c9fc56dc62329a56ea4"
+     },
+     {
+      "path": [
+       "_ch",
+       "8"
+      ],
+      "kind": "value",
+      "before": "Independently invented models — counter machines, recursive functions, the λ-calculus, cellular automata, tag systems — all compute exactly the Turing-computable functions. That convergence is the evidence for the Church–Turing thesis, the claim that “effectively computable” means “computable by a Turing machine”. Some universal systems are startlingly small, which is why universality keeps appearing in unexpected places; the extended thesis about efficiency is where quantum computing pushes back.",
+      "after": "98dc5ac63ac73402c0a39f2ad84a5bb8373db7a6bfbb1b751690cfae2a3c4caa"
+     }
+    ]
+   },
+   "home.json": {
+    "before": "135430ff1a392982dd1a97fe6fe8e6907f451148575087745747aa12ac2f417b",
+    "after": "afe83928f5957ccdc454bb5879b033110676b92e067975f2bedbb7b4b5f2972f",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       26,
+       "count"
+      ],
+      "kind": "value",
+      "before": 93,
+      "after": "3346f2bbf6c34bd2dbe28bd1bb657d0e9c37392a1d5ec9929e6a5df4763ddc2d"
+     },
+     {
+      "path": [
+       "collections",
+       26,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 93,
+      "after": "3346f2bbf6c34bd2dbe28bd1bb657d0e9c37392a1d5ec9929e6a5df4763ddc2d"
+     },
+     {
+      "path": [
+       "collections",
+       26,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 97,
+      "after": "bbb965ab0c80d6538cf2184babad2a564a010376712012bd07b0af92dcd3097d"
+     },
+     {
+      "path": [
+       "collections",
+       26,
+       "chapters",
+       7
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "b8e89dc837adb5cdda0709bfb6ee30972573cb7006b4561824cd25d1b34e7898"
+     },
+     {
+      "path": [
+       "collections",
+       26,
+       "chapters",
+       7
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        14
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       26,
+       "chapters",
+       7,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+     },
+     {
+      "path": [
+       "collections",
+       26,
+       "chapters",
+       7,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 4329,
+      "after": "ecd50d3a4d8daad2bd5951c25fe9678c2d018532b3a43047442e8a7416766cee"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 185,
+      "count": 1,
+      "before": [],
+      "after": "ecbfc0c191fb31b9a8476f5808c078bda34af6782fdc74de0631081dc5bb13a5"
+     },
+     {
+      "path": [
+       "items",
+       83,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 152,
+      "after": "7ed8f0f3b707956d9fb1e889e11153e0aa0a854983081d262fbe5eede32da7ca"
+     },
+     {
+      "path": [
+       "items",
+       181,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 115,
+      "after": "1be00341082e25c4e251ca6713e767f7131a2823b0052caf9c9b006ec512f6cb"
+     },
+     {
+      "path": [
+       "items",
+       209
+      ],
+      "kind": "object",
+      "start": 7,
+      "count": 1,
+      "before": [],
+      "after": "445a01e2e3cba9b6eff1a1759e4d9e453b4869fd25cd882e594896a3e1034710"
+     },
+     {
+      "path": [
+       "planned"
+      ],
+      "kind": "array",
+      "start": 41,
+      "count": 0,
+      "before": [
+       {
+        "id": "toc-8.14",
+        "col": "toc",
+        "c": 8,
+        "num": "8.14",
+        "kind": "Paper",
+        "name": "An Unsolvable Problem of Elementary Number Theory",
+        "deps": [
+         "pl-2.4",
+         "toc-8.4",
+         "logic-7.7"
+        ],
+        "planned": true,
+        "yr": 1936,
+        "au": "Church",
+        "intro": [
+         "toc-8.6",
+         "toc-8.11",
+         "pl-3.7"
+        ]
+       }
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "home",
+       "itemCount"
+      ],
+      "kind": "value",
+      "before": 9245,
+      "after": "e4a6258e6ff7094ad1cec2fda9ee04a6c41763dd0326e5df6506b273799c6ab3"
+     },
+     {
+      "path": [
+       "home",
+       "vizCount"
+      ],
+      "kind": "value",
+      "before": 9182,
+      "after": "9b1114381357309587600931c83026a221c186b45531220e8d9454d43901aeb2"
+     },
+     {
+      "path": [
+       "home",
+       "edgeCount"
+      ],
+      "kind": "value",
+      "before": 17266,
+      "after": "b153a038d36048bfe05a4f41a857e48aab28b5b8dedc8ffcbf5939f1836fc446"
+     }
+    ]
+   },
+   "index.json": {
+    "before": "f9b9a2e17de8e987359716087aff5d957f92c8a095f9ab0c3b4dd392ea2dcb26",
+    "after": "961b7bcc8bdf37e06c13b87761e2675b904c75db92adca489c61f212c98a9ccc",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       26,
+       "count"
+      ],
+      "kind": "value",
+      "before": 93,
+      "after": "3346f2bbf6c34bd2dbe28bd1bb657d0e9c37392a1d5ec9929e6a5df4763ddc2d"
+     },
+     {
+      "path": [
+       "collections",
+       26,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 93,
+      "after": "3346f2bbf6c34bd2dbe28bd1bb657d0e9c37392a1d5ec9929e6a5df4763ddc2d"
+     },
+     {
+      "path": [
+       "collections",
+       26,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 97,
+      "after": "bbb965ab0c80d6538cf2184babad2a564a010376712012bd07b0af92dcd3097d"
+     },
+     {
+      "path": [
+       "collections",
+       26,
+       "chapters",
+       7
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "b8e89dc837adb5cdda0709bfb6ee30972573cb7006b4561824cd25d1b34e7898"
+     },
+     {
+      "path": [
+       "collections",
+       26,
+       "chapters",
+       7
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        14
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       26,
+       "chapters",
+       7,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+     },
+     {
+      "path": [
+       "collections",
+       26,
+       "chapters",
+       7,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 4206,
+      "count": 14,
+      "before": [],
+      "after": "9db7f02b4bc8cb4b6ed6c0408987d1e20192339de34abb771a1c33ee3fd1d30d"
+     },
+     {
+      "path": [
+       "items",
+       27,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 103,
+      "after": "5ef6fdf32513aa7cd11f72beccf132b9224d33f271471fff402742887a171edf"
+     },
+     {
+      "path": [
+       "items",
+       28,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 100,
+      "after": "16dc368a89b428b2485484313ba67a3912ca03f2b2b42429174a4f8b3dc84e44"
+     },
+     {
+      "path": [
+       "items",
+       29,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 12,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "items",
+       30,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 11,
+      "after": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+     },
+     {
+      "path": [
+       "items",
+       32,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 7,
+      "after": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+     },
+     {
+      "path": [
+       "items",
+       34,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 27,
+      "after": "59e19706d51d39f66711c2653cd7eb1291c94d9b55eb14bda74ce4dc636d015a"
+     },
+     {
+      "path": [
+       "items",
+       1666,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 238,
+      "after": "011af72a910ac4acf367eef9e6b761e0980842c30d4e9809840f4141d5163ede"
+     },
+     {
+      "path": [
+       "items",
+       1669,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 233,
+      "after": "6af1f692e9496c6d0b668316eccb93276ae6b6774fa728aac31ff40a38318760"
+     },
+     {
+      "path": [
+       "items",
+       1670,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 99,
+      "after": "37834f2f25762f23e1f74a531cbe445db73d6765ebe60878a7dfbecd7d4af6e1"
+     },
+     {
+      "path": [
+       "items",
+       1671,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 96,
+      "after": "8c1f1046219ddd216a023f792356ddf127fce372a72ec9b4cdac989ee5b0b455"
+     },
+     {
+      "path": [
+       "items",
+       1672,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 93,
+      "after": "7b1a278f5abe8e9da907fc9c29dfd432d60dc76e17b0fabab659d2a508bc65c4"
+     },
+     {
+      "path": [
+       "items",
+       1674,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 64,
+      "after": "49d180ecf56132819571bf39d9b7b342522a2ac6d23c1418d3338251bfe469c8"
+     },
+     {
+      "path": [
+       "items",
+       1677,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 88,
+      "after": "8241649609f88ccd2a0a5b233a07a538ec313ff6adf695aa44a969dbca39f67d"
+     },
+     {
+      "path": [
+       "items",
+       1678,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 76,
+      "after": "48449a14a4ff7d79bb7a1b6f3d488eba397c36ef25634c111b49baf362511afc"
+     },
+     {
+      "path": [
+       "items",
+       1679,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 75,
+      "after": "98a3ab7c340e8a033e7b37b6ef9428751581760af67bbab2b9e05d4964a8874a"
+     },
+     {
+      "path": [
+       "items",
+       1682,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 152,
+      "after": "7ed8f0f3b707956d9fb1e889e11153e0aa0a854983081d262fbe5eede32da7ca"
+     },
+     {
+      "path": [
+       "items",
+       2922,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 694,
+      "after": "bd94717d91260895035088525e817ea10375454f03aa3bd8b28b355a4cee22c5"
+     },
+     {
+      "path": [
+       "items",
+       2923,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 111,
+      "after": "85daaf6f7055cd5736287faed9603d712920092c4f8fd0097ec3b650bf27530e"
+     },
+     {
+      "path": [
+       "items",
+       3023,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 192,
+      "after": "684fe39f03758de6a882ae61fa62312b67e5b1e665928cbf3dc3d8f4f53e3562"
+     },
+     {
+      "path": [
+       "items",
+       3024,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 177,
+      "after": "01d54579da446ae1e75cda808cd188438834fa6249b151269db0f9123c9ddc61"
+     },
+     {
+      "path": [
+       "items",
+       3025,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 174,
+      "after": "dac53c17c250fd4d4d81eaf6d88435676dac1f3f3896441e277af839bf50ed8a"
+     },
+     {
+      "path": [
+       "items",
+       3026,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 170,
+      "after": "284de502c9847342318c17d474733ef468fbdbe252cddf6e4b4be0676706d9d0"
+     },
+     {
+      "path": [
+       "items",
+       3027,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 106,
+      "after": "3346f2bbf6c34bd2dbe28bd1bb657d0e9c37392a1d5ec9929e6a5df4763ddc2d"
+     },
+     {
+      "path": [
+       "items",
+       3028,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 38,
+      "after": "0b918943df0962bc7a1824c0555a389347b4febdc7cf9d1254406d80ce44e3f9"
+     },
+     {
+      "path": [
+       "items",
+       3037,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 99,
+      "after": "ad57366865126e55649ecb23ae1d48887544976efea46a48eb5d85a6eeb4d306"
+     },
+     {
+      "path": [
+       "items",
+       3038,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 81,
+      "after": "a46e37632fa6ca51a13fe39a567b3c23b28c2f47d8af6be9bd63e030e214ba38"
+     },
+     {
+      "path": [
+       "items",
+       3040,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 27,
+      "after": "59e19706d51d39f66711c2653cd7eb1291c94d9b55eb14bda74ce4dc636d015a"
+     },
+     {
+      "path": [
+       "items",
+       3131,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 22,
+      "after": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790"
+     },
+     {
+      "path": [
+       "items",
+       3141,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 219,
+      "after": "56f4da26ed956730309fa1488611ee0f13b0ac95ebb1bc9b5d210e31ff70e79c"
+     },
+     {
+      "path": [
+       "items",
+       3142,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 94,
+      "after": "d6d824abba4afde81129c71dea75b8100e96338da5f416d2f69088f1960cb091"
+     },
+     {
+      "path": [
+       "items",
+       3143,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 89,
+      "after": "8241649609f88ccd2a0a5b233a07a538ec313ff6adf695aa44a969dbca39f67d"
+     },
+     {
+      "path": [
+       "items",
+       3153,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 134,
+      "after": "d6a4031733610bb080d0bfa794fcc9dbdcff74834aeaab7c6b927e21e9754037"
+     },
+     {
+      "path": [
+       "items",
+       3154,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 131,
+      "after": "13671077b66a29874a2578b5240319092ef2a1043228e433e9b006b5e53e7513"
+     },
+     {
+      "path": [
+       "items",
+       3155,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 112,
+      "after": "6c658ee83fb7e812482494f3e416a876f63f418a0b8a1f5e76d47ee4177035cb"
+     },
+     {
+      "path": [
+       "items",
+       3156,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 110,
+      "after": "f6e0a1e2ac41945a9aa7ff8a8aaa0cebc12a3bcc981a929ad5cf810a090e11ae"
+     },
+     {
+      "path": [
+       "items",
+       3157,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 74,
+      "after": "f369cb89fc627e668987007d121ed1eacdc01db9e28f8bb26f358b7d8c4f08ac"
+     },
+     {
+      "path": [
+       "items",
+       3165,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 22,
+      "after": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790"
+     },
+     {
+      "path": [
+       "items",
+       3166,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 65,
+      "after": "3ada92f28b4ceda38562ebf047c6ff05400d4c572352a1142eedfef67d21e662"
+     },
+     {
+      "path": [
+       "items",
+       3167,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 57,
+      "after": "6208ef0f7750c111548cf90b6ea1d0d0a66f6bff40dbef07cb45ec436263c7d6"
+     },
+     {
+      "path": [
+       "items",
+       3168,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 25,
+      "after": "5f9c4ab08cac7457e9111a30e4664920607ea2c115a1433d7be98e97e64244ca"
+     },
+     {
+      "path": [
+       "items",
+       3169,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 28,
+      "after": "35135aaa6cc23891b40cb3f378c53a17a1127210ce60e125ccf03efcfdaec458"
+     },
+     {
+      "path": [
+       "items",
+       3170,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 24,
+      "after": "b7a56873cd771f2c446d369b649430b65a756ba278ff97ec81bb6f55b2e73569"
+     },
+     {
+      "path": [
+       "items",
+       3171,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 23,
+      "after": "c2356069e9d1e79ca924378153cfbbfb4d4416b1f99d41a2940bfdb66c5319db"
+     },
+     {
+      "path": [
+       "items",
+       3173,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 6,
+      "after": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+     },
+     {
+      "path": [
+       "items",
+       3192,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 16,
+      "after": "4523540f1504cd17100c4835e85b7eefd49911580f8efff0599a8f283be6b9e3"
+     },
+     {
+      "path": [
+       "items",
+       3193,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 14,
+      "after": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb"
+     },
+     {
+      "path": [
+       "items",
+       3194
+      ],
+      "kind": "object",
+      "start": 7,
+      "count": 1,
+      "before": [],
+      "after": "445a01e2e3cba9b6eff1a1759e4d9e453b4869fd25cd882e594896a3e1034710"
+     },
+     {
+      "path": [
+       "items",
+       3194,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 11,
+      "after": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+     },
+     {
+      "path": [
+       "items",
+       3195
+      ],
+      "kind": "object",
+      "start": 7,
+      "count": 1,
+      "before": [],
+      "after": "445a01e2e3cba9b6eff1a1759e4d9e453b4869fd25cd882e594896a3e1034710"
+     },
+     {
+      "path": [
+       "items",
+       3195,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 10,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "items",
+       3196,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 9,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "items",
+       3198,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5,
+      "after": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683"
+     },
+     {
+      "path": [
+       "items",
+       4113,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 214,
+      "after": "0e6523810856a138a75dec70a9cf3778a5c70b83ac915f22c33f05db97cb3e68"
+     },
+     {
+      "path": [
+       "items",
+       4115,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5,
+      "after": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683"
+     },
+     {
+      "path": [
+       "items",
+       4116,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3,
+      "after": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+     },
+     {
+      "path": [
+       "items",
+       4117,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2,
+      "after": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+     },
+     {
+      "path": [
+       "items",
+       4118,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 10,
+      "after": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9"
+     },
+     {
+      "path": [
+       "items",
+       4119,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 37,
+      "after": "71ee45a3c0db9a9865f7313dd3372cf60dca6479d46261f3542eb9346e4a04d6"
+     },
+     {
+      "path": [
+       "items",
+       4122,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 53,
+      "after": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9"
+     },
+     {
+      "path": [
+       "items",
+       4123,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 36,
+      "after": "44cb730c420480a0477b505ae68af508fb90f96cf0ec54c6ad16949dd427f13a"
+     },
+     {
+      "path": [
+       "items",
+       4124,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 33,
+      "after": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103"
+     },
+     {
+      "path": [
+       "items",
+       4127,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 9,
+      "after": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9"
+     },
+     {
+      "path": [
+       "items",
+       4133,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 28,
+      "after": "9f14025af0065b30e47e23ebb3b491d39ae8ed17d33739e5ff3827ffb3634953"
+     },
+     {
+      "path": [
+       "items",
+       4162,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 115,
+      "after": "1be00341082e25c4e251ca6713e767f7131a2823b0052caf9c9b006ec512f6cb"
+     },
+     {
+      "path": [
+       "items",
+       4163,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 96,
+      "after": "454f63ac30c8322997ef025edff6abd23e0dbe7b8a3d5126a894e4a168c1b59b"
+     },
+     {
+      "path": [
+       "items",
+       4170,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 11,
+      "after": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a"
+     },
+     {
+      "path": [
+       "items",
+       4178,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 12,
+      "after": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767"
+     },
+     {
+      "path": [
+       "items",
+       4179,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 8,
+      "after": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb"
+     },
+     {
+      "path": [
+       "items",
+       4180,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 8,
+      "after": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb"
+     },
+     {
+      "path": [
+       "items",
+       4181,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 7,
+      "after": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+     },
+     {
+      "path": [
+       "items",
+       4182,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5,
+      "after": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+     },
+     {
+      "path": [
+       "items",
+       4183,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2,
+      "after": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+     },
+     {
+      "path": [
+       "items",
+       4186,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5,
+      "after": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+     },
+     {
+      "path": [
+       "items",
+       4192,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 28,
+      "after": "0b918943df0962bc7a1824c0555a389347b4febdc7cf9d1254406d80ce44e3f9"
+     },
+     {
+      "path": [
+       "items",
+       4193,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 22,
+      "after": "eb1e33e8a81b697b75855af6bfcdbcbf7cbbde9f94962ceaec1ed8af21f5a50f"
+     },
+     {
+      "path": [
+       "items",
+       4196,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 13,
+      "after": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+     },
+     {
+      "path": [
+       "items",
+       4197,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 9,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "items",
+       4199,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+     },
+     {
+      "path": [
+       "items",
+       4200,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 8,
+      "after": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+     },
+     {
+      "path": [
+       "items",
+       4201,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+     },
+     {
+      "path": [
+       "items",
+       4548,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 68,
+      "after": "8722616204217eddb39e7df969e0698aed8e599ba62ed2de1ce49b03ade0fede"
+     },
+     {
+      "path": [
+       "items",
+       4559,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 51,
+      "after": "02d20bbd7e394ad5999a4cebabac9619732c343a4cac99470c03e23ba2bdc2bc"
+     },
+     {
+      "path": [
+       "items",
+       4560,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 50,
+      "after": "2fca346db656187102ce806ac732e06a62df0dbb2829e511a770556d398e1a6e"
+     },
+     {
+      "path": [
+       "items",
+       4561,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 49,
+      "after": "2858dcd1057d3eae7f7d5f782167e24b61153c01551450a628cee722509f6529"
+     },
+     {
+      "path": [
+       "items",
+       4562,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 47,
+      "after": "031b4af5197ec30a926f48cf40e11a7dbc470048a21e4003b7a3c07c5dab1baa"
+     },
+     {
+      "path": [
+       "items",
+       4564,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3,
+      "after": "e7f6c011776e8db7cd330b54174fd76f7d0216b612387a5ffcfb81e6f0919683"
+     },
+     {
+      "path": [
+       "items",
+       4565,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2,
+      "after": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d"
+     },
+     {
+      "path": [
+       "items",
+       4568
+      ],
+      "kind": "object",
+      "start": 7,
+      "count": 0,
+      "before": [
+       [
+        "pdeps",
+        [
+         "toc-8.11"
+        ]
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "items",
+       4568,
+       "deps"
+      ],
+      "kind": "array",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "d9b451dae5d89b450f78299203e1b028a4f8879dd67b15e00b66003c2e4b2518"
+     },
+     {
+      "path": [
+       "items",
+       4568,
+       "anc"
+      ],
+      "kind": "value",
+      "before": 30,
+      "after": "6208ef0f7750c111548cf90b6ea1d0d0a66f6bff40dbef07cb45ec436263c7d6"
+     },
+     {
+      "path": [
+       "items",
+       4568,
+       "depth"
+      ],
+      "kind": "value",
+      "before": 11,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "items",
+       4577,
+       "anc"
+      ],
+      "kind": "value",
+      "before": 36,
+      "after": "a68b412c4282555f15546cf6e1fc42893b7e07f271557ceb021821098dd66c1b"
+     },
+     {
+      "path": [
+       "items",
+       4577,
+       "depth"
+      ],
+      "kind": "value",
+      "before": 13,
+      "after": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+     },
+     {
+      "path": [
+       "items",
+       4605
+      ],
+      "kind": "object",
+      "start": 7,
+      "count": 1,
+      "before": [],
+      "after": "445a01e2e3cba9b6eff1a1759e4d9e453b4869fd25cd882e594896a3e1034710"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 4329,
+      "after": "ecd50d3a4d8daad2bd5951c25fe9678c2d018532b3a43047442e8a7416766cee"
+     },
+     {
+      "path": [
+       "chapterEdges"
+      ],
+      "kind": "array",
+      "start": 936,
+      "count": 155,
+      "before": [
+       {
+        "from": "pma/3",
+        "to": "cplx/1",
+        "n": 2
+       },
+       {
+        "from": "toc/7",
+        "to": "cplx/1",
+        "n": 2
+       },
+       {
+        "from": "comb/1",
+        "to": "cplx/1",
+        "n": 2
+       },
+       {
+        "from": "pma/8",
+        "to": "cplx/1",
+        "n": 1
+       },
+       {
+        "from": "alg/1",
+        "to": "cplx/1",
+        "n": 1
+       },
+       {
+        "from": "toc/3",
+        "to": "cplx/1",
+        "n": 1
+       },
+       {
+        "from": "toc/1",
+        "to": "cplx/1",
+        "n": 1
+       },
+       {
+        "from": "algo/11",
+        "to": "cplx/2",
+        "n": 1
+       },
+       {
+        "from": "logic/1",
+        "to": "cplx/2",
+        "n": 1
+       },
+       {
+        "from": "nt/3",
+        "to": "cplx/3",
+        "n": 2
+       },
+       {
+        "from": "alg/4",
+        "to": "cplx/3",
+        "n": 1
+       },
+       {
+        "from": "nt/1",
+        "to": "cplx/3",
+        "n": 1
+       },
+       {
+        "from": "logic/3",
+        "to": "cplx/3",
+        "n": 1
+       },
+       {
+        "from": "cplx/1",
+        "to": "cplx/3",
+        "n": 2
+       },
+       {
+        "from": "toc/7",
+        "to": "cplx/3",
+        "n": 1
+       },
+       {
+        "from": "logic/2",
+        "to": "cplx/3",
+        "n": 1
+       },
+       {
+        "from": "alg/2",
+        "to": "cplx/3",
+        "n": 1
+       },
+       {
+        "from": "toc/1",
+        "to": "cplx/4",
+        "n": 1
+       },
+       {
+        "from": "logic/2",
+        "to": "cplx/4",
+        "n": 3
+       },
+       {
+        "from": "comb/1",
+        "to": "cplx/4",
+        "n": 3
+       },
+       {
+        "from": "logic/1",
+        "to": "cplx/4",
+        "n": 1
+       },
+       {
+        "from": "cplx/3",
+        "to": "cplx/4",
+        "n": 3
+       },
+       {
+        "from": "alg/2",
+        "to": "cplx/4",
+        "n": 1
+       },
+       {
+        "from": "alg/1",
+        "to": "cplx/4",
+        "n": 1
+       },
+       {
+        "from": "ladr/3",
+        "to": "cplx/4",
+        "n": 1
+       },
+       {
+        "from": "algo/12",
+        "to": "cplx/5",
+        "n": 3
+       },
+       {
+        "from": "nt/2",
+        "to": "cplx/5",
+        "n": 2
+       },
+       {
+        "from": "cplx/4",
+        "to": "cplx/5",
+        "n": 1
+       },
+       {
+        "from": "cplx/3",
+        "to": "cplx/5",
+        "n": 1
+       },
+       {
+        "from": "cplx/5",
+        "to": "cplx/6",
+        "n": 6
+       },
+       {
+        "from": "cplx/3",
+        "to": "cplx/6",
+        "n": 5
+       },
+       {
+        "from": "toc/1",
+        "to": "cplx/6",
+        "n": 1
+       },
+       {
+        "from": "graph/4",
+        "to": "cplx/7",
+        "n": 1
+       },
+       {
+        "from": "cplx/5",
+        "to": "cplx/7",
+        "n": 3
+       },
+       {
+        "from": "prob/2",
+        "to": "cplx/7",
+        "n": 1
+       },
+       {
+        "from": "cplx/3",
+        "to": "cplx/7",
+        "n": 1
+       },
+       {
+        "from": "cplx/6",
+        "to": "cplx/7",
+        "n": 1
+       },
+       {
+        "from": "qinfo/5",
+        "to": "cplx/13",
+        "n": 1
+       },
+       {
+        "from": "qinfo/4",
+        "to": "cplx/13",
+        "n": 1
+       },
+       {
+        "from": "prob/1",
+        "to": "info/1",
+        "n": 3
+       },
+       {
+        "from": "prob/2",
+        "to": "info/1",
+        "n": 1
+       },
+       {
+        "from": "pma/5",
+        "to": "info/1",
+        "n": 2
+       },
+       {
+        "from": "rca/3",
+        "to": "info/1",
+        "n": 1
+       },
+       {
+        "from": "algo/10",
+        "to": "info/1",
+        "n": 1
+       },
+       {
+        "from": "info/1",
+        "to": "info/2",
+        "n": 5
+       },
+       {
+        "from": "rca/3",
+        "to": "info/2",
+        "n": 3
+       },
+       {
+        "from": "prob/2",
+        "to": "info/2",
+        "n": 1
+       },
+       {
+        "from": "prob/1",
+        "to": "info/2",
+        "n": 1
+       },
+       {
+        "from": "pma/5",
+        "to": "info/2",
+        "n": 1
+       },
+       {
+        "from": "info/1",
+        "to": "info/3",
+        "n": 3
+       },
+       {
+        "from": "prob/2",
+        "to": "info/3",
+        "n": 2
+       },
+       {
+        "from": "prob/1",
+        "to": "info/3",
+        "n": 1
+       },
+       {
+        "from": "pma/8",
+        "to": "info/3",
+        "n": 1
+       },
+       {
+        "from": "info/2",
+        "to": "info/3",
+        "n": 2
+       },
+       {
+        "from": "pma/3",
+        "to": "info/3",
+        "n": 1
+       },
+       {
+        "from": "stoch/4",
+        "to": "info/3",
+        "n": 4
+       },
+       {
+        "from": "toc/1",
+        "to": "info/4",
+        "n": 1
+       },
+       {
+        "from": "pma/3",
+        "to": "info/4",
+        "n": 2
+       },
+       {
+        "from": "info/2",
+        "to": "info/4",
+        "n": 2
+       },
+       {
+        "from": "info/3",
+        "to": "info/4",
+        "n": 5
+       },
+       {
+        "from": "algo/10",
+        "to": "info/4",
+        "n": 1
+       },
+       {
+        "from": "info/1",
+        "to": "info/4",
+        "n": 1
+       },
+       {
+        "from": "info/2",
+        "to": "info/5",
+        "n": 9
+       },
+       {
+        "from": "info/1",
+        "to": "info/5",
+        "n": 7
+       },
+       {
+        "from": "info/3",
+        "to": "info/5",
+        "n": 2
+       },
+       {
+        "from": "info/4",
+        "to": "info/5",
+        "n": 1
+       },
+       {
+        "from": "ladr/6",
+        "to": "info/5",
+        "n": 1
+       },
+       {
+        "from": "stoch/1",
+        "to": "info/5",
+        "n": 1
+       },
+       {
+        "from": "info/1",
+        "to": "info/6",
+        "n": 1
+       },
+       {
+        "from": "pma/6",
+        "to": "info/6",
+        "n": 1
+       },
+       {
+        "from": "info/2",
+        "to": "info/6",
+        "n": 3
+       },
+       {
+        "from": "pma/8",
+        "to": "info/6",
+        "n": 1
+       },
+       {
+        "from": "info/5",
+        "to": "info/6",
+        "n": 3
+       },
+       {
+        "from": "rca/9",
+        "to": "info/6",
+        "n": 1
+       },
+       {
+        "from": "nt/2",
+        "to": "crypto/1",
+        "n": 1
+       },
+       {
+        "from": "prob/1",
+        "to": "crypto/1",
+        "n": 1
+       },
+       {
+        "from": "comb/1",
+        "to": "crypto/1",
+        "n": 1
+       },
+       {
+        "from": "pma/8",
+        "to": "crypto/1",
+        "n": 1
+       },
+       {
+        "from": "alg/1",
+        "to": "crypto/1",
+        "n": 1
+       },
+       {
+        "from": "crypto/1",
+        "to": "crypto/2",
+        "n": 2
+       },
+       {
+        "from": "stat/2",
+        "to": "crypto/2",
+        "n": 1
+       },
+       {
+        "from": "prob/1",
+        "to": "crypto/2",
+        "n": 2
+       },
+       {
+        "from": "alg/1",
+        "to": "crypto/2",
+        "n": 1
+       },
+       {
+        "from": "comb/1",
+        "to": "crypto/2",
+        "n": 2
+       },
+       {
+        "from": "info/2",
+        "to": "crypto/2",
+        "n": 1
+       },
+       {
+        "from": "prob/2",
+        "to": "crypto/2",
+        "n": 1
+       },
+       {
+        "from": "info/1",
+        "to": "crypto/2",
+        "n": 1
+       },
+       {
+        "from": "crypto/1",
+        "to": "crypto/3",
+        "n": 1
+       },
+       {
+        "from": "pma/3",
+        "to": "crypto/3",
+        "n": 2
+       },
+       {
+        "from": "crypto/2",
+        "to": "crypto/3",
+        "n": 1
+       },
+       {
+        "from": "comb/1",
+        "to": "crypto/3",
+        "n": 2
+       },
+       {
+        "from": "pma/1",
+        "to": "crypto/3",
+        "n": 1
+       },
+       {
+        "from": "prob/1",
+        "to": "crypto/3",
+        "n": 2
+       },
+       {
+        "from": "nt/4",
+        "to": "crypto/3",
+        "n": 2
+       },
+       {
+        "from": "nt/2",
+        "to": "crypto/3",
+        "n": 1
+       },
+       {
+        "from": "crypto/3",
+        "to": "crypto/4",
+        "n": 5
+       },
+       {
+        "from": "alg/1",
+        "to": "crypto/4",
+        "n": 2
+       },
+       {
+        "from": "prob/2",
+        "to": "crypto/4",
+        "n": 1
+       },
+       {
+        "from": "crypto/3",
+        "to": "crypto/5",
+        "n": 8
+       },
+       {
+        "from": "crypto/4",
+        "to": "crypto/5",
+        "n": 4
+       },
+       {
+        "from": "nt/2",
+        "to": "crypto/5",
+        "n": 1
+       },
+       {
+        "from": "crypto/3",
+        "to": "crypto/6",
+        "n": 6
+       },
+       {
+        "from": "prob/1",
+        "to": "crypto/6",
+        "n": 1
+       },
+       {
+        "from": "info/1",
+        "to": "crypto/6",
+        "n": 1
+       },
+       {
+        "from": "crypto/4",
+        "to": "crypto/6",
+        "n": 1
+       },
+       {
+        "from": "crypto/5",
+        "to": "crypto/6",
+        "n": 1
+       },
+       {
+        "from": "nt/2",
+        "to": "crypto/7",
+        "n": 2
+       },
+       {
+        "from": "nt/3",
+        "to": "crypto/7",
+        "n": 3
+       },
+       {
+        "from": "crypto/6",
+        "to": "crypto/7",
+        "n": 2
+       },
+       {
+        "from": "nt/4",
+        "to": "crypto/7",
+        "n": 1
+       },
+       {
+        "from": "crypto/5",
+        "to": "crypto/7",
+        "n": 1
+       },
+       {
+        "from": "comb/1",
+        "to": "dist/1",
+        "n": 1
+       },
+       {
+        "from": "alg/2",
+        "to": "dist/1",
+        "n": 1
+       },
+       {
+        "from": "alg/1",
+        "to": "dist/1",
+        "n": 1
+       },
+       {
+        "from": "dist/1",
+        "to": "dist/2",
+        "n": 5
+       },
+       {
+        "from": "graph/1",
+        "to": "dist/2",
+        "n": 3
+       },
+       {
+        "from": "algo/9",
+        "to": "dist/2",
+        "n": 1
+       },
+       {
+        "from": "alg/2",
+        "to": "dist/2",
+        "n": 2
+       },
+       {
+        "from": "alg/4",
+        "to": "dist/2",
+        "n": 1
+       },
+       {
+        "from": "prob/1",
+        "to": "dist/2",
+        "n": 3
+       },
+       {
+        "from": "prob/2",
+        "to": "dist/2",
+        "n": 2
+       },
+       {
+        "from": "stoch/2",
+        "to": "dist/2",
+        "n": 2
+       },
+       {
+        "from": "algo/10",
+        "to": "dist/2",
+        "n": 1
+       },
+       {
+        "from": "dist/1",
+        "to": "dist/3",
+        "n": 4
+       },
+       {
+        "from": "alg/2",
+        "to": "dist/3",
+        "n": 3
+       },
+       {
+        "from": "alg/1",
+        "to": "dist/3",
+        "n": 1
+       },
+       {
+        "from": "prob/2",
+        "to": "dist/3",
+        "n": 1
+       },
+       {
+        "from": "rel/1",
+        "to": "dist/3",
+        "n": 1
+       },
+       {
+        "from": "dist/1",
+        "to": "dist/4",
+        "n": 7
+       },
+       {
+        "from": "comb/1",
+        "to": "dist/4",
+        "n": 2
+       },
+       {
+        "from": "dist/3",
+        "to": "dist/4",
+        "n": 1
+       },
+       {
+        "from": "dist/2",
+        "to": "dist/4",
+        "n": 1
+       },
+       {
+        "from": "comb/3",
+        "to": "dist/4",
+        "n": 2
+       },
+       {
+        "from": "dist/1",
+        "to": "dist/5",
+        "n": 10
+       },
+       {
+        "from": "dist/4",
+        "to": "dist/5",
+        "n": 1
+       },
+       {
+        "from": "dist/5",
+        "to": "dist/6",
+        "n": 3
+       },
+       {
+        "from": "dist/1",
+        "to": "dist/6",
+        "n": 3
+       },
+       {
+        "from": "graph/3",
+        "to": "dist/6",
+        "n": 1
+       },
+       {
+        "from": "crypto/5",
+        "to": "dist/6",
+        "n": 3
+       },
+       {
+        "from": "toc/5",
+        "to": "pl/1",
+        "n": 1
+       },
+       {
+        "from": "logic/2",
+        "to": "pl/1",
+        "n": 1
+       },
+       {
+        "from": "alg/2",
+        "to": "pl/1",
+        "n": 3
+       },
+       {
+        "from": "alg/1",
+        "to": "pl/1",
+        "n": 1
+       },
+       {
+        "from": "logic/3",
+        "to": "pl/1",
+        "n": 2
+       },
+       {
+        "from": "pl/1",
+        "to": "pl/2",
+        "n": 1
+       },
+       {
+        "from": "logic/3",
+        "to": "pl/2",
+        "n": 1
+       },
+       {
+        "from": "alg/1",
+        "to": "pl/2",
+        "n": 4
+       },
+       {
+        "from": "comb/1",
+        "to": "pl/2",
+        "n": 1
+       },
+       {
+        "from": "logic/2",
+        "to": "pl/2",
+        "n": 1
+       },
+       {
+        "from": "alg/2",
+        "to": "pl/2",
+        "n": 1
+       }
+      ],
+      "after": "bdff4fba6a798ed71167d58380905460a4f98ddd6b31c2d50a0541a8e23e081c"
+     },
+     {
+      "path": [
+       "collectionEdges"
+      ],
+      "kind": "array",
+      "start": 112,
+      "count": 38,
+      "before": [
+       {
+        "from": "logic",
+        "to": "toc",
+        "n": 4
+       },
+       {
+        "from": "alg",
+        "to": "toc",
+        "n": 12
+       },
+       {
+        "from": "algo",
+        "to": "toc",
+        "n": 1
+       },
+       {
+        "from": "pma",
+        "to": "cplx",
+        "n": 3
+       },
+       {
+        "from": "toc",
+        "to": "cplx",
+        "n": 7
+       },
+       {
+        "from": "comb",
+        "to": "cplx",
+        "n": 5
+       },
+       {
+        "from": "alg",
+        "to": "cplx",
+        "n": 5
+       },
+       {
+        "from": "algo",
+        "to": "cplx",
+        "n": 4
+       },
+       {
+        "from": "logic",
+        "to": "cplx",
+        "n": 7
+       },
+       {
+        "from": "nt",
+        "to": "cplx",
+        "n": 5
+       },
+       {
+        "from": "ladr",
+        "to": "cplx",
+        "n": 1
+       },
+       {
+        "from": "graph",
+        "to": "cplx",
+        "n": 1
+       },
+       {
+        "from": "prob",
+        "to": "cplx",
+        "n": 1
+       },
+       {
+        "from": "qinfo",
+        "to": "cplx",
+        "n": 2
+       },
+       {
+        "from": "prob",
+        "to": "info",
+        "n": 9
+       },
+       {
+        "from": "pma",
+        "to": "info",
+        "n": 9
+       },
+       {
+        "from": "rca",
+        "to": "info",
+        "n": 5
+       },
+       {
+        "from": "algo",
+        "to": "info",
+        "n": 2
+       },
+       {
+        "from": "stoch",
+        "to": "info",
+        "n": 5
+       },
+       {
+        "from": "toc",
+        "to": "info",
+        "n": 1
+       },
+       {
+        "from": "ladr",
+        "to": "info",
+        "n": 1
+       },
+       {
+        "from": "nt",
+        "to": "crypto",
+        "n": 11
+       },
+       {
+        "from": "prob",
+        "to": "crypto",
+        "n": 8
+       },
+       {
+        "from": "comb",
+        "to": "crypto",
+        "n": 5
+       },
+       {
+        "from": "pma",
+        "to": "crypto",
+        "n": 4
+       },
+       {
+        "from": "alg",
+        "to": "crypto",
+        "n": 4
+       },
+       {
+        "from": "stat",
+        "to": "crypto",
+        "n": 1
+       },
+       {
+        "from": "info",
+        "to": "crypto",
+        "n": 3
+       },
+       {
+        "from": "comb",
+        "to": "dist",
+        "n": 5
+       },
+       {
+        "from": "alg",
+        "to": "dist",
+        "n": 9
+       },
+       {
+        "from": "graph",
+        "to": "dist",
+        "n": 4
+       },
+       {
+        "from": "algo",
+        "to": "dist",
+        "n": 2
+       },
+       {
+        "from": "prob",
+        "to": "dist",
+        "n": 6
+       },
+       {
+        "from": "stoch",
+        "to": "dist",
+        "n": 2
+       },
+       {
+        "from": "rel",
+        "to": "dist",
+        "n": 1
+       },
+       {
+        "from": "crypto",
+        "to": "dist",
+        "n": 3
+       },
+       {
+        "from": "toc",
+        "to": "pl",
+        "n": 1
+       }
+      ],
+      "after": "01fac727e682849f5d4083f460f664002cca637fb21893455fef9a8a9d7333d9"
+     }
+    ]
+   },
+   "planned.json": {
+    "before": "75bdc800df7fadde2608876982f3db682402b3cfc967ac405e3bd0b124d3a5c5",
+    "after": "1cf9b15fec2f2ec67c50e9796f58df245a51e165bd19ba277a1f07e5febe6cf8",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "cols",
+       "toc"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 0,
+      "before": [
+       [
+        "8.1",
+        8,
+        4,
+        "Counter machines and two-counter universality",
+        [
+         "toc-7.8"
+        ],
+        1408,
+        5168
+       ],
+       [
+        "8.2",
+        8,
+        1,
+        "Primitive recursive functions",
+        [],
+        1408,
+        5189
+       ],
+       [
+        "8.3",
+        8,
+        2,
+        "Ackermann’s function is not primitive recursive",
+        [
+         "toc-8.2"
+        ],
+        1440,
+        5210
+       ],
+       [
+        "8.4",
+        8,
+        1,
+        "μ-recursive (partial recursive) functions",
+        [
+         "toc-8.2"
+        ],
+        1440,
+        5231
+       ],
+       [
+        "8.5",
+        8,
+        2,
+        "μ-recursive equals Turing computable",
+        [
+         "toc-8.4",
+         "toc-7.9"
+        ],
+        1472,
+        5210
+       ],
+       [
+        "8.6",
+        8,
+        4,
+        "λ-definable functions",
+        [],
+        1408,
+        5210
+       ],
+       [
+        "8.7",
+        8,
+        4,
+        "Cellular automata and Rule 110",
+        [
+         "toc-7.1"
+        ],
+        1408,
+        5231
+       ],
+       [
+        "8.8",
+        8,
+        4,
+        "The Game of Life is universal",
+        [
+         "toc-8.7"
+        ],
+        1440,
+        5252
+       ],
+       [
+        "8.9",
+        8,
+        4,
+        "Post tag systems",
+        [
+         "toc-7.8"
+        ],
+        1408,
+        5252
+       ],
+       [
+        "8.10",
+        8,
+        4,
+        "Fractran",
+        [
+         "toc-8.1"
+        ],
+        1440,
+        5189
+       ],
+       [
+        "8.11",
+        8,
+        7,
+        "Church–Turing thesis",
+        [
+         "toc-8.5",
+         "toc-8.6",
+         "toc-8.7",
+         "toc-7.6",
+         "toc-8.1"
+        ],
+        1504,
+        5221
+       ],
+       [
+        "8.12",
+        8,
+        7,
+        "Extended Church–Turing thesis",
+        [
+         "toc-8.11",
+         "toc-7.10"
+        ],
+        1536,
+        5221
+       ],
+       [
+        "8.13",
+        8,
+        1,
+        "Computable real numbers (Turing, 1936)",
+        [
+         "toc-7.9",
+         "toc-1.5"
+        ],
+        1408,
+        5273
+       ],
+       [
+        "8.14",
+        8,
+        9,
+        "An Unsolvable Problem of Elementary Number Theory",
+        [
+         "pl-2.4",
+         "toc-8.4",
+         "logic-7.7"
+        ],
+        1472,
+        5231,
+        {
+         "y": 1936,
+         "a": "Church",
+         "i": [
+          "toc-8.6",
+          "toc-8.11",
+          "pl-3.7"
+         ]
+        }
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     }
+    ]
+   }
+  }
+ }
+}
