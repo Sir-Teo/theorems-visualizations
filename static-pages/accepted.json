@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "19ab962ec32bfc54f91cff9ba6dec79f0ba80b3e",
-  "snapshotDigest": "e3d835c553b7217194277d8660f8b8879b1c3c7ef5a7cda24b877b2d16935590",
+  "acceptedCommit": "c35f4f44f38ab0c9f2c0cd6fb173c6e8145ec255",
+  "snapshotDigest": "9dc8dda2895282d569bd9fbed036ca1deb30f1575643d19c92085d9148b664da",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -7988,6 +7988,24 @@
     "robot-6.7",
     "robot-6.8",
     "robot-6.9",
+    "robot-7.1",
+    "robot-7.10",
+    "robot-7.11",
+    "robot-7.12",
+    "robot-7.13",
+    "robot-7.14",
+    "robot-7.15",
+    "robot-7.16",
+    "robot-7.17",
+    "robot-7.18",
+    "robot-7.2",
+    "robot-7.3",
+    "robot-7.4",
+    "robot-7.5",
+    "robot-7.6",
+    "robot-7.7",
+    "robot-7.8",
+    "robot-7.9",
     "sig-1.1",
     "sig-1.10",
     "sig-1.11",
@@ -9537,12 +9555,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "980cacdf62f810d840759f466212e9476d556976228595a36939460eeab2e590",
+  "dataDigest": "4326ac00dffe98e1bc1c921d5d51f6a67f5e01dcbbedd878ac87fc6a0f38b289",
   "sourceReconciliation": {
-    "checkedOn": "2026-12-23",
-    "basis": "Source-backed author verification of opt-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-opt7-content.json",
-    "evidenceSha256": "8d61bb112f8a9dda61e3ac8fced03cac3aaac36de330fbf8f3129710be5832c7",
-    "verificationPath": "docs/verification/wave-opt7.md"
+    "checkedOn": "2026-12-24",
+    "basis": "Source-backed author verification of robot-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-robot7-content.json",
+    "evidenceSha256": "d430b0692cfc5ba10e99a0d145e2c450220e39b5b03a1dfbb2e2765b5a22c2c3",
+    "verificationPath": "docs/verification/wave-robot7.md"
   }
 }
