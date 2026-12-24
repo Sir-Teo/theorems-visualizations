@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "6ec5ff5594360362d135a6fd1672e46b0e27e1b0",
-  "snapshotDigest": "9bad47fd2c9cd020cd01491d8978b2d9ceb89e3ec3c2a641412190027c5b250b",
+  "acceptedCommit": "291293fdbf247dd9a573a825045d482de115e936",
+  "snapshotDigest": "fb960b62dd4266924d9d031808b0afc4963af986cfda438eeb9221758ee1b2f8",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -4216,6 +4216,14 @@
     "macro-7.7",
     "macro-7.8",
     "macro-7.9",
+    "macro-8.1",
+    "macro-8.2",
+    "macro-8.3",
+    "macro-8.4",
+    "macro-8.5",
+    "macro-8.6",
+    "macro-8.7",
+    "macro-8.8",
     "macro-9.11",
     "mat-1.1",
     "mat-1.2",
@@ -9689,12 +9697,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "bc172f324f5d1aa65c33392eb77893095ca90cea18ec7bc7ee2892e9feabdc65",
+  "dataDigest": "1a216efaac83dff381be19a276d8d2b7d3b1276d6c30bbcdb158d13f2e069334",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of ml-11; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-ml11-content.json",
-    "evidenceSha256": "3e3e0205ee527b4dae870d301e2334b0954b8ccbdf86d34152778ab5d977a69e",
-    "verificationPath": "docs/verification/wave-ml11.md"
+    "basis": "Source-backed author verification of macro-8; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-macro8-content.json",
+    "evidenceSha256": "ace8440e7d932e6fb7b655e37fb97d1104b28b0a9089203e3cbe9717066e25b9",
+    "verificationPath": "docs/verification/wave-macro8.md"
   }
 }
