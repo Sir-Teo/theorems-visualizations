@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "828f0af072f37d2610e3c77aa2470876f9b16be6",
-  "snapshotDigest": "b3e62912b2dc49d91448e3b02bc45df37e8b7dc97c2e6d9dd3a355b296864bcf",
+  "acceptedCommit": "e015d1baf4801fedbf903752e72573d7155f4579",
+  "snapshotDigest": "271b08292ebfc798c1695f7d410b9e38ace1b705575a05f449cc94ee1728968b",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -4665,6 +4665,17 @@
     "mfd-6.7",
     "mfd-6.8",
     "mfd-6.9",
+    "mfd-7.1",
+    "mfd-7.10",
+    "mfd-7.12",
+    "mfd-7.2",
+    "mfd-7.3",
+    "mfd-7.4",
+    "mfd-7.5",
+    "mfd-7.6",
+    "mfd-7.7",
+    "mfd-7.8",
+    "mfd-7.9",
     "micro-1.1",
     "micro-1.10",
     "micro-1.11",
@@ -9618,12 +9629,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "446e85e449f5b6518bd2fc6a08a4f3afd536ebe84f1693ab896680cc2fe9df3e",
+  "dataDigest": "cbe736953d7649ff09977a0be776505694ee00553d344def81a2847ee6a24dac",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of cg-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-cg7-content.json",
-    "evidenceSha256": "b7284a4300e7e471f24bc8fa57f089b0d8185ed4a5e73c1d904d71d2f267c3f4",
-    "verificationPath": "docs/verification/wave-cg7.md"
+    "basis": "Source-backed author verification of mfd-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-mfd7-content.json",
+    "evidenceSha256": "a04fe77fef1a7794f52c48045a847e1fad0ef3f65286c29ef73cfd4c89b1946d",
+    "verificationPath": "docs/verification/wave-mfd7.md"
   }
 }
