@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "042fa071abca56334b95c1fb326972a66be80c35",
-  "snapshotDigest": "e7263d06bb66a2fd282f079879fd655fc7b00627f17f2695a10247ceb2df57e3",
+  "acceptedCommit": "cecdbb185aff9380189113f4a8302e4eccdde35a",
+  "snapshotDigest": "a453430cdd819dc5a330556d0377f8680b10d3b1fcf3550c43982c65c77c2e60",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -9393,6 +9393,21 @@
     "waves-6.7",
     "waves-6.8",
     "waves-6.9",
+    "waves-7.1",
+    "waves-7.10",
+    "waves-7.11",
+    "waves-7.12",
+    "waves-7.13",
+    "waves-7.14",
+    "waves-7.15",
+    "waves-7.2",
+    "waves-7.3",
+    "waves-7.4",
+    "waves-7.5",
+    "waves-7.6",
+    "waves-7.7",
+    "waves-7.8",
+    "waves-7.9",
     "xtal-1.1",
     "xtal-1.10",
     "xtal-1.11",
@@ -9753,12 +9768,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "5c1edd454961a44de14a3c309dccc417aa8b7b4dccc5b0059715cf6ee2509653",
+  "dataDigest": "f54b50da77280e3ce5370744ce02230520ac3672c7bb82253ff56fd8250c80ff",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of soc-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-soc8-content.json",
-    "evidenceSha256": "e9c312ac8f42beef972d2631859fc3e9b0d892ca09d8c4253527b2cb37c37616",
-    "verificationPath": "docs/verification/wave-soc8.md"
+    "basis": "Source-backed author verification of waves-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-waves7-content.json",
+    "evidenceSha256": "afa4066608ddf83be30932376a0a06dc8d893b725ab0f44241f4be4f0ae5b672",
+    "verificationPath": "docs/verification/wave-waves7.md"
   }
 }
