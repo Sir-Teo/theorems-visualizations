@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "bbd78ff35c5d55a28be25bc231d679feb97a4abd",
-  "snapshotDigest": "338109e5f0aac68841ee89df820e06b9729c682cae7c59d4e978764feb5e3139",
+  "acceptedCommit": "a17c0ad10a2e768df1b2f8866cc9e02830ef9d1d",
+  "snapshotDigest": "9e4f1c7855f5846b80c6f70976f592a2b059d7f1bbbe65a132eb731bb6864143",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -907,6 +907,12 @@
     "bioinf-6.7",
     "bioinf-6.8",
     "bioinf-6.9",
+    "bioinf-7.1",
+    "bioinf-7.2",
+    "bioinf-7.3",
+    "bioinf-7.4",
+    "bioinf-7.5",
+    "bioinf-7.6",
     "causal-1.1",
     "causal-1.10",
     "causal-1.11",
@@ -9725,12 +9731,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "91cf76554e445d06cd0d86ed219d0eebb417eb661ef17725c59b0c246ed22857",
+  "dataDigest": "a02bf33ee187d8b177ac01892b4c801c705736cc87abcb0f9dae78e4e4105ee3",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of geol-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-geol8-content.json",
-    "evidenceSha256": "716cf56fbbd45e5d64324a14d483167c13c356d49cf1f1642ea8620da68f4fbb",
-    "verificationPath": "docs/verification/wave-geol8.md"
+    "basis": "Source-backed author verification of bioinf-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-bioinf7-content.json",
+    "evidenceSha256": "9cc243e3755a5840d41a079180c18ef599cf1f9ff377700d7df0787ac4ea7660",
+    "verificationPath": "docs/verification/wave-bioinf7.md"
   }
 }
