@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "25f0df836219d1cb8e3b34b59440f3ffb2bd7551",
-  "snapshotDigest": "56cf974d54de01831d7e032a6f8832c3f1fc60f0d680442d0c583c4c224f849d",
+  "acceptedCommit": "1e87baee096b9e90c315dbdd32b5cff0a0ed3c55",
+  "snapshotDigest": "328129a452aac7d7c9d71e789b11885a4169ab0cdf0312b3bf01f81e59128ab6",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -2072,6 +2072,17 @@
     "ecol-6.7",
     "ecol-6.8",
     "ecol-6.9",
+    "ecol-7.1",
+    "ecol-7.10",
+    "ecol-7.11",
+    "ecol-7.2",
+    "ecol-7.3",
+    "ecol-7.4",
+    "ecol-7.5",
+    "ecol-7.6",
+    "ecol-7.7",
+    "ecol-7.8",
+    "ecol-7.9",
     "ecol-8.16",
     "em-1.1",
     "em-1.10",
@@ -9801,12 +9812,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "74d2ab829af922928d80260f059b0ca47710c5aea7f4062137529b21c5208a8a",
+  "dataDigest": "5690017132fe659cb16c179cd45bb4b4551c444640c623d0111aea53819d5cd2",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of qm-10; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-qm10-content.json",
-    "evidenceSha256": "d178d5e03b16dc6332cf59f0db8ff9a8f369993d8b818264afefe7fd1c2d3078",
-    "verificationPath": "docs/verification/wave-qm10.md"
+    "basis": "Source-backed author verification of ecol-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-ecol7-content.json",
+    "evidenceSha256": "c09250289569f2fb4ca33f732ffcdc456534944ebad54c19807386fad0f1989d",
+    "verificationPath": "docs/verification/wave-ecol7.md"
   }
 }
