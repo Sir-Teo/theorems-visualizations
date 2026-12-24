@@ -1,0 +1,33 @@
+{
+  "checkedOn": "2026-12-24",
+  "sourceCommit": "7fd931269d865bada368f0e0cb60bcd39b5f456d",
+  "baseManifestSha256": "d038afc647b4e7690e5aebe7d14365344d3511b5d08ce5443feb3a1dce7b63e5",
+  "retainedIdeas": 9329,
+  "addedIdeas": 18,
+  "mergedIdeas": 9347,
+  "addedIds": [
+    "pchem-7.1",
+    "pchem-7.2",
+    "pchem-7.3",
+    "pchem-7.4",
+    "pchem-7.5",
+    "pchem-7.6",
+    "pchem-7.7",
+    "pchem-7.8",
+    "pchem-7.9",
+    "pchem-7.10",
+    "pchem-7.11",
+    "pchem-7.12",
+    "pchem-7.13",
+    "pchem-7.14",
+    "pchem-7.15",
+    "pchem-7.16",
+    "pchem-7.17",
+    "pchem-7.18"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "34a0aa244b863e28ccb0a2d6fa40c92ff6599b2b098f446ffcec75c9a09773ba",
+  "dataDigest": "d3e5c72e5706353dc4cbbba26045488501412eedcfce797066b78d459477face",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}

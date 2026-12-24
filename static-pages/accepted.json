@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "59f8cd2ab7cfd5b717d5afaa4232667a896a9e37",
-  "snapshotDigest": "5fb9f86b9b7a0a2006e5880a9dc0fed8ac6c1c9b9e87af3e7b0ff89455b13fb9",
+  "acceptedCommit": "7fd931269d865bada368f0e0cb60bcd39b5f456d",
+  "snapshotDigest": "34a0aa244b863e28ccb0a2d6fa40c92ff6599b2b098f446ffcec75c9a09773ba",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -5708,6 +5708,24 @@
     "pchem-6.7",
     "pchem-6.8",
     "pchem-6.9",
+    "pchem-7.1",
+    "pchem-7.10",
+    "pchem-7.11",
+    "pchem-7.12",
+    "pchem-7.13",
+    "pchem-7.14",
+    "pchem-7.15",
+    "pchem-7.16",
+    "pchem-7.17",
+    "pchem-7.18",
+    "pchem-7.2",
+    "pchem-7.3",
+    "pchem-7.4",
+    "pchem-7.5",
+    "pchem-7.6",
+    "pchem-7.7",
+    "pchem-7.8",
+    "pchem-7.9",
     "pde-1.1",
     "pde-1.10",
     "pde-1.11",
@@ -9639,12 +9657,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "67f8c47bd4ce90de26ed944d16a749dbf3b0a7fea48c12ebbcf70524f268088f",
+  "dataDigest": "d3e5c72e5706353dc4cbbba26045488501412eedcfce797066b78d459477face",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of info-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-info7-content.json",
-    "evidenceSha256": "c60d2d442e362e674b9127c2b2a7177b5b6ec108b3baa0ff1fd864cb93461b1d",
-    "verificationPath": "docs/verification/wave-info7.md"
+    "basis": "Source-backed author verification of pchem-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-pchem7-content.json",
+    "evidenceSha256": "e6795b61a04077b1c0378ce0d38fba1d106edb60c9a0218e1b3def6512ed28fe",
+    "verificationPath": "docs/verification/wave-pchem7.md"
   }
 }
