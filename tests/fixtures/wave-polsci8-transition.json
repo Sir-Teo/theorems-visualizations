@@ -1,0 +1,1157 @@
+{
+ "sourceCommit": "c1e0269dd6fb333004d271245f1a308bca943d94",
+ "addedIds": [
+  "polsci-8.1",
+  "polsci-8.2",
+  "polsci-8.3",
+  "polsci-8.4",
+  "polsci-8.5",
+  "polsci-8.6",
+  "polsci-8.7",
+  "polsci-8.8",
+  "polsci-8.9",
+  "polsci-8.10"
+ ],
+ "bindings": {
+  "static-pages/accepted.json": {
+   "before": "9b7dfc6ddc7e40beb81fb6182e9663572c8aae7497527b34f08bb2fff8e0b10a",
+   "after": "994f3899b8ac089d6fa0725e25842a216250bd1a82a4cec01138ed5d35739e84",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "e26b2cec6b3fa5ff1187c1f0b6042b714c7a05e9",
+     "after": "549ea362df98e249051a85541e9cdb0fcb4a91a12558680e4f36fcb0fc7c6f19"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "51ff9527e8a7c437974a8b1dc02f0e9614cdf94691b8631694fb6ff2e5300d7a",
+     "after": "d076213cc846cbf4dac62c5aac4f0ddd7f4283ba6ca1e27cd8e2a0733a7d50dc"
+    },
+    {
+     "path": [
+      "ids"
+     ],
+     "kind": "array",
+     "start": 6609,
+     "count": 10,
+     "before": [],
+     "after": "f4e50c02e2d6c7a839e28e3418efba90325d2f9fda38dc2f1e3ac2d1bc01be36"
+    },
+    {
+     "path": [
+      "dataDigest"
+     ],
+     "kind": "value",
+     "before": "48365a6d0cd21029cf944f485bee9ad7cb4343d3c4163e1d743c613a4e6b8444",
+     "after": "9455a39d091a4a8b81fbf68fd07623887cb5fe98d3b29a3063d5daa13a7c0249"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "basis"
+     ],
+     "kind": "value",
+     "before": "Source-backed author verification of art-8; no additional independent review claimed",
+     "after": "0900b39b3cd04fab781c0cb364a0c566a75d76c2e0fd510f0de499df04cbfa03"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/integration/wave-art8-content.json",
+     "after": "aa37eb0767c0845dd94200150a31d783b1ce20abd0708aec2b528609e1568c85"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidenceSha256"
+     ],
+     "kind": "value",
+     "before": "624c2cc7ac009c31d0c8e1e47ac4a56be7396d7d34762630d79094f82e6f754b",
+     "after": "e2d40f160050372b9df6f5c41d9c894a9c9b6d89b862dffb0ec3eea169bbfcc9"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "verificationPath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-art8.md",
+     "after": "80e553bfeba37c86868b1ef4450c66daf40f4eabf7d1b6cb34c2145d82b5250f"
+    }
+   ]
+  },
+  "docs/journeys/targets.json": {
+   "before": "8016e74e89687ab9d533dd8f0210b3375a67a9d6b82aa3c63572d8dab95502d7",
+   "after": "befca002035ba961ef4a215a6c146be5fdd66ec4ec201e53e29f361e7a765198",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "e26b2cec6b3fa5ff1187c1f0b6042b714c7a05e9",
+     "after": "549ea362df98e249051a85541e9cdb0fcb4a91a12558680e4f36fcb0fc7c6f19"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "51ff9527e8a7c437974a8b1dc02f0e9614cdf94691b8631694fb6ff2e5300d7a",
+     "after": "d076213cc846cbf4dac62c5aac4f0ddd7f4283ba6ca1e27cd8e2a0733a7d50dc"
+    }
+   ]
+  },
+  "docs/journeys/plans.json": {
+   "before": "3ffc9fa84975f8f37e153c869617b8369a3321b634fd2c1318a5c4029c2e3405",
+   "after": "1442ecf055261d90750e7997c0ef832ac4bcc531f74695dbecad6661cac8bb05",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "authorVerification",
+      "contentDigest"
+     ],
+     "kind": "value",
+     "before": "2b1d5983056deb6073c20ccee7d2d3d392e2289fda90da0cdcf79435eba5bc5b",
+     "after": "de099aee973305698384524bb80f2567213299b3db7018540f7b99301a34800b"
+    },
+    {
+     "path": [
+      "authorVerification",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-art8.md",
+     "after": "80e553bfeba37c86868b1ef4450c66daf40f4eabf7d1b6cb34c2145d82b5250f"
+    }
+   ]
+  },
+  "curriculum/introductory.json": {
+   "before": "81dd646ab67b2cc62410c14bc30ef0a27b5e92d017702cc2e335bf2880b11dfc",
+   "after": "189e101f429a3dea6d9456a8c76917a159e4fbb91c92ccd4ee9175f51ec26fea",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "51ff9527e8a7c437974a8b1dc02f0e9614cdf94691b8631694fb6ff2e5300d7a",
+     "after": "d076213cc846cbf4dac62c5aac4f0ddd7f4283ba6ca1e27cd8e2a0733a7d50dc"
+    }
+   ]
+  },
+  "program/deeper-routes.json": {
+   "before": "66e19de013033d53070407a2cb028bf9ef6ebcae30ab649f678f75dadcee0c6a",
+   "after": "e886c85a19ff1919b9cda33d045f116b3b405b920faedeeb55199b35deec124c",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "51ff9527e8a7c437974a8b1dc02f0e9614cdf94691b8631694fb6ff2e5300d7a",
+     "after": "d076213cc846cbf4dac62c5aac4f0ddd7f4283ba6ca1e27cd8e2a0733a7d50dc"
+    },
+    {
+     "path": [
+      "introductorySha256"
+     ],
+     "kind": "value",
+     "before": "81dd646ab67b2cc62410c14bc30ef0a27b5e92d017702cc2e335bf2880b11dfc",
+     "after": "4ec7dcc8f62c07f7837be464aa05ee91173f816800298b35ef98940a523fc89d"
+    }
+   ]
+  }
+ },
+ "data": {
+  "before": "48365a6d0cd21029cf944f485bee9ad7cb4343d3c4163e1d743c613a4e6b8444",
+  "after": "b89bffb7e045df3cc69ba6b2e21386627cdbb5b83ba6eabcf43317e16388c9a0",
+  "files": {
+   "col/polsci.json": {
+    "before": "42d6fd221e8b2ca1f365eb9e4ac1a8f06e2468a275e59703ee28c97f3edcb0e7",
+    "after": "c38c29cccca462c0f8eb2b9a4d29c821eb09b01ecda9390f8d23dce0e409d96c",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "polsci-8.1"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Enter state populations and house size; each state’s exact quota is shown as a bar with its floor and ceiling, and you try to round by hand to the right total."
+       ]
+      ],
+      "after": "896d20938d34abf91b057ae6173164937f80bd5cd1442522cca9f961a08141cf"
+     },
+     {
+      "path": [
+       "polsci-8.1"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "7021a380bb1c26d39397afa903f1fca301481b5e8135a1d79fbc197b5747f465"
+     },
+     {
+      "path": [
+       "polsci-8.1",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "T&P ch. 5"
+      ],
+      "after": "82180a7c5c9cb92728d23d7c446ae59282277a9f772471e52f41411d4eff249b"
+     },
+     {
+      "path": [
+       "polsci-8.2"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Give each state its floor, then hand out remaining seats by largest fractional part, animated with remainders sorted."
+       ]
+      ],
+      "after": "0dd57493d0770aad4c65786cd67089e0036904b1ec22745b6901a629d2d32c6b"
+     },
+     {
+      "path": [
+       "polsci-8.2"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "5a7b5b961eabb2822a9a9ade5ff4eb07bdae2831ce4ebf147568ba3a60f6aac9"
+     },
+     {
+      "path": [
+       "polsci-8.2",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 7,
+      "before": [
+       "T&P ch. 5"
+      ],
+      "after": "1854426017ab3ee2d31da7289c48503d610e4d1cc503b96e2bd3b4d5cc36b66c"
+     },
+     {
+      "path": [
+       "polsci-8.3"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Raise the house size from 299 to 300 with 1880 census data: Alabama loses a seat; a sweep over house sizes flags every such loss."
+       ]
+      ],
+      "after": "fe549acaa3c4bb7e625d6a0c6e0285dcadaee24ee0251595c6ea2369e6b8465f"
+     },
+     {
+      "path": [
+       "polsci-8.3"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "ffd6d4aab41a7b5a084ff1a8c768c0826dc9e282f0a176d24f626276401ff3bb"
+     },
+     {
+      "path": [
+       "polsci-8.3",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 8,
+      "before": [
+       "T&P ch. 5"
+      ],
+      "after": "79b55855a26fe9ac4ce10d9f2daf3a20f4200600cd9d8a3561949213bac2f13a"
+     },
+     {
+      "path": [
+       "polsci-8.4"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Grow two states’ populations at different rates: the faster-growing state loses a seat to the slower one under Hamilton’s method."
+       ]
+      ],
+      "after": "1e0861d264389851d61f776c15213b3ad9d79edcff483503d037ddbb23c96f48"
+     },
+     {
+      "path": [
+       "polsci-8.4"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "eb9908287febe4eed66bd2b6ff56b643503b663181df18c0a4b374b2e7a35c13"
+     },
+     {
+      "path": [
+       "polsci-8.4",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "T&P ch. 5"
+      ],
+      "after": "50f9cec59bfaffffd04e58a032c8a5cb371e95fd674aacd5600530ca0fdafa34"
+     },
+     {
+      "path": [
+       "polsci-8.5"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Add a new state together with its fair share of seats (as with Oklahoma in 1907): seats shift between existing states that did not change at all."
+       ]
+      ],
+      "after": "7c9a0cb68c93eb5363d968410eafae8c521ff38dd85df132aba20afe5bac9b7b"
+     },
+     {
+      "path": [
+       "polsci-8.5"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "126cfcf68359bdbecf4ba28481d4a920a7ab2eaf0e9f2c66c10d6a8b32993390"
+     },
+     {
+      "path": [
+       "polsci-8.5",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "T&P ch. 5"
+      ],
+      "after": "25a65e2a24cb197fc0d7b82bd35ebf9a46a10f0a4044e7c2b0f8834cca36e0fd"
+     },
+     {
+      "path": [
+       "polsci-8.6"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Drag a common divisor and round each state’s quotient down, up or to nearest; the total seats change in steps, and the divisor giving the right house size is found."
+       ]
+      ],
+      "after": "7cccb6f3bd3a3fbe446274dfb2a8e3187578e99c257a6b256c08629c46a673c2"
+     },
+     {
+      "path": [
+       "polsci-8.6"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "8d46c1c9be4505f73bc2a8a409105e2f16313bfddc72e458061576411da6e8e5"
+     },
+     {
+      "path": [
+       "polsci-8.6",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "T&P ch. 5"
+      ],
+      "after": "62c016db2eb5e677313825cf15851f51a4d1c7726947af55ba6a6a284eeda1b2"
+     },
+     {
+      "path": [
+       "polsci-8.7"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Rounding at the geometric mean √(n(n+1)) instead of n + ½; the priority list used for the U.S. House since 1941 is computed from current census data."
+       ]
+      ],
+      "after": "7e1ab691e63f87eecdef273fadd5022795966df660ad46ca831fa4555fef96c8"
+     },
+     {
+      "path": [
+       "polsci-8.7"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "da7e207f6c85b43b0461dc26ce63061c60746e76fcac062a398390cb0daf4444"
+     },
+     {
+      "path": [
+       "polsci-8.7",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 8,
+      "before": [
+       "T&P ch. 5"
+      ],
+      "after": "0521ed1411801f4168b1cd4508e91be441fa778e8d6443abb76fcb799af305c0"
+     },
+     {
+      "path": [
+       "polsci-8.8"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Jefferson’s method on the 1820 census gives New York more than the ceiling of its quota; a search tool finds quota violations for other divisor methods too."
+       ]
+      ],
+      "after": "0a8975831d00b838181947959752288c9b8f7bc902b35f122cef55566a3b20a1"
+     },
+     {
+      "path": [
+       "polsci-8.8"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "cf73c5572a2bdf9c756d3358611f2e66216cc7a2826ff9e90e171ac78f5e7bee"
+     },
+     {
+      "path": [
+       "polsci-8.8",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 1,
+      "count": 4,
+      "before": [],
+      "after": "37bd3da360e91a8469e8a6bf7af237d75781d54491fe0fd4320ee8302d70fb79"
+     },
+     {
+      "path": [
+       "polsci-8.9"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Pick any method from the menu: the page finds either a population-paradox instance or a quota violation, illustrating that no method avoids both."
+       ]
+      ],
+      "after": "c5e93ad88952c4ec924cba7f5175169b3c144f7b058a3f83590703af0d3b0008"
+     },
+     {
+      "path": [
+       "polsci-8.9"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "7639e1fc3aff2913038c385f3b93b37b2ff9cf143eb8e5c6a229e28ca226fa79"
+     },
+     {
+      "path": [
+       "polsci-8.9",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 2,
+      "count": 6,
+      "before": [],
+      "after": "60c9c684e5c842fc26ec108d6ebc817ef6a7e95924cbb4e883fdeafa39c4b0fe"
+     },
+     {
+      "path": [
+       "polsci-8.10"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Average the seats-per-quota of large and small states over thousands of random populations: Jefferson favours large states, Adams small ones, and Webster neither."
+       ]
+      ],
+      "after": "c00873f994400036b56b4b3a88d84e4abc8da3eecbc28cad12f1e8d3fff65108"
+     },
+     {
+      "path": [
+       "polsci-8.10"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "03fec8dffec222fda9261f654feb2b4bec76d220ee4d4f5336e09bc8137e3f9e"
+     },
+     {
+      "path": [
+       "polsci-8.10",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 1,
+      "count": 7,
+      "before": [],
+      "after": "ac8ba1f6022872ecfe9fad004fad62c355d72c8a83754e4fc1a834a0c55e0dbe"
+     },
+     {
+      "path": [
+       "_ch",
+       "8"
+      ],
+      "kind": "value",
+      "before": "Allocating a fixed number of seats among states in proportion to population cannot be done exactly, so a rounding method must be chosen. Hamilton’s largest-remainder method stays within quota but suffers the Alabama, population and new-states paradoxes; divisor methods (Jefferson, Webster, Huntington–Hill) avoid them but can violate quota. Balinski and Young proved no method can avoid both kinds of failure.",
+      "after": "3ea858969a345c42e6268cf7b263b1d3a5ad3fc21449ebdc60840222f699056b"
+     }
+    ]
+   },
+   "home.json": {
+    "before": "294ff89d60512b4ab5b93a3056c6c5da46e79692a9b2a3f578099a5ce2df1492",
+    "after": "3c9461ae4b8719803cd03113b654c5ae8566be97c8f23763bc371384d843f95b",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       76,
+       "count"
+      ],
+      "kind": "value",
+      "before": 83,
+      "after": "6e4001871c0cf27c7634ef1dc478408f642410fd3a444e2a88e301f5c4a35a4d"
+     },
+     {
+      "path": [
+       "collections",
+       76,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 83,
+      "after": "6e4001871c0cf27c7634ef1dc478408f642410fd3a444e2a88e301f5c4a35a4d"
+     },
+     {
+      "path": [
+       "collections",
+       76,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 26,
+      "after": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9"
+     },
+     {
+      "path": [
+       "collections",
+       76,
+       "chapters",
+       7
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "ada84a2a1453418ce662be5fc20290327d5562bb365694ccdc92768e2c34f78a"
+     },
+     {
+      "path": [
+       "collections",
+       76,
+       "chapters",
+       7
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        10
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       76,
+       "chapters",
+       7,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "collections",
+       76,
+       "chapters",
+       7,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "fieldEdges",
+       51,
+       "n"
+      ],
+      "kind": "value",
+      "before": 95,
+      "after": "7b1a278f5abe8e9da907fc9c29dfd432d60dc76e17b0fabab659d2a508bc65c4"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 4178,
+      "after": "bdf27cc797d40a3b96e45913422ad961f80891145524b854ca2928ad1655efc4"
+     },
+     {
+      "path": [
+       "home",
+       "itemCount"
+      ],
+      "kind": "value",
+      "before": 9396,
+      "after": "a9b5d5d1fe88633a03ce4988d3e9d0d2b4b2f8039fbce3319e15457c39cfa8bb"
+     },
+     {
+      "path": [
+       "home",
+       "vizCount"
+      ],
+      "kind": "value",
+      "before": 9333,
+      "after": "4e3c5e205b598b4834efe1ed895ef5a7b05b17be9167534ff69f6c53c2096b41"
+     },
+     {
+      "path": [
+       "home",
+       "edgeCount"
+      ],
+      "kind": "value",
+      "before": 17531,
+      "after": "0b2862aa62d75f4e5dae0bd093b913e7c4e311fd7c8bc495547f93b8e7e48ea6"
+     }
+    ]
+   },
+   "index.json": {
+    "before": "9748f414f8bdbcc491354e43b572d5761e888ddac04d62cb9c10e2acfe05d61f",
+    "after": "ee1ff054d9f484c9abaf295ca8fa284546292f5e902d817b5b5f5efe0fe2dc9b",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       76,
+       "count"
+      ],
+      "kind": "value",
+      "before": 83,
+      "after": "6e4001871c0cf27c7634ef1dc478408f642410fd3a444e2a88e301f5c4a35a4d"
+     },
+     {
+      "path": [
+       "collections",
+       76,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 83,
+      "after": "6e4001871c0cf27c7634ef1dc478408f642410fd3a444e2a88e301f5c4a35a4d"
+     },
+     {
+      "path": [
+       "collections",
+       76,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 26,
+      "after": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9"
+     },
+     {
+      "path": [
+       "collections",
+       76,
+       "chapters",
+       7
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "ada84a2a1453418ce662be5fc20290327d5562bb365694ccdc92768e2c34f78a"
+     },
+     {
+      "path": [
+       "collections",
+       76,
+       "chapters",
+       7
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        10
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       76,
+       "chapters",
+       7,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "collections",
+       76,
+       "chapters",
+       7,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 8667,
+      "count": 10,
+      "before": [],
+      "after": "90b030785f33bd7534c0ba92ca7d9eaeef8c2641e9c90aeb9877702e81b84b8b"
+     },
+     {
+      "path": [
+       "items",
+       2188,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2168,
+      "after": "e2135c76ca7863e51154829de3d9cb0a8f6398d31518c7581d370ed9cc521811"
+     },
+     {
+      "path": [
+       "items",
+       2189,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2145,
+      "after": "2570ce03b300309d1f8d673ad5d5359d30b7a5d9a9c4aaa4b54c19cd2c683a78"
+     },
+     {
+      "path": [
+       "items",
+       2197,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2136,
+      "after": "ea3a03b4971eeb62730e1de238225cc4e6145f0eb50ad28b1379f2a2ee71e16e"
+     },
+     {
+      "path": [
+       "items",
+       2207,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1282,
+      "after": "c47affb712a521d4fdd0d9af6cb0e4d455eb9a241716a6456c4f093480f56df0"
+     },
+     {
+      "path": [
+       "items",
+       2244,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1002,
+      "after": "8c9a013ab70c0434313e3e881c310b9ff24aff1075255ceede3f2c239c231623"
+     },
+     {
+      "path": [
+       "items",
+       2958,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 725,
+      "after": "61182f39851829ca78c919a83ecbfa045fc0686bff16d0cfa3e643988d9dfecd"
+     },
+     {
+      "path": [
+       "items",
+       2959,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 118,
+      "after": "a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3"
+     },
+     {
+      "path": [
+       "items",
+       2961,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 244,
+      "after": "9f484139a27415ae2e8612bf6c65a8101a18eb5e9b7809e74ca63a45a65f17f4"
+     },
+     {
+      "path": [
+       "items",
+       2962,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 273,
+      "after": "ee62de25ccc2b55d3a0495244b246fb97055b6f1c2697d837b8e94976c03756f"
+     },
+     {
+      "path": [
+       "items",
+       2963,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 238,
+      "after": "72440a20f54075ac43f51a2cf0dbb2a14366b38a5c01b110ae174abc1cb44238"
+     },
+     {
+      "path": [
+       "items",
+       2968,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 77,
+      "after": "a46e37632fa6ca51a13fe39a567b3c23b28c2f47d8af6be9bd63e030e214ba38"
+     },
+     {
+      "path": [
+       "items",
+       7919,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 340,
+      "after": "da70dfa4d9f95ac979f921e8e623358236313f334afcd06cddf8a5621cf6a1e9"
+     },
+     {
+      "path": [
+       "items",
+       8584,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 75,
+      "after": "48449a14a4ff7d79bb7a1b6f3d488eba397c36ef25634c111b49baf362511afc"
+     },
+     {
+      "path": [
+       "items",
+       8585,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 29,
+      "after": "86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef"
+     },
+     {
+      "path": [
+       "items",
+       8646,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 9,
+      "after": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+     },
+     {
+      "path": [
+       "items",
+       8647,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3,
+      "after": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 4178,
+      "after": "bdf27cc797d40a3b96e45913422ad961f80891145524b854ca2928ad1655efc4"
+     },
+     {
+      "path": [
+       "chapterEdges"
+      ],
+      "kind": "array",
+      "start": 3115,
+      "count": 2,
+      "before": [],
+      "after": "656ec9a1b87b33d213732ecef7ad70d47e63ea5debcee988b1c01eb7212f1b98"
+     },
+     {
+      "path": [
+       "collectionEdges"
+      ],
+      "kind": "array",
+      "start": 590,
+      "count": 1,
+      "before": [
+       {
+        "from": "prob",
+        "to": "polsci",
+        "n": 5
+       }
+      ],
+      "after": "67dc5dba500e60f8a3923cdff1e19392966cf931f286465d82abab11cb3bdfb4"
+     },
+     {
+      "path": [
+       "fieldEdges",
+       51,
+       "n"
+      ],
+      "kind": "value",
+      "before": 95,
+      "after": "7b1a278f5abe8e9da907fc9c29dfd432d60dc76e17b0fabab659d2a508bc65c4"
+     }
+    ]
+   },
+   "planned.json": {
+    "before": "cc4a8e7131eeb25bb181788e70df592d05df7e74f9f266a708ac4fd2b36ae196",
+    "after": "2052e5c59906dfce35f3b2b43ee0e710062a717cb14808ceee468d5c63a759b1",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "cols",
+       "polsci"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 0,
+      "before": [
+       [
+        "8.1",
+        8,
+        1,
+        "The apportionment problem and the quota",
+        [],
+        4100,
+        10528
+       ],
+       [
+        "8.2",
+        8,
+        0,
+        "Hamilton’s method (largest remainders)",
+        [
+         "polsci-8.1"
+        ],
+        4132,
+        10518
+       ],
+       [
+        "8.3",
+        8,
+        3,
+        "The Alabama paradox",
+        [
+         "polsci-8.2"
+        ],
+        4164,
+        10476
+       ],
+       [
+        "8.4",
+        8,
+        3,
+        "The population paradox",
+        [
+         "polsci-8.2"
+        ],
+        4164,
+        10518
+       ],
+       [
+        "8.5",
+        8,
+        3,
+        "The new states paradox",
+        [
+         "polsci-8.2"
+        ],
+        4164,
+        10497
+       ],
+       [
+        "8.6",
+        8,
+        0,
+        "Divisor methods: Jefferson, Adams, Webster",
+        [
+         "polsci-8.1",
+         "polsci-6.2"
+        ],
+        4132,
+        10539
+       ],
+       [
+        "8.7",
+        8,
+        0,
+        "Huntington–Hill (equal proportions)",
+        [
+         "polsci-8.6"
+        ],
+        4164,
+        10560
+       ],
+       [
+        "8.8",
+        8,
+        3,
+        "Divisor methods can violate quota",
+        [
+         "polsci-8.6"
+        ],
+        4164,
+        10539
+       ],
+       [
+        "8.9",
+        8,
+        2,
+        "Balinski–Young impossibility theorem",
+        [
+         "polsci-8.4",
+         "polsci-8.8"
+        ],
+        4196,
+        10528
+       ],
+       [
+        "8.10",
+        8,
+        2,
+        "Webster’s method is unbiased",
+        [
+         "polsci-8.6"
+        ],
+        4164,
+        10581
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     }
+    ]
+   }
+  }
+ }
+}

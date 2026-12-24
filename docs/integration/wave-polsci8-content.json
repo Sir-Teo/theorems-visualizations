@@ -1,0 +1,25 @@
+{
+  "checkedOn": "2026-12-24",
+  "sourceCommit": "c1e0269dd6fb333004d271245f1a308bca943d94",
+  "baseManifestSha256": "9b7dfc6ddc7e40beb81fb6182e9663572c8aae7497527b34f08bb2fff8e0b10a",
+  "retainedIdeas": 9396,
+  "addedIdeas": 10,
+  "mergedIdeas": 9406,
+  "addedIds": [
+    "polsci-8.1",
+    "polsci-8.2",
+    "polsci-8.3",
+    "polsci-8.4",
+    "polsci-8.5",
+    "polsci-8.6",
+    "polsci-8.7",
+    "polsci-8.8",
+    "polsci-8.9",
+    "polsci-8.10"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "4eff4543cf72b692539909dcf4cdda3430f4738296fa2cb1b602b9d77b2600bb",
+  "dataDigest": "b89bffb7e045df3cc69ba6b2e21386627cdbb5b83ba6eabcf43317e16388c9a0",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}

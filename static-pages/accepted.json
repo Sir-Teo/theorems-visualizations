@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "e26b2cec6b3fa5ff1187c1f0b6042b714c7a05e9",
-  "snapshotDigest": "51ff9527e8a7c437974a8b1dc02f0e9614cdf94691b8631694fb6ff2e5300d7a",
+  "acceptedCommit": "c1e0269dd6fb333004d271245f1a308bca943d94",
+  "snapshotDigest": "4eff4543cf72b692539909dcf4cdda3430f4738296fa2cb1b602b9d77b2600bb",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -6612,6 +6612,16 @@
     "polsci-7.7",
     "polsci-7.8",
     "polsci-7.9",
+    "polsci-8.1",
+    "polsci-8.10",
+    "polsci-8.2",
+    "polsci-8.3",
+    "polsci-8.4",
+    "polsci-8.5",
+    "polsci-8.6",
+    "polsci-8.7",
+    "polsci-8.8",
+    "polsci-8.9",
     "popgen-1.1",
     "popgen-1.10",
     "popgen-1.11",
@@ -9706,12 +9716,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "48365a6d0cd21029cf944f485bee9ad7cb4343d3c4163e1d743c613a4e6b8444",
+  "dataDigest": "b89bffb7e045df3cc69ba6b2e21386627cdbb5b83ba6eabcf43317e16388c9a0",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of art-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-art8-content.json",
-    "evidenceSha256": "624c2cc7ac009c31d0c8e1e47ac4a56be7396d7d34762630d79094f82e6f754b",
-    "verificationPath": "docs/verification/wave-art8.md"
+    "basis": "Source-backed author verification of polsci-8; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-polsci8-content.json",
+    "evidenceSha256": "92546590d5ffca0fa4c2d09ade9b7f6759303b8efb0e5471776a419a0085ca12",
+    "verificationPath": "docs/verification/wave-polsci8.md"
   }
 }
