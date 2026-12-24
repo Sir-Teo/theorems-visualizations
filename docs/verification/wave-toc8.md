@@ -65,7 +65,7 @@ The lesson column is taken from the notes that cite each text.
 | `node scripts/check.mjs toc/8 --modes --quiet` | 14 lessons run in every mode, 0 failed, 0 warnings |
 | Control sweep at 320 and 1200 px | 485 settings were set and read; no error and no empty panel |
 | Share links | 123 share links were made and opened in a new page; every readout and control was the same |
-| Looking | All 41 modes were photographed at 1200 px and 320 px, in light and dark, and looked at by an agent |
+| Looking | All 41 modes were photographed at 1200 px in light and at 320 px in dark, and looked at by an agent |
 
 ## Defects found and repaired
 
