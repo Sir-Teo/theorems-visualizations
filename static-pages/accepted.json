@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "23507df1fa5e6950eded58a71ac2f2c0e1f52fce",
-  "snapshotDigest": "9c82417e1ca42197030f7482e158c871964ab669e0c3af01cfd5fbf77f63014e",
+  "acceptedCommit": "da57f995ecfcb321aff420b056a3c344bd8fe267",
+  "snapshotDigest": "e51a556ca50c9183c86ce0994e6255d8bd9b91bb8ba2d33125801ecbabec505c",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -8560,6 +8560,17 @@
     "stoch-7.7",
     "stoch-7.8",
     "stoch-7.9",
+    "stoch-8.1",
+    "stoch-8.10",
+    "stoch-8.11",
+    "stoch-8.2",
+    "stoch-8.3",
+    "stoch-8.4",
+    "stoch-8.5",
+    "stoch-8.6",
+    "stoch-8.7",
+    "stoch-8.8",
+    "stoch-8.9",
     "sysbio-1.1",
     "sysbio-1.10",
     "sysbio-1.11",
@@ -9598,12 +9609,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "e78a584041348db28049f8edbe35f4b1d51bcc505e147ff6e68468e0568af422",
+  "dataDigest": "d2f04d79244758ff604e6f02f435fc794d79ebba14bc90fd952050401221a72f",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of em-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-em8-content.json",
-    "evidenceSha256": "3a8d6730361697a7b904d41569219e36ec2481355e2653b67b78576443ae1e20",
-    "verificationPath": "docs/verification/wave-em8.md"
+    "basis": "Source-backed author verification of stoch-8; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-stoch8-content.json",
+    "evidenceSha256": "48555dcc33f17137066f7fd8a3968be1f96ea5a6af0c4449343aee9616740266",
+    "verificationPath": "docs/verification/wave-stoch8.md"
   }
 }
