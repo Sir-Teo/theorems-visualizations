@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "7fd931269d865bada368f0e0cb60bcd39b5f456d",
-  "snapshotDigest": "34a0aa244b863e28ccb0a2d6fa40c92ff6599b2b098f446ffcec75c9a09773ba",
+  "acceptedCommit": "4836846b64f0ff1b5397636e6bcfd13d4fd4b1b7",
+  "snapshotDigest": "0f4931cdbb3c2cd7a8cf758e0134469a6698552daf30f7c36a030f0d7802b9de",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -4279,6 +4279,17 @@
     "mat-6.7",
     "mat-6.8",
     "mat-6.9",
+    "mat-7.1",
+    "mat-7.10",
+    "mat-7.11",
+    "mat-7.2",
+    "mat-7.3",
+    "mat-7.4",
+    "mat-7.5",
+    "mat-7.6",
+    "mat-7.7",
+    "mat-7.8",
+    "mat-7.9",
     "mathbio-1.1",
     "mathbio-1.10",
     "mathbio-1.11",
@@ -9657,12 +9668,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "d3e5c72e5706353dc4cbbba26045488501412eedcfce797066b78d459477face",
+  "dataDigest": "12f9f4eb88a2d9c58b6d63dc1728f153dda549477c4e6c78c0fb80fbe19ae067",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of pchem-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-pchem7-content.json",
-    "evidenceSha256": "e6795b61a04077b1c0378ce0d38fba1d106edb60c9a0218e1b3def6512ed28fe",
-    "verificationPath": "docs/verification/wave-pchem7.md"
+    "basis": "Source-backed author verification of mat-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-mat7-content.json",
+    "evidenceSha256": "47c931304e2efb66a1481472d8d15585da9b60cd5b790670487c3a832b61b371",
+    "verificationPath": "docs/verification/wave-mat7.md"
   }
 }
