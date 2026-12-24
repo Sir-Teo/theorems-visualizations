@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "75ae6726d12d7c074a19d76472729726ef4bc1a3",
-  "snapshotDigest": "8227203bf80c94e29a1189e786d8d69d9529e694b26526de9f93996a84098522",
+  "acceptedCommit": "042fa071abca56334b95c1fb326972a66be80c35",
+  "snapshotDigest": "e7263d06bb66a2fd282f079879fd655fc7b00627f17f2695a10247ceb2df57e3",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -8352,6 +8352,19 @@
     "soc-7.4",
     "soc-7.5",
     "soc-7.6",
+    "soc-8.1",
+    "soc-8.10",
+    "soc-8.11",
+    "soc-8.12",
+    "soc-8.13",
+    "soc-8.2",
+    "soc-8.3",
+    "soc-8.4",
+    "soc-8.5",
+    "soc-8.6",
+    "soc-8.7",
+    "soc-8.8",
+    "soc-8.9",
     "solid-1.1",
     "solid-1.10",
     "solid-1.11",
@@ -9740,12 +9753,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "5ee52c35f9337f47e7656cbc12895d5fc62e209208a37f8e064b8b363deae3da",
+  "dataDigest": "5c1edd454961a44de14a3c309dccc417aa8b7b4dccc5b0059715cf6ee2509653",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Planned inventories only; no lesson added or changed",
-    "evidencePath": "docs/integration/plan-dec24-content.json",
-    "evidenceSha256": "011517ea206095da27de919d415cb0af196a43c60faa1d74b4dbd2a56ef317cb",
-    "verificationPath": "docs/verification/plan-dec24.md"
+    "basis": "Source-backed author verification of soc-8; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-soc8-content.json",
+    "evidenceSha256": "e9c312ac8f42beef972d2631859fc3e9b0d892ca09d8c4253527b2cb37c37616",
+    "verificationPath": "docs/verification/wave-soc8.md"
   }
 }

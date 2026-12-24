@@ -380,8 +380,8 @@
     "scope": "local-preview",
     "author": "atlas-editor",
     "checkedOn": "2026-12-24",
-    "contentDigest": "fa1be4f7a8504c8018a20d247c8f198082b9f823fe0fad89713acd90d61856e8",
+    "contentDigest": "ad8bc4b34adf62b9058c17313524e0f552a17cca5a713fbe82a3195929305b6f",
     "artifactDigest": "ff19c4a9828fd3b260c199c4963c1f85265be51d9cf59bd0c7e9e94aadd9f56e",
-    "evidencePath": "docs/verification/plan-dec24.md"
+    "evidencePath": "docs/verification/wave-soc8.md"
   }
 }
