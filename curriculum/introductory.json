@@ -6,7 +6,7 @@
   "scope": "Thirty scoped introductory routes, three exact accepted targets each. Routes add tasks and entry support, not 90 new lessons or complete subject coverage.",
   "publication": "local-preview",
   "acceptance": "author-checked-local",
-  "legacySnapshot": "271b08292ebfc798c1695f7d410b9e38ace1b705575a05f449cc94ee1728968b",
+  "legacySnapshot": "5fb9f86b9b7a0a2006e5880a9dc0fed8ac6c1c9b9e87af3e7b0ff89455b13fb9",
   "routes": [
     {
       "domainId": "D01",

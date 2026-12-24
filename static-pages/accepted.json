@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "e015d1baf4801fedbf903752e72573d7155f4579",
-  "snapshotDigest": "271b08292ebfc798c1695f7d410b9e38ace1b705575a05f449cc94ee1728968b",
+  "acceptedCommit": "59f8cd2ab7cfd5b717d5afaa4232667a896a9e37",
+  "snapshotDigest": "5fb9f86b9b7a0a2006e5880a9dc0fed8ac6c1c9b9e87af3e7b0ff89455b13fb9",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -3492,6 +3492,16 @@
     "info-6.7",
     "info-6.8",
     "info-6.9",
+    "info-7.1",
+    "info-7.10",
+    "info-7.2",
+    "info-7.3",
+    "info-7.4",
+    "info-7.5",
+    "info-7.6",
+    "info-7.7",
+    "info-7.8",
+    "info-7.9",
     "kin-1.1",
     "kin-1.10",
     "kin-1.11",
@@ -9629,12 +9639,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "cbe736953d7649ff09977a0be776505694ee00553d344def81a2847ee6a24dac",
+  "dataDigest": "67f8c47bd4ce90de26ed944d16a749dbf3b0a7fea48c12ebbcf70524f268088f",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of mfd-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-mfd7-content.json",
-    "evidenceSha256": "a04fe77fef1a7794f52c48045a847e1fad0ef3f65286c29ef73cfd4c89b1946d",
-    "verificationPath": "docs/verification/wave-mfd7.md"
+    "basis": "Source-backed author verification of info-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-info7-content.json",
+    "evidenceSha256": "c60d2d442e362e674b9127c2b2a7177b5b6ec108b3baa0ff1fd864cb93461b1d",
+    "verificationPath": "docs/verification/wave-info7.md"
   }
 }
