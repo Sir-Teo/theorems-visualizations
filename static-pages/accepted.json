@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "cecdbb185aff9380189113f4a8302e4eccdde35a",
-  "snapshotDigest": "a453430cdd819dc5a330556d0377f8680b10d3b1fcf3550c43982c65c77c2e60",
+  "acceptedCommit": "0b6dd1e73d9a9e2ece97d122602a222ba2be2e17",
+  "snapshotDigest": "eea3fce05aeecd5608b6e95442dc0c9dd11e730c3e649fd7e5b26395087d93ae",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -5329,6 +5329,16 @@
     "nla-6.7",
     "nla-6.8",
     "nla-6.9",
+    "nla-7.1",
+    "nla-7.10",
+    "nla-7.2",
+    "nla-7.3",
+    "nla-7.4",
+    "nla-7.5",
+    "nla-7.6",
+    "nla-7.7",
+    "nla-7.8",
+    "nla-7.9",
     "nt-1.1",
     "nt-1.10",
     "nt-1.11",
@@ -9768,12 +9778,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "f54b50da77280e3ce5370744ce02230520ac3672c7bb82253ff56fd8250c80ff",
+  "dataDigest": "74de5d31b243aefc4ebbdc5d45f923fe2972baa3d876d0dfc1b93c21e4535204",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of waves-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-waves7-content.json",
-    "evidenceSha256": "afa4066608ddf83be30932376a0a06dc8d893b725ab0f44241f4be4f0ae5b672",
-    "verificationPath": "docs/verification/wave-waves7.md"
+    "basis": "Source-backed author verification of nla-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-nla7-content.json",
+    "evidenceSha256": "21d6794bce637c6145e9eb65c6fb323ea57ef9be45093dd86ecd8ad06b0187c5",
+    "verificationPath": "docs/verification/wave-nla7.md"
   }
 }
