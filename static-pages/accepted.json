@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "da57f995ecfcb321aff420b056a3c344bd8fe267",
-  "snapshotDigest": "e51a556ca50c9183c86ce0994e6255d8bd9b91bb8ba2d33125801ecbabec505c",
+  "acceptedCommit": "828f0af072f37d2610e3c77aa2470876f9b16be6",
+  "snapshotDigest": "b3e62912b2dc49d91448e3b02bc45df37e8b7dc97c2e6d9dd3a355b296864bcf",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -1032,6 +1032,15 @@
     "cg-6.6",
     "cg-6.7",
     "cg-6.8",
+    "cg-7.1",
+    "cg-7.10",
+    "cg-7.3",
+    "cg-7.4",
+    "cg-7.5",
+    "cg-7.6",
+    "cg-7.7",
+    "cg-7.8",
+    "cg-7.9",
     "circ-1.1",
     "circ-1.10",
     "circ-1.2",
@@ -9609,12 +9618,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "d2f04d79244758ff604e6f02f435fc794d79ebba14bc90fd952050401221a72f",
+  "dataDigest": "446e85e449f5b6518bd2fc6a08a4f3afd536ebe84f1693ab896680cc2fe9df3e",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of stoch-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-stoch8-content.json",
-    "evidenceSha256": "48555dcc33f17137066f7fd8a3968be1f96ea5a6af0c4449343aee9616740266",
-    "verificationPath": "docs/verification/wave-stoch8.md"
+    "basis": "Source-backed author verification of cg-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-cg7-content.json",
+    "evidenceSha256": "b7284a4300e7e471f24bc8fa57f089b0d8185ed4a5e73c1d904d71d2f267c3f4",
+    "verificationPath": "docs/verification/wave-cg7.md"
   }
 }
