@@ -1,0 +1,78 @@
+// Quantum mechanics, chapter 10, part c: 10.8 helium, 10.9 the periodic table, 10.10 the hydrogen molecule ion. Views in ch10c.viz.js, models in ch10c.model.shared.js, tables in ch10c.data.shared.js.
+import { heliumViz, tableViz, ionViz } from './ch10c.viz.js';
+
+const LJ = 'https://bohr.physics.berkeley.edu/classes/221/notes/', HUNDC = 'https://arxiv.org/pdf/cond-mat/0408147';
+
+export default {
+  collection: 'qm', chapter: 10,
+  items: [
+    {
+      num: '10.8', kind: 'Model', name: 'Helium: para- and orthohelium',
+      deps: ['qm-10.2', 'qm-7.16', 'qm-8.6', 'qm-8.11'], see: ['qchem-3.6', 'qchem-4.3'], tags: ['helium', 'exchange', 'singlet and triplet'], credit: 'Heisenberg, 1926',
+      refs: ['Griffiths §5.2 (syllabus guide; not read for this page)', 'Littlejohn, Physics 221B Notes 30, Helium (sections 4–8 and 11)', 'NIST Atomic Spectra Database, He I levels, version 5.12', 'Rioux, Quantum Tutorials 2.36: Hund’s Rule', 'Hongo et al. 2004, Interpretation of Hund’s multiplicity rule for the carbon atom', 'Gimeno et al., Blurred orbits and blurred particles: Heisenberg’s 1926 helium atom (passages)'],
+      links: { helium: LJ + 'helium.pdf', levels: 'https://physics.nist.gov/asd', 'accurate values': 'https://chem.libretexts.org/Bookshelves/Physical_and_Theoretical_Chemistry_Textbook_Maps/Quantum_Tutorials_(Rioux)/02%3A_Atomic_Structure/2.36%3A_Hund\'s_Rule', 'who explains what': HUNDC, 'Heisenberg 1926': 'https://arxiv.org/pdf/2504.04116' },
+      statement: String.raw`Leave out all forces on the spins, and let one electron of helium be in 1s and the other in a higher orbital $nl$. The state as a whole changes sign when the electrons are exchanged (10.2). So there are two kinds of states:
+- **para** (singlet, $S=0$, one spin state): the space part is **symmetric**;
+- **ortho** (triplet, $S=1$, three spin states): the space part is **antisymmetric**.
+To first order in the repulsion of the electrons, with the same two orbitals for both,
+$$E=E_{1s}+E_{nl}+J\pm K,$$
+plus for para, minus for ortho. $J$ is the repulsion of the two charge clouds. $K>0$ is the **exchange integral**. So the triplet lies lower, by $2K$. The ground state 1s² has no triplet partner: its space part cannot be antisymmetric.`,
+      idea: String.raw`Write the space part as $\big(a(1)b(2)\pm b(1)a(2)\big)/\sqrt2$. In the mean repulsion the two straight terms give $J$ and the two crossed terms $\pm K$. No force acts on the spins here; the splitting is an **electric** energy, chosen by the spin through the symmetry.
+
+It is tempting to add: “the triplet electrons keep apart, so they repel less, so the triplet is lower.” With the same orbitals in both states that is what the sum says. But then motion and attraction are equal in both, and a true state must obey the virial theorem (8.11), $-V/T=2$. If the triplet has the lower total energy, its electrons must also move **faster**.
+
+Let each state choose its own orbital. One reading, called “less screening”: the electrons of the triplet are never at the same place, so the outer one feels more of the nucleus and moves in. The gain is attraction to the nucleus, and the electrons end up closer together and repel **more**.`,
+      caption: String.raw`**Nine pairs of levels:** the triplet is the lower one in every pair, measured and computed. Compare the sizes on the right: with charge 2 the model gives 2.4 eV for 1s2s, measured are 0.80. Now lower the charge that the outer electron feels. Near 1.06 the 1s2p splitting is right. Then 1s2s is far too small: its outer electron dives into the core, and no single charge fits all pairs. **Why is the triplet lower?** At first both states have charge 2. Only the repulsion differs. Press “lowest energy for each”: the repulsion bar changes sign, the gain now comes from the nucleus, and the total is close to the measured one. Then make the two charges equal and see the old story return. **How far apart?** With the same two orbitals the triplet has the larger average distance. Choose “accurate”: the averages change places. Then set the distance between the electrons to 1, and after that to 3. Very close pairs are rarer in the triplet, moderately close ones more common.`,
+      scope: String.raw`The nucleus is fixed, and relativity and spin forces are left out; with them the p and d triplets split a little and “S fixes the symmetry in space” is only nearly true. The antisymmetry of the whole state stays exact. Measured levels are evaluated values from NIST; the triplets with a p or d electron consist of three close levels, which we averaged. NIST marks the values as resting partly on calculation. In the model the inner electron keeps charge 2, and s orbitals are made orthogonal to 1s. The two best charges for 1s2p are 1.088 and 0.965. The accurate 1s2s states are our own calculation with 24 functions that contain the distance between the electrons. They give $-2.17522$ and $-2.14593$ hartree and agree with the table of Rioux: repulsion 0.268 and 0.250 hartree in his table, average distance 4.45 and 5.27. Our average for the singlet, 5.28, is slightly too large.
+
+Who holds what: Hongo and co-authors trace the “less repulsion” reason to Slater and call it incorrect, because it keeps the orbitals fixed. They name Davidson, who found more attraction by the nucleus in helium, and Boyd, who explained it by weaker screening. Good lecture notes still give the older reason, Littlejohn’s among them. All agree on the order of the levels. The two sets of spectral lines hardly mix, and helium was once taken for two substances.`,
+      viz: heliumViz,
+    },
+    {
+      num: '10.9', kind: 'Model', name: 'The periodic table: aufbau and Hund’s rules',
+      deps: ['qm-10.3', 'qm-8.7'], see: ['qchem-3.5', 'qchem-3.8', 'qchem-3.9', 'qm-10.8'], tags: ['periodic table', 'aufbau', 'Hund’s rules', 'ionisation energy'],
+      refs: ['Griffiths §5.2 (syllabus guide; not read for this page)', 'NIST Atomic Spectra Database, ground states and ionization energies of neutral atoms', 'Littlejohn, Physics 221B Notes 33, Atomic Structure (passages, pp. 14–17)', 'Scerri, On the Madelung Rule, Inference 3 (1), 2017 (letter)', 'Hongo et al. 2004, Interpretation of Hund’s multiplicity rule for the carbon atom'],
+      links: { 'NIST data': 'https://physics.nist.gov/PhysRefData/ASD/ionEnergy.html', 'atomic structure': LJ + 'atomstruc.pdf', 'on the rule': 'https://inference-review.com/letter/on-the-madelung-rule', 'carbon': HUNDC },
+      statement: String.raw`Let each of the $Z$ electrons move in the average field of the nucleus and the others. If that field is the same in all directions, the states are orbitals $nl$. By Pauli’s principle (10.3) a **subshell** holds at most $2(2l+1)$ electrons. Two empirical rules describe the ground states.
+
+**Filling order.** Subshells fill by growing $n+l$, and for equal $n+l$ by growing $n$:
+$$\begin{gathered}1s\;2s\;2p\;3s\;3p\;4s\;3d\;4p\;5s\\4d\;5p\;6s\;4f\;5d\;6p\;7s\;5f\;6d\;7p\end{gathered}$$
+**Hund’s rules**, for the lowest level of the ground configuration only:
+(1) the total spin $S$ is as large as possible;
+(2) then $L$ is as large as possible;
+(3) then $J=|L-S|$ if the open subshell is less than half full, $J=L+S$ if it is more than half full.
+Both are rules of experience and have exceptions; neither follows from Pauli’s principle alone.`,
+      idea: String.raw`In hydrogen all orbitals of one shell $n$ have the same energy. In a larger atom the inner electrons hide part of the nucleus. An s electron comes close to the nucleus and sees through the screen more often than p, d or f. So the levels of a shell spread, and 4s can compete with 3d.
+
+After each full p subshell the next electron must start a new shell, far out and well screened. That is the great fall in the energy needed to pull an electron off after He, Ne, Ar and Kr. Two smaller falls need more. From Be to B the new electron is a p instead of an s. From N to O it must pair with another. Electrons of **parallel** spin avoid each other, which lets the nucleus hold them more tightly (10.8). A model in which both spins feel one shared field knows nothing of this and misses the fall at O.
+
+“4s fills before 3d” orders the **neutral atoms** along the table. It does not say which electron is bound more weakly in a given atom: scandium has 3d¹4s² and loses a 4s electron first.`,
+      caption: String.raw`**Find the filling order:** you start with the order of hydrogen, shell after shell, and 27 of 108 atoms come out right. The first miss is potassium. Press “fill it later” once: 3d now comes after 4s. Go on: choose a subshell by the slider or by a tap, move it, and watch the count and the next miss. The $n+l$ order reaches 88. No fixed order of these subshells does better: we checked all of them. **Pull one electron off:** the curve with dots is measured. Fixed screening fails for heavier atoms. Move the two sliders: about 0.33 and 0.93 bring the mean error down to 1.7 eV, but the falls after Be and N stay away. “Shared field” finds the fall after Be. From N to O it rises. “Own field for each spin” falls there as well. **Test Hund’s rules:** as Hund gave them, they agree with the listed level of 83 of 84 atoms with open subshells. Turn one rule round and count again. Step through the atoms to see which boxes are filled.`,
+      scope: String.raw`Configurations, levels and energies are from NIST. Atoms beyond 103 have estimated entries; their configurations are counted, their levels are not. The 20 misses of the $n+l$ order are Cr, Cu, Nb, Mo, Ru, Rh, Pd, Ag, La, Ce, Gd, Pt, Au, Ac, Th, Pa, U, Np, Cm and Lr. A configuration is itself a label from the central-field picture; real states mix several. Lead is left out of the test of Hund’s rules, because NIST lists it in another coupling. The one miss is cerium. For the 12 atoms with two open subshells only $S$ and $L$ are compared.
+
+“Fixed screening” is Slater’s recipe with two constants to adjust. The other two models are our own solution of the self-consistent central field for H to Kr, with a local formula for exchange and correlation (Perdew and Zunger’s; paper not opened here) and the listed configurations put in. So the calculation does **not** predict the filling order. The version with spin has a mean error of 0.31 eV. It has the fall after N, but misses the small ones after P, Ti, Fe, Co and As, and shows a false one after Ni.
+
+Scerri calls the usual step-by-step story a “sloppy aufbau”: by his account 4s lies below 3d in K and Ca, and above it from Sc on. Whether the $n+l$ rule can be derived is disputed. Hund’s rules say nothing about the order of the higher levels.`,
+      viz: tableViz,
+    },
+    {
+      num: '10.10', kind: 'Model', name: 'Hydrogen molecule ion: bonding',
+      deps: ['qm-3.17', 'qm-8.7', 'qm-8.11'], see: ['qchem-5.3', 'qchem-4.9'], tags: ['chemical bond', 'H₂⁺', 'interference', 'virial theorem'], credit: 'Burrau, 1927 (numerical solution)',
+      refs: ['Griffiths §8.3 (syllabus guide; not read for this page)', 'Fernández & Garcia 2021, Highly accurate potential energy curves for the hydrogen molecule ion (pp. 13–17)', 'Nordholm & Bacskay 2020, The Basics of Covalent Bonding in Terms of Energy and Dynamics', 'Esposito & Naddeo 2013, The genesis of the quantum theory of the chemical bond (pp. 1–11)'],
+      links: { 'exact values': 'https://arxiv.org/pdf/2107.01228', 'why it binds': 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7321125/', history: 'https://arxiv.org/pdf/1309.4647' },
+      statement: String.raw`Hold two protons at the distance $R$ and add **one** electron. In atomic units (lengths in Bohr radii, energies in hartree, 1 hartree = 27.21 eV) try the sum or the difference of the ground orbitals $a$ and $b$ of the two atoms. With the overlap $S$ and the integrals $J$ and $K$,
+$$\begin{aligned}E_\pm&=-\tfrac12+\frac1R-\frac{J\pm K}{1\pm S},\\S&=e^{-R}\big(1+R+\tfrac13R^2\big),\\J&=\tfrac1R-e^{-2R}\big(1+\tfrac1R\big),\\K&=e^{-R}(1+R).\end{aligned}$$
+$E_+$ has a minimum below $-\tfrac12$, the energy of a separate atom and proton: the electron **binds** the protons. $E_-$ lies above $-\tfrac12$ at every $R$. Both are upper bounds to the exact energy of the lowest state of their symmetry.`,
+      idea: String.raw`Let the electron stay on one proton. Its round cloud hides that proton only in part from the other, so what is left is a repulsion, $e^{-2R}(1+1/R)$, at every distance. Binding comes from **interference** alone: $(a+b)^2$ contains $2ab$. The sum moves some charge from the outside into the space between, the difference moves it out and has a node in the middle. As in the double well (3.17), the energy of one state goes down and that of the other up.
+
+“Even” and “odd” here mean the reflection of one electron’s orbital in the middle plane. Exchange of electrons plays no part: there is only one.
+
+Why does the energy fall? A wave spread over two atoms bends less, so its kinetic energy is lower. But when the atoms are close, the nuclei pull the cloud tighter. Then the kinetic energy rises again and the potential energy pays for the bond. At the minimum the virial theorem demands $-V/T=2$.`,
+      caption: String.raw`**Make the bond:** start at 5 and pull the right proton closer, or use the slider. For $a+b$ the energy falls until about 2.5 and then rises. Blue shows where charge has gathered. Read the share between the planes: at 2.5 it is only about 6 points above that of two half atoms. Choose $a-b$, then “stays on one proton”: neither ever goes below zero. Return to $a+b$, go to 2.00 and press “best charge here”: about 1.24, a tighter cloud, and the energy comes closer to the green exact curve. **Motion or attraction?** Set the distance to 4.00: in all three calculations the kinetic energy has **fallen** and pays for the gain. Now go to 2.00. With the size fixed nothing changes in the story. With the best size, and in the exact state, the kinetic energy is up and the potential energy pays. **Far apart:** the exact odd state is not purely repulsive. At 12.5 it lies 1.65 thousandths of an eV **below** zero. Go out to 20: even and odd meet on the dashed curve.`,
+      scope: String.raw`The protons are fixed, and spin and relativity are left out. The fixed orbitals find the minimum at $R=2.49$ with a depth of 1.76 eV. With the best charge, 1.238, it is $R=2.00$ and 2.35 eV. Exact are $R=1.997$ and 2.793 eV: the first guess finds 63% of the depth and a bond a quarter too long. The bond energy one measures is smaller than the depth, by the energy of vibration that is always left (4.4). The exact curves are our own calculation; they agree with the published minimum, $-0.6026346$ hartree. The shallow dip of the odd state comes from the pull of the far proton on an atom it has pulled out of shape. $-2.25/R^4$ holds for large $R$ only, and fixed round orbitals cannot show it. In the map the shade is nearly full from about 0.01 electrons per cubic Bohr radius on.
+
+**Why** the bond forms is disputed, and both columns of numbers are right. By the account of Nordholm and Bacskay, Slater, Feynman (in 1939), Coulson and Bader stress the potential energy: at the minimum it is lower by 5.59 eV, while the kinetic energy is higher by 2.79. Hellmann in 1933, Ruedenberg from 1962 and they themselves stress the electron’s freedom to spread, with its fall in kinetic energy; the cloud contracts afterwards. Feynman’s later lectures, they add, speak of an electron that jumps to and fro. Charge between the nuclei goes with the bond, but is not by itself an agreed cause. History after Esposito and Naddeo: Burrau solved the problem numerically in 1927 and found $R\approx2$ and 2.76 eV.`,
+      viz: ionViz,
+    },
+  ],
+};
