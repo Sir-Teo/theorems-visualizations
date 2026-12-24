@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "1e87baee096b9e90c315dbdd32b5cff0a0ed3c55",
-  "snapshotDigest": "328129a452aac7d7c9d71e789b11885a4169ab0cdf0312b3bf01f81e59128ab6",
+  "acceptedCommit": "409658f967962e7289bc287fe6f2a6127a5221b5",
+  "snapshotDigest": "bedcb88004c25a997327c7016ca37e88a50caafdb351ee2eb4827503c853a890",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -62,6 +62,16 @@
     "aero-7.7",
     "aero-7.8",
     "aero-7.9",
+    "aero-8.1",
+    "aero-8.10",
+    "aero-8.2",
+    "aero-8.3",
+    "aero-8.4",
+    "aero-8.5",
+    "aero-8.6",
+    "aero-8.7",
+    "aero-8.8",
+    "aero-8.9",
     "alg-1.14a",
     "alg-1.15",
     "alg-1.15a",
@@ -9812,12 +9822,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "5690017132fe659cb16c179cd45bb4b4551c444640c623d0111aea53819d5cd2",
+  "dataDigest": "8e19c05281b97dba944126d84baa43068d26bb45e3a80f7c3b297d1c97114e04",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of ecol-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-ecol7-content.json",
-    "evidenceSha256": "c09250289569f2fb4ca33f732ffcdc456534944ebad54c19807386fad0f1989d",
-    "verificationPath": "docs/verification/wave-ecol7.md"
+    "basis": "Source-backed author verification of aero-8; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-aero8-content.json",
+    "evidenceSha256": "a6bfdd512b8aeb9cf38c4f9332ddac56e5c2b750e09b2b96a2f8797da44680d4",
+    "verificationPath": "docs/verification/wave-aero8.md"
   }
 }
