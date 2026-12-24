@@ -1,0 +1,28 @@
+{
+  "checkedOn": "2026-12-24",
+  "sourceCommit": "6ec5ff5594360362d135a6fd1672e46b0e27e1b0",
+  "baseManifestSha256": "82666290bb031374ef11eb2efa8c5485e36010a631cd856de4187e54801914e9",
+  "retainedIdeas": 9372,
+  "addedIdeas": 7,
+  "mergedIdeas": 9379,
+  "addedIds": [
+    "ml-11.1",
+    "ml-11.1a",
+    "ml-11.2",
+    "ml-11.2a",
+    "ml-11.2c",
+    "ml-11.2d",
+    "ml-11.2e"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "9bad47fd2c9cd020cd01491d8978b2d9ceb89e3ec3c2a641412190027c5b250b",
+  "dataDigest": "bc172f324f5d1aa65c33392eb77893095ca90cea18ec7bc7ee2892e9feabdc65",
+  "flaggedForVerification": [
+    "ml-11.2c",
+    "ml-11.2d",
+    "ml-11.2e",
+    "ml-11.1a",
+    "ml-11.2a"
+  ],
+  "independentAcceptance": "none claimed; author verification only"
+}

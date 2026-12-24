@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "44f3b59312812b2dd0b0ab4483c45b28c0eb3c31",
-  "snapshotDigest": "89eaaf745f1501efce2dfe4597484117e8ab4f2fe1176cca8750c08621a5df81",
+  "acceptedCommit": "6ec5ff5594360362d135a6fd1672e46b0e27e1b0",
+  "snapshotDigest": "9bad47fd2c9cd020cd01491d8978b2d9ceb89e3ec3c2a641412190027c5b250b",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -4904,6 +4904,13 @@
     "ml-10.2a",
     "ml-10.3",
     "ml-10.3a",
+    "ml-11.1",
+    "ml-11.1a",
+    "ml-11.2",
+    "ml-11.2a",
+    "ml-11.2c",
+    "ml-11.2d",
+    "ml-11.2e",
     "ml-2.1",
     "ml-2.1a",
     "ml-2.1b",
@@ -9682,12 +9689,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "e546e6b1c1b5424883ddefc4dedb8e100a2d7aab4e008451bc252ef48ab605f2",
+  "dataDigest": "bc172f324f5d1aa65c33392eb77893095ca90cea18ec7bc7ee2892e9feabdc65",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of mathbio-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-mathbio7-content.json",
-    "evidenceSha256": "31b210d0a785455120981c1da7519b7fd3e9c72f851b0526699fa6e3057dd32e",
-    "verificationPath": "docs/verification/wave-mathbio7.md"
+    "basis": "Source-backed author verification of ml-11; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-ml11-content.json",
+    "evidenceSha256": "3e3e0205ee527b4dae870d301e2334b0954b8ccbdf86d34152778ab5d977a69e",
+    "verificationPath": "docs/verification/wave-ml11.md"
   }
 }
