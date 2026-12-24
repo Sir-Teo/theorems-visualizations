@@ -1,0 +1,24 @@
+{
+  "checkedOn": "2026-12-24",
+  "sourceCommit": "bbd78ff35c5d55a28be25bc231d679feb97a4abd",
+  "baseManifestSha256": "994f3899b8ac089d6fa0725e25842a216250bd1a82a4cec01138ed5d35739e84",
+  "retainedIdeas": 9406,
+  "addedIdeas": 9,
+  "mergedIdeas": 9415,
+  "addedIds": [
+    "geol-8.1",
+    "geol-8.2",
+    "geol-8.3",
+    "geol-8.4",
+    "geol-8.5",
+    "geol-8.6",
+    "geol-8.7",
+    "geol-8.8",
+    "geol-8.9"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "338109e5f0aac68841ee89df820e06b9729c682cae7c59d4e978764feb5e3139",
+  "dataDigest": "91cf76554e445d06cd0d86ed219d0eebb417eb661ef17725c59b0c246ed22857",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "c1e0269dd6fb333004d271245f1a308bca943d94",
-  "snapshotDigest": "4eff4543cf72b692539909dcf4cdda3430f4738296fa2cb1b602b9d77b2600bb",
+  "acceptedCommit": "bbd78ff35c5d55a28be25bc231d679feb97a4abd",
+  "snapshotDigest": "338109e5f0aac68841ee89df820e06b9729c682cae7c59d4e978764feb5e3139",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -3105,6 +3105,15 @@
     "geol-7.7",
     "geol-7.8",
     "geol-7.9",
+    "geol-8.1",
+    "geol-8.2",
+    "geol-8.3",
+    "geol-8.4",
+    "geol-8.5",
+    "geol-8.6",
+    "geol-8.7",
+    "geol-8.8",
+    "geol-8.9",
     "geol-9.12",
     "graph-1.1.1a",
     "graph-1.1.1b",
@@ -9716,12 +9725,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "b89bffb7e045df3cc69ba6b2e21386627cdbb5b83ba6eabcf43317e16388c9a0",
+  "dataDigest": "91cf76554e445d06cd0d86ed219d0eebb417eb661ef17725c59b0c246ed22857",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of polsci-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-polsci8-content.json",
-    "evidenceSha256": "92546590d5ffca0fa4c2d09ade9b7f6759303b8efb0e5471776a419a0085ca12",
-    "verificationPath": "docs/verification/wave-polsci8.md"
+    "basis": "Source-backed author verification of geol-8; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-geol8-content.json",
+    "evidenceSha256": "716cf56fbbd45e5d64324a14d483167c13c356d49cf1f1642ea8620da68f4fbb",
+    "verificationPath": "docs/verification/wave-geol8.md"
   }
 }
