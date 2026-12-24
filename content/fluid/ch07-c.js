@@ -1,0 +1,81 @@
+import { padViz, cellViz, darcyViz } from './ch07c.viz.js';
+
+const OXFORD = 'https://www.maths.ox.ac.uk/system/files/attachments/B5.3%20Viscous%20Flow.pdf', RAYLEIGH = 'https://zenodo.org/record/2378285/files/article.pdf', REYNOLDS = 'https://archive.org/details/PapersOnMechanicalAndPhysicalSubjectsIi', STOKES = 'https://archive.org/details/bub_gb_O28ssiqLT9AC', FOEPPL = 'https://noah.nrw/download/pdf/8000684.pdf';
+const DARCY = 'https://archive.org/details/bub_gb_42EUAAAAQAAJ', PACKS = 'https://arxiv.org/pdf/2001.10835';
+
+export default {
+  collection: 'fluid', chapter: 7,
+  items: [
+    {
+      num: '7.8', kind: 'Model', name: 'Lubrication theory',
+      deps: ['fluid-7.1', 'fluid-6.7'], see: ['fluid-6.9'], tags: ['lubrication', 'thin film', 'bearing', 'Reynolds equation'], credit: 'Tower, 1883–85 (pressure in the oil film); Reynolds, 1886 (theory); Michell, 1905 (tilting pads of finite width); Rayleigh, 1918 (best shape)',
+      refs: ['Kundu §9.3 (syllabus guide; not read for this page)', 'Acheson ch. 7 (syllabus guide; not read for this page)', 'Reynolds 1886, On the theory of lubrication, in Papers on Mechanical and Physical Subjects II, 228–310 (pp. 229–233, 254–256, 278–281, 304–306 read)', 'Rayleigh 1918, Notes on the theory of lubrication, Phil. Mag. (6) 35, 1–12', 'University of Oxford, B5.3 Viscous Flow, lecture notes, pp. 53–59', 'Tower 1883–85 and Michell 1905 (not read; known from Reynolds and Rayleigh)'],
+      links: { 'Reynolds 1886': REYNOLDS, 'Rayleigh 1918': RAYLEIGH, 'lecture notes': OXFORD },
+      statement: String.raw`A viscous film of thickness $h(x)$ lies between a wall sliding at speed $U$ and a body that does not slide. Let $L$ be the length of the film, $\rho$ the density and $\mu$ the constant viscosity. If
+$$\frac hL\ll1\quad\text{and}\quad\frac{\rho Uh}{\mu}\,\frac hL\ll1,$$
+the pressure $p$ is the same all the way across the film, and in a wide, steady film
+$$\frac{dp}{dx}=6\mu U\,\frac{h-H}{h^3}.$$
+$H$ is the thickness where $p$ is greatest or least; it follows from the pressure at the two ends. This is **Reynolds’ equation**.
+A film that narrows in the direction in which the wall drags the oil builds up pressure and carries a load. A level film carries nothing. For a given shape of film the load grows as $1/h^2$.`,
+      idea: String.raw`The sliding wall drags in oil. On its own it would carry $Uh/2$ past each place, more where the gap is wide than where it is narrow. But the same flow must pass everywhere. So pressure builds up in the middle and pushes back: it holds oil up at the wide inlet and drives it on through the narrow outlet. Across a thin gap that takes a large pressure, since the flow a given pressure can drive falls as $h^3$.
+Load and drag are of different size. The load goes as $1/h^2$, the drag only as $1/h$. A thin film therefore carries much and rubs little: for the best straight tilt the drag on the wall is $4.7\,h_1/c$ of the load, where $h_1$ is the outlet gap and $c$ the length of the pad.
+Tower found by experiment that the oil in a loaded bearing was under high pressure. Reynolds explained it. He adds that Stokes and Rayleigh had reached a similar result at the same time.`,
+      caption: String.raw`**A pad on oil:** set the ratio to 1 and the load is gone. Raise it: the load is greatest near 2.19, then falls again. Leave the ratio at 2.19 or above and halve the gap: the load grows fourfold, but only because the ratio is kept, as in a pad free to tilt. Keep the slope instead and halve the gap again: now the load grows less than fourfold. Then run the wall backwards.
+**Shape your own pad:** drag the seven blocks and try to beat the best straight tilt. Then press “improve every block once” two or three times. From any start we tried, it ends with two steps, the shape Rayleigh found.
+**Tower’s bearing:** three pressures were measured. Change the eccentricity until the curve fits the two at the sides, and read what the fit asks of the oil near the exit.`,
+      scope: String.raw`**The pad.** Oil of 0.03 Pa s, a wall at 1 m/s, a pad 10 cm long. All loads are for a pad of endless width. Oil escapes at the sides: a square pad at ratio 2.19 carries only 44% of the wide-pad value, one twice as wide 70% (our calculation). Also left out: heating, which thins the oil and which Reynolds stressed, rough surfaces, and pads that bend.
+**What is fixed matters.** “Load grows as $1/h^2$” needs a fixed shape. At fixed slope closing the gap also raises the ratio. A nearly level pad then gains even more than fourfold when the gap is halved; above a ratio of about 1.84 it gains less, and in the end the load grows only as a logarithm. The inlet stands at most 500 µm above the outlet here; at that limit the sliders stop, since a much wider gap is no longer thin.
+**Below ambient.** Where the gap widens, the equation gives pressure below ambient. A real film may break there. Reynolds says so, and that the limit depends on uncertain circumstances. The switch uses the crudest rule, no pressure below ambient.
+Seven level steps cannot copy a smooth tilt exactly: the best tilt cut into them carries 0.154 instead of 0.160.
+**Rayleigh’s record** holds for a given length and least gap, in a wide film. He warned that a sharp step itself breaks the thin-film assumption.
+**Tower’s bearing.** The brass spans 157°. For each eccentricity we choose the attitude at which the film pushes straight against the load. The curve is scaled to the middle pressure, 625 lb per square inch, so one free number faces two measurements. Reynolds chose 0.5 by trial, with a series cut short, and called the agreement “very close”; he thought 0.52 nearer. Our solution without that series fits best near 0.585, but then asks for about 1 atm below ambient near the exit. Reynolds blamed wear for part of the misfit. Losses at the ends of the brass are ignored here too.`,
+      viz: padViz,
+    },
+    {
+      num: '7.9', kind: 'Model', name: 'Hele-Shaw flow',
+      deps: ['fluid-7.8', 'fluid-4.2'], see: ['fluid-4.7', 'fluid-4.8', 'fluid-4.16', 'fluid-5.3', 'fluid-7.10'], tags: ['Hele-Shaw cell', 'potential flow', 'streamlines', 'analogue experiment'], credit: 'Hele-Shaw, 1898 (experiments); Stokes, 1898 (proof)',
+      refs: ['Acheson ch. 7 (syllabus guide; not read for this page)', 'Stokes 1898, Mathematical proof of the identity of the stream lines obtained by means of a viscous film with those of a perfect fluid moving in two dimensions, Math. and Phys. Papers V, 278–282', 'University of Oxford, B5.3 Viscous Flow, lecture notes, pp. 53–63 in part', 'Föppl 1901, Vorlesungen über technische Mechanik, pp. 409–410', 'Hele-Shaw 1898, The flow of water, Nature 58, 34–36 (not read)'],
+      links: { 'Stokes’ proof': STOKES, 'lecture notes': OXFORD, 'Föppl 1901': FOEPPL },
+      statement: String.raw`Two fixed plates lie a small distance $h$ apart, with viscous fluid between them. An obstacle of size $a\gg h$ fills the gap from plate to plate. With $Re_h=\rho Uh/\mu$, let also $Re_h\,h/a\ll1$. Then, except within about one gap of the obstacle, the velocity averaged across the gap is
+$$\bar{\mathbf u}=-\frac{h^2}{12\mu}\nabla p,\qquad\nabla\cdot\bar{\mathbf u}=0.$$
+So $\nabla^2p=0$. The streamlines are those of **ideal flow** past the same outline, in two dimensions and **without circulation**. At height $z$ the velocity is the same field times $6\frac zh\bigl(1-\frac zh\bigr)$, so the lines at all heights coincide.
+The pressure is not that of ideal flow. It is linear in $U$ and falls along every streamline.`,
+      idea: String.raw`In a thin gap friction with the plates beats everything else. Each bit of fluid moves straight down the pressure slope, like heat down a temperature slope. The pressure therefore plays the part of the velocity potential in ideal flow. Both obey Laplace’s equation with no flow through the obstacle, so both have the same lines. That is the joke of the cell: the stickiest flow draws the picture of a fluid with no viscosity at all.
+**What does not carry over.** Pressure is high in front and low behind, so the body is dragged along; ideal flow has no drag (4.8). And since pressure has one value at each point, the flow can have no net circulation round a body. The cell shows a wing without lift from circulation: the fluid turns round the sharp tail instead of leaving it smoothly (5.3).
+**Why the plates must be parallel.** The flow a pressure slope drives grows as the cube of the gap.`,
+      caption: String.raw`**Round a body:** drag the eight points, or press “another shape”. The lines on both sides are the same solution, since both obey the same equation; the pressures differ. Widen the gap and watch the two conditions fail. Choose the wing, turn it by a few degrees, and let the ideal flow leave the tail smoothly, as air does at small angles: now the lines differ too.
+**Close to the wall:** this is a real test, because the cell is computed with water that sticks to the cylinder. Move the gold point outwards from the wall. Near the wall the cell is far too slow; within about one gap it catches up. Beyond that it is a few per cent too fast, because the water held back at the wall must pass further out. Stop at 2 gaps or more and make the gap smaller: this excess shrinks towards nothing.
+**A gap that widens:** Hele-Shaw tried a wedge-shaped gap to imitate flow round a ball. At power 1 the lines bulge too little, at 0 too far. Find the power at which every line fits.`,
+      scope: String.raw`**Units.** The picture is 6 cm wide. The fluid is water (0.001 Pa s). “Size” is the radius of a circle with the area of the outline. Faster flow, or a wider gap, brings inertia and in the end eddies; Föppl reported in 1901 that the thinner the layer, the faster one may go. Below 0.1 for both numbers is our mark for “small”, not a sharp limit. Thin points and narrow bays fail first, because there the size that counts is their own.
+**Pressure.** Colours show each pressure about its value far to the side, on separate scales. In the cell one unit is $12\mu U/h^2$ times 1 cm. The push on the body counts pressure only. A slanted body is also pushed sideways in the cell, without any circulation. The ideal drag and lift printed here are the theorems of d’Alembert and of Kutta and Joukowski. The switch for the wing sets the circulation for which the flow leaves the sharp tail smoothly. Air does this only at small angles: at a steeper angle, often near 15°, the flow breaks away from the upper side and the wing stalls. Ideal flow knows nothing of that.
+**Close to the wall** we solve Brinkman’s equation for the averaged flow, itself an approximation of the thin layer beside the obstacle.
+**The widening gap.** That the wedge fails was found by Stokes in 1898, who also gave its lines past a ball. The powers in between, and the match at one third, are our calculation. That gap closes too steeply near the axis for thin-film theory, so it is an idea, not a tested instrument.`,
+      viz: cellViz,
+    },
+    {
+      num: '7.10', kind: 'Law', name: 'Darcy’s law',
+      deps: ['fluid-6.8', 'fluid-7.9'], see: ['thermo-7.3', 'circ-1.5', 'fluid-6.6'], tags: ['porous media', 'permeability', 'groundwater', 'filtration'], credit: 'Darcy with Ritter, 1855–56; Kozeny, 1927 and Carman, 1937 (bed formula)',
+      refs: ['Acheson ch. 7 (syllabus guide; not read for this page)', 'Darcy 1856, Les fontaines publiques de la ville de Dijon, Appendix, Note D, pp. 590–594', 'Ghanbarian 2020, Modeling single-phase permeability in uniform grain packs, arXiv:2001.10835', 'Kozeny 1927 and Carman 1937 (not read; known from Ghanbarian)'],
+      links: { 'Darcy 1856': DARCY, '105 grain packs': PACKS, 'lecture notes': OXFORD },
+      statement: String.raw`Let a viscous fluid creep through a fixed, uniform porous bed that it fills completely. Averaged over many pores, the volume flowing per second through each square metre of bed is
+$$\mathbf q=-\frac k\mu\,(\nabla p-\rho\mathbf g).$$
+The **permeability** $k$, an area, depends on the shape and size of the pores, not on the fluid. For water passing down through a bed of area $A$ and thickness $L$ under a difference of head $\Delta H$ this reads
+$$Q=KA\,\frac{\Delta H}L,\qquad K=\frac{k\rho g}\mu.$$
+For beds of the same shape and the same share of void $\varepsilon$, $k$ grows as the **square of the grain size** $d$:
+$$k=\frac{d^2\varepsilon^3}{C(1-\varepsilon)^2}.$$
+$C$ is 72 for straight tubes with the same void and the same wall area as the grains.`,
+      idea: String.raw`Every pore is a small, slow pipe. In a slow pipe flow is proportional to pressure difference (6.8), so a net of a million of them is proportional too, like a net of electrical resistors. The details of the net go into one number, $k$.
+**Why the square.** A tube of diameter $D$ passes a flow $\propto D^4$. In a given cross-section with a given share of void there is room for a number of tubes $\propto1/D^2$. Together that makes $D^2$. Sand and clay can hold as much water, and yet water runs through one and barely through the other.
+**$q$ is not the speed of the water.** The water moves only in the pores, so its mean speed there is $q/\varepsilon$.
+**Gravity counts.** Darcy added the thickness of the sand to the height of the water: a layer of water has weight inside the sand too.`,
+      caption: String.raw`**Darcy’s runs:** move $K$ until the gold line fits the first sand, or press the button. Look at the plot of flow ÷ head, where the law asks for level rows. They sink a little. Set $K$ to 3.35 and the extra term to 1.25: the curve bends after them, and the miss falls from 5.7% to 1.7%. Choose another sand and press the button again: it needs another $K$. Switch the axis to head ÷ thickness.
+**Ritter’s runs:** step through the twelve. The pressure above the sand alone does not fix the flow; the difference does. Compare runs 11 and 12.
+**Finer grains:** halve the grain size: twice as many tubes each way, each half as wide, and a quarter of the flow. Large grains let water through too fast for the law. Then raise $C$ from 72, the value for straight tubes, until the gold line runs through the packs.`,
+      scope: String.raw`**What Darcy tested.** A pipe 0.35 m wide and 2.50 m high, filled with sand of the Saône, at Dijon. The runs show flow growing with head for each filling. The rule for the thickness was not tested cleanly: Darcy says that the sand was not always the same, and $K$ differs between fillings by a factor of 1.7. He stated the law for sand of one kind; viscosity, pressure gradients and the size of grains came later. Darcy’s head includes the thickness of the sand. Mercury gauges were read to 5 mm at high pressure, about 0.13 m of water. The table notes strong swings of the gauges in some runs. The miss of a line is the root mean square of measured flow ÷ computed flow − 1, and the best line is the one that makes it least. That gives weak and strong runs the same weight; a fit of the litres themselves gives a $K$ up to about 5% lower.
+**The drift.** In the first sand flow ÷ head falls by 17% from the weakest to the strongest run, more than that reading error. Inertia (an extra term in $q^2$, after Forchheimer), packing or clogging could each do this. The data do not decide. Ritter’s runs hardly show it.
+**Limits.** The law fails for fast flow; a rule of thumb asks for $qd/\nu$ below about 1, with $\nu=\mu/\rho$. It also needs a bed that does not move and pores full of one fluid.
+**The packs.** The points are our summary of 105 beds of nearly equal grains, 1 µm to 7 mm, collected by Behzad Ghanbarian from eight studies: geometric means and ranges in nine groups of size, brought to your share of void with the formula. A free fit to all 105 gives the power 1.92 of the grain size, and 1.96 for glass beads. Packed beads are usually given $C=180$; that number is fitted, not derived, and here the median pack wants about 260. Shares within a factor of 2 are read from the histogram. The tubes are a model: real pores wind, widen and narrow. They are drawn to scale. The flux $q$ printed is for water (0.001 Pa s) under a head equal to the thickness of the bed; 1 mm/s is one litre per second through each square metre.`,
+      viz: darcyViz,
+    },
+  ],
+};
