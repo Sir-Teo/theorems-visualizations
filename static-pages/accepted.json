@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "3b215b789d04a86999df4c4955d62f64eb9d3bb2",
-  "snapshotDigest": "08c182a44400e95b06645d5a56d16a3f6f9704948b7e710b8714d6f7f35893b7",
+  "acceptedCommit": "c7cea74768afc871cb2aa3bb8e770f5b2df67e31",
+  "snapshotDigest": "0346fbfe2ddb95d55cf516caf353226c36671130dea2b69e9672f78b605e8e25",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -1888,6 +1888,20 @@
     "dg-6.7",
     "dg-6.8",
     "dg-6.9",
+    "dg-7.1",
+    "dg-7.10",
+    "dg-7.11",
+    "dg-7.12",
+    "dg-7.13",
+    "dg-7.14",
+    "dg-7.2",
+    "dg-7.3",
+    "dg-7.4",
+    "dg-7.5",
+    "dg-7.6",
+    "dg-7.7",
+    "dg-7.8",
+    "dg-7.9",
     "dist-1.1",
     "dist-1.10",
     "dist-1.2",
@@ -9569,12 +9583,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "5d7dcb82b19865b1e5133b418fc128417dc12a5b5f4a60f3cee1ed942c801f63",
+  "dataDigest": "898ed9200955bc2d965476e024c5a238bd233161a0997050ce97c26920257cea",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of toc-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-toc8-content.json",
-    "evidenceSha256": "204edc561c39afee2aa497bcd281adea18af276e12e9d2f5fcb38dfd8518993c",
-    "verificationPath": "docs/verification/wave-toc8.md"
+    "basis": "Source-backed author verification of dg-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-dg7-content.json",
+    "evidenceSha256": "19d75375a41a4cb049bc300db301756114b7f5dd540cee0c6e3f64d21f73e8ca",
+    "verificationPath": "docs/verification/wave-dg7.md"
   }
 }
