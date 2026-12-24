@@ -1,0 +1,104 @@
+// ART 8.3, 8.4, 8.6: local blur and edges, contrast thresholds away from the centre of sight, the law of the air; and the three views without a browser.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import * as M from '../content/art/ch08b.model.shared.js';
+import { GINEVRA, LADY, LAKE } from '../content/art/ch08b.data.shared.js';
+import chapter from '../content/art/ch08-b.js';
+
+const near = (a, b, tol, what = '') => assert.ok(Math.abs(a - b) <= tol, `${what} ${a} ≠ ${b} (±${tol})`);
+const item = (n) => chapter.items.find((i) => i.num === n), S = 320, G = M.unpack(GINEVRA), W = M.unpack(LADY), K = M.unpack(LAKE);
+
+test('pictures: size, and the values the checker read from the Gallery’s own files', () => {
+  assert.equal(G.rgb.length, 3 * S * S); assert.equal(K.h, 304); for (const p of [G, W, K]) assert.ok(p.Y.every((x) => x >= 0 && x <= 1.0001));
+  // Ginevra's cheek: luminance 0.081 to 0.579 over 300 source pixels from x = 905 at y = 1215–1235
+  const P = M.profile(G.Y, S, S, [2, 162], [122, 162], 4); near(P[2][1], 0.081, 0.012); near(P.at(-2)[1], 0.579, 0.02);
+  // median luminance and blue ÷ red of five places in the landscape
+  const want = [[0.078, 0.06], [0.113, 3.9], [0.231, 3.9], [0.451, 1.65], [0.55, 1.2]]; M.PLACES.forEach(([n, X, Y], k) => { const x = Math.floor(((X - 1650) / 677) * 320), y = Math.floor(((Y - 1120) / 643) * 304), med = [0, 1, 2].map((c) => { const a = []; for (let j = y - 4; j < y + 4; j++) for (let i = x - 4; i < x + 4; i++) a.push(K.rgb[3 * (j * 320 + i) + c]); a.sort((p, q) => p - q); return (a[31] + a[32]) / 2; }); near(0.2126 * med[0] + 0.7152 * med[1] + 0.0722 * med[2], want[k][0], 0.015, n); near(med[2] / med[0], want[k][1], 0.08 * want[k][1] + 0.02, n); });
+});
+test('blur: keeps the mean, halves the stripe it should, is the Gaussian product everywhere and not in patches', () => {
+  const n = 64, I = Float32Array.from({ length: n * n }, (_, i) => 0.5 + 0.3 * Math.sin((2 * Math.PI * 8 * (i % n)) / n)), s = M.sigmaFor(8, n), J = M.blurBox(I, n, n, s); near(J.reduce((a, x) => a + x, 0) / n / n, 0.5, 1e-5); near((Math.max(...J) - Math.min(...J)) / (Math.max(...I) - Math.min(...I)), 0.5, 1e-3);
+  const E = [4, 5, 6, 8, 10, 13, 17, 22, 28, 36, 46], a = M.rings(G.Y, S, E), b = M.rings(M.soften(G.Y, S, S, 3, null), S, E), c = M.rings(M.soften(G.Y, S, S, 3, [[122, 202], [206, 200]], 26, 0.5), S, E);
+  const g = E.slice(1).map((e, i) => Math.exp(-2 * (Math.PI * 3 * Math.sqrt(e * E[i])) ** 2 / S / S)); g.forEach((x, i) => near(b[i] / a[i], x, 0.02, `ring ${i}`)); assert.ok(c.at(-1) / a.at(-1) > 0.9 && b.at(-1) / a.at(-1) < 0.1);
+});
+test('patches: J = I outside, blur inside; a hard rim adds fine detail, a soft one does not', () => {
+  const spots = [[122, 202], [206, 200]], J = M.soften(G.Y, S, S, 8, spots, 26, 0.5), B = M.blurBox(G.Y, S, S, 8); assert.equal(J[0], G.Y[0]); near(J[202 * S + 122], B[202 * S + 122], 2e-4);
+  const rim = (Y) => M.rimContrast(Y, S, S, 266, spots, 26); assert.ok(rim(M.soften(G.Y, S, S, 8, spots, 26, 0)) > 1.4 * rim(G.Y)); assert.ok(rim(J) < 0.7 * rim(G.Y));
+});
+test('the fast blur, the luminance and the drawn face agree with the plain way', () => {
+  for (const s of [3, 5.2, 7, 12.8]) for (const box of [[0, 0, S, S], [250, 3, 319, 40]]) { const Z = M.blurBox(G.Y, S, S, s, box), r = Math.ceil(5 * s), W = box[2] - box[0]; for (const [x, y] of [[box[0], box[1]], [box[2] - 1, box[3] - 1], [(box[0] + box[2]) >> 1, (box[1] + box[3]) >> 1]]) { let a = 0, n = 0; for (let j = -r; j <= r; j++) for (let i = -r; i <= r; i++) { const w = Math.exp(-(i * i + j * j) / (2 * s * s)); a += w * G.Y[((y + j + 2 * S) % S) * S + ((x + i + 2 * S) % S)]; n += w; } near(Z[(y - box[1]) * W + x - box[0]], a / n, 1e-4, `${s}`); if (s > 5) near(M.blurWide(G.Y, S, S, s)[y * S + x], a / n, 5e-4, `wide ${s}`); } }
+  const spots = [[122, 202], [206, 200]]; for (const [q, f] of [[null, 0.5], [spots, 0.5], [spots, 0]]) { const a = M.luminance(M.soften(G.rgb, S, S, 8, q, 26, f, 3)), b = M.soften(G.Y, S, S, 8, q, 26, f); assert.ok(a.every((x, i) => Math.abs(x - b[i]) < 1e-6)); }
+  for (const q of [[-1, 1, 0.6], [0.7, -0.3, 1]]) { const a = M.drawFace(256, 160, ...q), b = M.draw((x, y) => M.faceLight(x, y, ...q), 256, 256, 160); assert.ok(a.every((x, i) => Math.abs(x - b[i]) < 1e-6)); }
+});
+test('FFT of length 5·2^k against the definition, and Parseval', () => { const n = 20, r = Array.from({ length: n * n }, (_, i) => Math.sin(i * i * 0.37) + (i % 7)), F = M.fftReal2(r, n); let re = 0, im = 0, e = 0; for (let j = 0; j < n; j++) for (let i = 0; i < n; i++) { const t = (-2 * Math.PI * (3 * i + 7 * j)) / n; re += r[j * n + i] * Math.cos(t); im += r[j * n + i] * Math.sin(t); e += r[j * n + i] ** 2; } near(F.re[7 * n + 3], re, 1e-8); near(F.im[7 * n + 3], im, 1e-8); near(F.re.reduce((s, x, i) => s + x * x + F.im[i] ** 2, 0) / n / n, e, 1e-6 * e); });
+test('edge fit: finds the width of a known soft edge and refuses a bar', () => { for (const s of [1, 4, 12]) { const f = M.fitEdge(Array.from({ length: 101 }, (_, t) => [t, 0.2 + 0.5 * M.Phi((t - 45) / s)])); near(f.sigma, s, 0.03 * s); near(f.c, 45, 0.3); assert.ok(f.miss < 0.002); } assert.ok(M.fitEdge(Array.from({ length: 101 }, (_, t) => [t, Math.abs(t - 50) < 10 ? 0.1 : 0.6])).miss > 0.09); near(M.Phi(1), 0.841345, 1e-6); near(M.Phi(-1.96), 0.0249979, 1e-6); });
+test('drawn mouth: up mirrors down; blur never helps; resolution does not decide the result', () => {
+  for (const [x, y] of [[0.1, 0.01], [0.16, -0.02], [0.2, 0.05]]) { near(M.lipLine(x, y, 1), M.lipLine(x, -y, -1), 1e-12); near(M.cornerShade(x, y, 1), M.cornerShade(x, -y, -1), 1e-12); }
+  const run = (px, w, h, s, wh) => M.dPrime(M.draw((x, y) => M.lipLine(x, y, 1) - M.lipLine(x, y, -1), w, h, px), w, h, px, s, wh, 0.01); for (const wh of ['corners', 'all']) { let last = Infinity; for (const s of [0, 0.01, 0.02, 0.04, 0.06]) { const d = run(200, 160, 66, s, wh); assert.ok(d < last + 1e-9); last = d; } near(run(200, 160, 66, 0.02, wh) / run(300, 240, 99, 0.02, wh), 1, 0.03, wh); }
+  near(M.right(0), 0.5, 1e-9);
+});
+test('thresholds: the values recomputed by the checker', () => {
+  [[0, 40.8], [2.3, 20.4], [5, 12.8], [10, 7.6], [20, 4.2]].forEach(([e, f]) => near(M.finest(e, 1), f, 0.06)); [[0, 12.5], [5, 3.9], [20, 1.3]].forEach(([e, f]) => near(M.finest(e, 0.05), f, 0.06)); near(M.threshold(M.finest(5, 0.2), 5), 0.2, 1e-12);
+  near(M.eccentricity(0, M.SEP / M.FACE, 1), 3.5, 0.05); near(1 / M.FACE, 9.5, 0.05); assert.ok(item('8.4').caption && item('8.4').idea.includes('3.5°'));
+});
+test('balance: weighted mean of line and shadow; agreement never turns; looking away and stepping back favour the shadow', () => {
+  const at = (b, p, d, x, y, D) => M.balance(M.mouth(M.mouthKey(b, p, d)), x, y, D); near(at(1, 1, 0.6, 0.3, 0.5, 1).value, 1, 0.02); near(at(-1, -1, 0.6, 0, 0, 3).value, -1, 0.02);
+  for (const D of [0.3, 1, 3, 8]) for (const [x, y] of [[0, 0], [0, 0.58], [0.7, 1]]) for (const d of [0.2, 0.6, 1]) { for (const [b, p] of [[0.1, 0.1], [1, 0.1], [0.1, 1], [0.5, 0.5]]) { assert.ok(at(b, p, d, x, y, D).value > 0); assert.ok(at(-b, -p, d, x, y, D).value < 0); } for (const [b, p] of [[-1, 1], [1, -1], [0.5, 1], [-0.5, 0.3]]) { const q = at(b, p, d, x, y, D); near(q.value, (1 - q.share) * b + q.share * p, 0.13, `${b} ${p} ${D}`); } }
+  let last = 0; for (const y of [0, 0.3, 0.58, 1]) { const s = at(-1, 1, 0.6, 0, y, 1).share; assert.ok(s > last && s < 1); last = s; } assert.ok(at(-1, 1, 0.6, 0, 0, 6).share - at(-1, 1, 0.6, 0, 0, 1).share > at(-1, 1, 0.6, 0, 0.58, 1).share - at(-1, 1, 0.6, 0, 0, 1).share);
+  assert.ok(at(-1, 1, 0.6, 0, 0, 1).value < -0.02 && at(-1, 1, 0.6, 0, 0.58, 1).value > 0.02); assert.ok(at(-1, 0.1, 0.6, 0, 0.58, 1).value < 0);
+});
+test('map of gazes agrees with the direct sum', () => { const m = M.mouth(M.mouthKey(-1, 1, 0.6)), P = [[0, 0], [0.3, 0.6], [-0.8, 1.1], [0.2, -0.4]]; for (const D of [0.3, 1, 8]) { const V = M.balanceMap(m, 2, (i, j) => P[2 * j + i], D); P.forEach((q, i) => near(V[i], M.balance(m, ...q, D).value, 0.002)); } });
+test('filter: κ = 0 gives the picture back, and one grating is weakened by exp(−κf)', () => { const n = 64, I = Float32Array.from({ length: n * n }, (_, i) => 0.4 + 0.2 * Math.cos((2 * Math.PI * 4 * (i % n)) / n) + 0.1 * Math.sin((i * 7) % 5)), F = M.fftReal2(I, n), [a, b] = M.lose(F, n, 0, 9); a.forEach((x, i) => near(x, I[i], 1e-6)); const Fb = M.fftReal2(b, n); near(Fb.re[4] / F.re[4], Math.exp((-9 * 4) / n), 1e-5); });
+test('ratings: tables of the supplement are consistent', () => { assert.deepEqual(M.RATINGS.map((r) => r.length), [12, 6]); for (const r of M.RATINGS.flat()) assert.ok(r.lo < r.d && r.d < r.hi && r.near >= 1 && r.far <= 7); assert.equal(M.RATINGS[0].filter((r) => r.lo > 0).length, 3); assert.equal(M.RATINGS[1].filter((r) => r.lo > 0).length, 3); assert.equal(M.RATINGS[1].filter((r) => r.hi < 0).length, 3); });
+test('air: the numbers of the checker, the slices, and the numbers in the text', () => {
+  const b = M.extinction(0); [[2, 0.0235], [1, 0.0105], [0, 0.0054]].forEach(([c, x]) => near(b[c], x, 6e-5)); [[10, 0.21, 0.1, 0.053], [50, 0.692, 0.41, 0.237], [200, 0.991, 0.879, 0.661]].forEach(([d, ...q]) => q.forEach((x, i) => near(M.airlight(b[2 - i], d), x, 6e-4)));
+  near(M.range(0.02), 195.6, 0.05); near(M.range(0.1), 39.1, 0.05); near(M.range(M.AIR520), 296.4, 0.1); near(M.range(1, 1, 0.05) / M.range(1), 0.766, 1e-3); [[0.02, 4.81], [0.1, 4.13], [1, 1.57]].forEach(([k, r]) => near(M.airlight(k, 5) / M.airlight(k, 1), r, 0.006));
+  // Koschmieder's law is what thin slices of air add up to; also with the near air in shadow
+  for (const X of [0, 3]) { const k = 0.2, d = 10, n = 20000, h = d / n; let L = 0.1; for (let i = 0; i < n; i++) { const x = d - (i + 0.5) * h; L += h * k * ((x < X ? 0 : 0.7) - L); } near(M.through(0.1, 0.7, k, d, X), L, 1e-5); }
+  near(M.through(0.7, 0.7, 0.3, 12), 0.7, 1e-12); assert.ok(M.through(0.05, 0.66, 0.1, 20) > 0.05 && M.through(0.98, 0.66, 0.1, 20) < 0.98);
+});
+
+/* ── the views themselves, without a browser ── */
+globalThis.document = { documentElement: { dataset: {} }, createElement: () => ({ getContext: () => ({ createImageData: (w, h) => ({ data: new Uint8ClampedArray(w * h * 4) }), putImageData() {} }) }) };
+const ctx = new Proxy({}, { get: () => () => {}, set: () => true });
+let lastStages;
+function mount(viz) {
+  const ctl = {}, buttons = {}, stages = [], legends = [], share = {}; let draw, read;
+  const stage = (o) => { const s = { o, W: 500, H: 500, ctx, el: { style: {} }, pts: [], view: { x: o.x, y: o.y } }, h = {}; Object.assign(s, { setView: (x, y) => { s.view = { x, y }; }, setScale: ({ x, y }) => { s.view = { x, y }; }, dot: (x, y) => { s.pts.push([x, y]); }, dots: (a) => { s.pts.push(...a); }, fn: (f, { domain }) => { for (let i = 0; i <= 8; i++) { const x = domain[0] + ((domain[1] - domain[0]) * i) / 8; assert.ok(Number.isFinite(f(x))); } }, path: (a) => a.forEach((p) => { if (p) assert.ok(p.every(Number.isFinite)); }), handle: (x, y) => (h.h = { x, y, set(a, b) { this.x = a; this.y = b; } }) }); stages.push(s); return new Proxy(s, { get: (t, k) => (k in t ? t[k] : typeof k === 'string' && !k.startsWith('_') ? () => {} : undefined), set: (t, k, x) => { t[k] = x; return true; } }); };
+  const c = (l, value) => { const k = ctl[l] ? `${l}#2` : l; return (ctl[k] = { value, el: {} }); };
+  const v = { select: (l, o, x) => c(l, x), slider: (l, a, b, x) => c(l, x), toggle: (l, x) => c(l, x), button: (l, f) => { buttons[l] = f; return { hidden: false }; }, stage, legend: (l) => legends.push(l), render: (f) => { draw = f; }, readout: (f) => { read = f; }, shareState: (k, o) => { share[k] = o; }, rgb: (n) => ({ green: [40, 160, 80, 1], orange: [220, 120, 30, 1] })[n] };
+  lastStages = stages; viz(v); const go = (set = {}) => { for (const [k, x] of Object.entries(set)) { assert.ok(ctl[k], k); ctl[k].value = x; } stages.forEach((s) => { s.pts.length = 0; }); draw(); const t = read(); assert.ok(t && !/NaN|undefined|Infinity|−0(?![.\d])/.test(t), t); assert.ok(t.replace(/\*\*/g, '').length <= 330, `${t.length}: ${t}`); for (const s of stages) if (s.o.axes === 'box' && s.el.style.display !== 'none') for (const [x, y] of s.pts) assert.ok(x >= s.view.x[0] - 1e-9 && x <= s.view.x[1] + 1e-9 && y >= s.view.y[0] - 1e-9 && y <= s.view.y[1] + 1e-9, `${s.o.title}: ${x}, ${y} outside ${JSON.stringify(s.view)}`); return t; };
+  return { go, ctl, buttons, legends, share };
+}
+const number = (t, re) => { const m = t.match(re); assert.ok(m, `${re} in ${t}`); return +m[1].replace('−', '-'); };
+test('8.3 view: readouts at the ends, and what the caption promises', () => {
+  const { go, buttons } = mount(item('8.3').viz), w = 'blur width σ (mm on the panel)', H = 'cut the patches out with a hard edge';
+  for (const p of ['lady', 'ginevra']) for (const s of ['mouth', 'eyes', 'both', 'whole']) for (const k of [0, 4]) for (const h of [false, true]) { const t = go({ painting: p, soften: s, [w]: k, [H]: h, plot: 'place' }); if (h && k === 4 && (s === 'mouth' || (s === 'both' && p === 'lady'))) assert.match(t, /\*\*rises\*\*/, `${p} ${s}`); else if (!h) assert.doesNotMatch(t, /rises/, t); if (k && s !== 'whole') { assert.ok(number(t, /before, \*\*([\d.]+)%/) < number(t, /: ([\d.]+)% of the mean/)); const q = t.match(/cheek ([\d.]+)% and ([\d.]+)%/); assert.equal(q[1], q[2]); } const f = go({ plot: 'freq' }); if (k && s === 'whole') assert.ok(number(f, /to within ([\d.]+)/) < 0.03, f); else if (k) assert.ok(number(f, /up to \*\*([\d.]+)/) > 0.5); }
+  const sig = (p, b) => { go({ show: 'edge', painting: p }); buttons[`line across the ${b}`](); const t = go(); console.log(p, b, t.replace(/\n/g, ' ')); return [number(t, /σ = ([\d.]+)/), number(t, /miss: ([\d.]+)/)]; }, cheek = sig('ginevra', 'cheek'); assert.ok(cheek[0] > 10 && cheek[1] < 4); for (const p of ['ginevra', 'lady']) for (const b of ['upper lip', 'jaw']) { const q = sig(p, b); assert.ok(q[0] < cheek[0] / 4, `${p} ${b}`); } sig('lady', 'cheek');
+  const B = 'bend of the line (%)', D = 'depth of the corner shadow (%)', s6 = 'blur width σ (% of the face width)', N = 'noise after the blur (%)'; for (const b of [0, 100]) for (const d of [0, 100]) for (const s of [0, 6]) for (const n of [3, 50]) for (const a of ['corners', 'all']) go({ show: 'mouth', [B]: b, [D]: d, [s6]: s, [N]: n, 'soften#2': a });
+  for (const n of [3, 10, 25, 50]) for (const s of [0, 1, 2, 4, 6]) { const t = go({ [B]: 0, [D]: 60, [s6]: s, [N]: n, 'soften#2': 'all' }), y = t.match(/with \*\*(?:over )?([\d.]+)%/)[1]; assert.equal(/ambiguous/.test(t), +y < 75, t); assert.match(t, /75%, our limit/); } assert.ok(item('8.3').scope.includes('75%'));
+  { const at = (s, a) => { const t = go({ [B]: 100, [D]: 60, [s6]: s, [N]: 10, 'soften#2': a }); return [number(t, /line alone ([\d.]+)/), number(t, /shadow alone ([\d.]+)/)]; }; for (let s = 0; s <= 6; s += 0.5) { const [l, h] = at(s, 'corners'); assert.ok(l > h, `${s} ${l} ${h}`); } assert.ok(at(0, 'all')[0] > at(0, 'all')[1]); const [l, h] = at(6, 'all'); assert.ok(l < 55 && h > l + 5); }
+  const t = go({ [B]: 100, [D]: 60, [s6]: 4, [N]: 10, 'soften#2': 'all' }); assert.ok(number(t, /shadow alone ([\d.]+)/) > number(t, /line alone ([\d.]+)/));
+});
+test('8.4 view: agreement never turns, disagreement can; answers are kept', () => {
+  const { go, buttons, share } = mount(item('8.4').viz), L = 'lip line: down … up', P = 'corner shadow: below … above', D = 'viewing distance (m)'; const first = go(); console.log(first); assert.match(first, /gaze alone \*\*turns/);
+  for (const d of [0.55, 0.6, 0.65, 0.69]) assert.match(go({ [D]: d }), /neither\*\*.*\*\*nearly cancel\*\* here/s); assert.match(go({ [D]: 0.45 }), /sign is the same/); assert.match(go({ [D]: 0.75 }), /gaze alone/); // the balance passes 0 near 0.6 m
+  { const val = (t) => ['Balance \\*\\*', 'at the mouth, '].map((a) => { const m = t.match(new RegExp(`${a}([+−]?\\d\\.\\d+)`)); return +m[1].replace('−', '-'); }); let border = 0; for (let d = 0.3; d <= 8; d *= 1.02) for (const p of [0.5, 1]) { const t = go({ [D]: d, [P]: p }), [now, at0] = val(t); if (/sign is the same/.test(t)) assert.ok(now * at0 > 0 && Math.min(Math.abs(now), Math.abs(at0)) >= 0.02, t); if (p === 1 && Math.abs(now) >= 0.03 && Math.abs(at0) >= 0.03) assert.doesNotMatch(t, /nearly cancel/); if (/gaze alone \*\*turns/.test(t)) assert.ok(now * at0 < 0, t); if (/Looking at the mouth, line/.test(t)) border++; } assert.ok(border > 0); }
+  assert.match(go({ [D]: 8, [P]: 1, picture: 'kept' }), /a smile.*still see a frown/s); assert.doesNotMatch(go({ picture: 'drawn' }), /still see/); assert.doesNotMatch(go({ picture: 'kept', [D]: 0.3 }), /still see/); go({ picture: 'drawn', [D]: 1 });
+  for (const plot of ['angle', 'distance', 'detail']) for (const look of ['drawn', 'kept', 'lost']) for (const d of [0.3, 8]) go({ plot, picture: look, [D]: d }); go({ plot: 'angle', picture: 'drawn' });
+  for (const d of [0.3, 1, 8]) for (const b of [-1, 0, 1]) for (const p of [-1, 0, 1]) { const t = go({ [D]: d, [L]: b, [P]: p }); assert.equal(/no gaze can turn/.test(t), b * p > 0); if (!b && !p) assert.match(t, /\*\*0\.00\*\*: \*\*neither/); if (b * p > 0) assert.match(t, p > 0 ? /leans to \*\*a smile/ : /leans to \*\*a frown/); }
+  go({ [D]: 1 }); buttons['she smiles (my answer)'](); buttons['she does not'](); go(); const a = share['my answers'].get(); assert.equal(a.length, 2); assert.ok(share['my answers'].validate(a)); assert.ok(!share['my answers'].validate([[0, 0, 1, 2]])); for (let i = 0; i < 50; i++) buttons['she does not'](); assert.equal(share['my answers'].get().length, 40); buttons['clear my answers'](); assert.equal(share['my answers'].get().length, 0);
+  assert.match(go({ show: 'data', experiment: 0 }), /above 0\*\* \(3 of 12\).*other 9.*two portraits by other painters/s); assert.deepEqual(M.RATINGS[0].filter((r) => r.lo <= 0 && r.how === 'as painted' && r.far > r.near).map((r) => [r.who, r.far - r.near]), [['Maddalena Doni', 0.5], ['Young Woman', 0.5]]); assert.match(go({ experiment: 1 }), /None of the 6/);
+});
+test('8.6 view: readouts at the ends and the promises of the caption', () => {
+  const { go } = mount(item('8.6').viz), H = 'haze (extinction per km)', H2 = `${H}#2`, F = 'farthest hill (km)', C = 'near air in cloud shadow (km)', D = 'distance of the first building (km)', E = 'exponent p: extinction ∝ λ⁻ᵖ', O = 'light of the hill itself (% of the bank)'; console.log(go());
+  for (const h of [0, 0.005, 1]) for (const f of [5, 200]) for (const w of ['forest', 'snow']) for (const x of [0, 1, 5, 10]) for (const p of ['contrast', 'detail']) { const t = go({ [H]: h, [F]: f, 'hills of': w, [C]: x, plot: p }); if (p === 'detail') { assert.equal(/tree/.test(t), w === 'forest', t); assert.equal(/hollow/.test(t), w === 'snow', t); } if (p === 'contrast') { assert.equal(/not? (longer )?straight|nearly black/.test(t), x > 0, t); assert.equal(/nearly black/.test(t), h === 1 && x >= 5, t); } }
+  go({ show: 'rule', [H2]: 0, [D]: 0.1 }); assert.ok(number(go(), /has \*\*([\d.]+) times/) > 4.9); for (const h of [0, 0.02, 1]) for (const d of [0.1, 1, 20]) { const t = go({ [H2]: h, [D]: d }); near(number(t, /has \*\*([\d.]+) times/), M.airlight(M.extinction(h)[2], 5 * d) / M.airlight(M.extinction(h)[2], d), 0.0051); } assert.match(go({ [H2]: 1, [D]: 1 }), /more than the whole sky/);
+  const top = (t) => number(t, /bluer than \*\*([\d.]+)/), sky = (t) => number(t, /the sky (\d+\.\d+)/); go({ show: 'paint' }); for (const o of [0, 30, 100]) { const t = go({ [E]: 0, [O]: o }); assert.ok(top(t) <= sky(t) + 0.005, t); } assert.match(go({ [E]: 4, [O]: 0 }), /can give/); console.log(go({ [O]: 30 }), go({ [O]: 100 }));
+});
+test('hills: what is read from the painted pixels obeys the law', () => {
+  const { go } = mount(item('8.6').viz, true); for (const w of ['forest', 'snow']) for (const h of [0, 0.02, 0.2]) { go({ 'haze (extinction per km)': h, 'hills of': w, 'farthest hill (km)': 60 }); const S0 = lastStages.find((s) => s.o.title === 'Contrast against the horizon sky').pts, tone = w === 'forest' ? 0.035 + 0.4 * 0.085 : 0.83 + 0.4 * 0.17, C0 = Math.abs(tone - 0.66) / 0.66; assert.ok(S0.length >= 2); for (const [d, y] of S0) near(y, C0 * Math.exp(-M.extinction(h)[1] * d), 0.012, `${w} ${h} ${d}`); }
+});
+test('line, shadow and both: the fast sums agree with a direct blur', () => {
+  const W = 160, H = 66, P = 200, L = M.draw((x, y) => M.lipLine(x, y, 0.8) - M.lipLine(x, y, -0.8), W, H, P), S = M.draw((x, y) => M.cornerShade(x, y, 1) - M.cornerShade(x, y, -1), W, H, P);
+  for (const wh of ['all', 'corners']) for (const s of [0, 0.02, 0.06]) { const T = (D) => M.softTemplate(D, W, H, P, s, wh), q = M.dPrimes(T(L), T(S), 0.6, P, 0.01), B = S.map((x) => 0.6 * x); [L.map((x, i) => x + B[i]), L, B].forEach((D, i) => near(q[i], M.dPrime(D, W, H, P, s, wh, 0.01), 1e-3 * (1 + q[i]))); }
+});
