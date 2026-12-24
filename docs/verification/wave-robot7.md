@@ -74,6 +74,8 @@ The lesson column is taken from the notes that cite each text.
 | Control sweep at 320 and 1200 px | 725 settings were set and read; no error and no empty panel |
 | Share links | 150 share links were made and opened in a new page; every readout and control was the same |
 | Looking | All 50 modes were photographed at 1200 px in light and at 320 px in dark, and looked at by an agent |
+| Full suite, 12 shards from the working tree after all 18 chapters of 24 December 2026 | 8,072 tests at commit afc3e3dc, on a quiet machine: all passed |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | All 272 passed in each theme, no page error |
 
 ## Defects found and repaired
 
@@ -86,4 +88,4 @@ Reviewers read every lesson against its sources and ran its controls. The more s
 
 ## Limits
 
-In 7.16 at 320 px, one line of the state graph touches the end of the word “start”. Two steps of 7.9 took 265 and 411 ms on a loaded machine and were not timed again on a quiet one.
+In 7.16 at 320 px, one line of the state graph touches the end of the word “start”. Two steps of 7.9 took 265 and 411 ms on a loaded machine; on a quiet one no step was above the 250 ms limit of the check.

@@ -58,6 +58,8 @@ The lesson column is taken from the notes that cite each text.
 | Control sweep at 320 and 1200 px | 633 settings were set and read; no error and no empty panel |
 | Share links | 123 share links were made and opened in a new page; every readout and control was the same |
 | Looking | All 41 modes were photographed at 1200 px in light and at 320 px in dark, and looked at by an agent |
+| Full suite, 12 shards from the working tree after all 18 chapters of 24 December 2026 | 8,072 tests at commit afc3e3dc, on a quiet machine: all passed |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | All 272 passed in each theme, no page error |
 
 ## Defects found and repaired
 

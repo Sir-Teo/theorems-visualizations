@@ -66,6 +66,8 @@ The lesson column is taken from the notes that cite each text.
 | Control sweep at 320 and 1200 px | 485 settings were set and read; no error and no empty panel |
 | Share links | 123 share links were made and opened in a new page; every readout and control was the same |
 | Looking | All 41 modes were photographed at 1200 px in light and at 320 px in dark, and looked at by an agent |
+| Full suite, 12 shards from the working tree after all 18 chapters of 24 December 2026 | 8,072 tests at commit afc3e3dc, on a quiet machine: all passed |
+| `node scripts/smoke.mjs`, 272 routes, light and dark | All 272 passed in each theme, no page error |
 
 ## Defects found and repaired
 
@@ -79,4 +81,4 @@ Reviewers read every lesson against its sources and ran its controls. The more s
 
 ## Limits
 
-Church 1936 and Turing 1936 were not read, and the page says so. The statements about quantum computers are dated December 2026 and will age. In 8.9 the first table of length 30 took up to 295 ms on a loaded machine. In 8.14 the curve labels are crowded at 320 px.
+Church 1936 and Turing 1936 were not read, and the page says so. The statements about quantum computers are dated December 2026 and will age. In 8.9 the first table of length 30 took up to 295 ms on a loaded machine; on a quiet one it was under the 250 ms limit of the check. In 8.14 the curve labels are crowded at 320 px.
