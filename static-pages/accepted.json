@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "bacd4f039c52a472e4624446b1e713dcf041dcd2",
-  "snapshotDigest": "3cde8964f7d2c43b004e7701e6b7b8aa3ad4f6d330c674b8b5de94bd523cb1bb",
+  "acceptedCommit": "25f0df836219d1cb8e3b34b59440f3ffb2bd7551",
+  "snapshotDigest": "56cf974d54de01831d7e032a6f8832c3f1fc60f0d680442d0c583c4c224f849d",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -7431,6 +7431,19 @@
     "qm-1.7",
     "qm-1.8",
     "qm-1.9",
+    "qm-10.1",
+    "qm-10.10",
+    "qm-10.11",
+    "qm-10.13",
+    "qm-10.14",
+    "qm-10.2",
+    "qm-10.3",
+    "qm-10.4",
+    "qm-10.5",
+    "qm-10.6",
+    "qm-10.7",
+    "qm-10.8",
+    "qm-10.9",
     "qm-2.1",
     "qm-2.10",
     "qm-2.11",
@@ -9788,12 +9801,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "ae8476d21ec402a852ad13cc544447597861d41903025867d650882fe9d8d0a9",
+  "dataDigest": "74d2ab829af922928d80260f059b0ca47710c5aea7f4062137529b21c5208a8a",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of vcalc-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-vcalc7-content.json",
-    "evidenceSha256": "7d43c9fa1f3b8ee662e4a8db647d54f896ba6b8a9ce2e74b8bff5caf842b372e",
-    "verificationPath": "docs/verification/wave-vcalc7.md"
+    "basis": "Source-backed author verification of qm-10; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-qm10-content.json",
+    "evidenceSha256": "d178d5e03b16dc6332cf59f0db8ff9a8f369993d8b818264afefe7fd1c2d3078",
+    "verificationPath": "docs/verification/wave-qm10.md"
   }
 }
