@@ -6,6 +6,8 @@ These 30 domains are an initial coverage lens, not a claim that knowledge has 30
 
 “Existing footholds” lists a **primary planning home** for each of the 85 current collections, exactly once, checked against the registry. It describes subject relevance, not completeness or independent acceptance of every item. Cross-listings will be additional mappings to these same IDs. “Add/deepen” is a candidate scope requiring topic-level syllabus research before authoring.
 
+**Addition of 2026-12-24:** 51 further collections are planned, among them the first ones for D10, D14, D16, D19, D22, D24, D27, D28, D29 and D30. Their domains are in [`coverage/planned-collections.json`](coverage/planned-collections.json); the table below still shows the first 85.
+
 ## Domain inventory
 
 | ID / domain | Existing footholds | Add or deepen | Concrete ways to explore |

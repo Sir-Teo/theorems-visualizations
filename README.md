@@ -6,7 +6,7 @@ paraphrased statement, an interactive canvas visualization, a short "why it's tr
 works"), and its place in **one dependency graph** that crosses collections and fields.
 
 It started as *Rudin, visualized*, every numbered result in Walter Rudin's analysis trilogy
-(PMA, RCA, FA: 1,062 results), and is growing into 85 collections across 13 fields:
+(PMA, RCA, FA: 1,062 results), and is growing into 136 collections across 13 fields (85 with written lessons, 51 planned):
 mathematics, statistics, computer science, physics, chemistry, Earth & environment, biology,
 medicine, engineering, economics, the social sciences, the arts, and the humanities. See
 [MASTER_PLAN.md](MASTER_PLAN.md) for the roadmap and `#/status` on the site for live progress.

@@ -4,6 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { gzipSync } from 'node:zlib';
 import { makeHomeCatalog } from '../scripts/home-catalog.mjs';
 const index = JSON.parse(await readFile(new URL('../data/index.json', import.meta.url))), homeText = await readFile(new URL('../data/home.json', import.meta.url)), home = JSON.parse(homeText);
+const later = JSON.parse(await readFile(new URL('../docs/coverage/planned-collections.json', import.meta.url))).collections; // planned after the first 85
 const plannedRaw = JSON.parse(await readFile(new URL('../data/planned.json', import.meta.url)));
 const planned = Object.entries(plannedRaw.cols).flatMap(([col, rows]) => rows.map(([num, c, k, name, deps, x, y, paper]) => ({ id: `${col}-${num}`, col, c, kind: plannedRaw.kinds[k], name, deps, planned: true, num, yr: paper?.y, au: paper?.a, intro: paper?.i })));
 
@@ -22,7 +23,7 @@ test('home contains every landmark paper and every bridge target, with no trunca
   assert.equal(home.paperCount, papers.length);
   for (const paper of papers) { const q = selected.get(paper.id); assert.ok(q, paper.id); for (const key of ['name', 'kind', 'yr', 'au', 'intro', 'planned']) assert.deepEqual(q[key], paper[key], `${paper.id}: ${key}`); }
   for (const bridge of index.bridges) for (const step of bridge.steps) assert.equal(selected.get(step.id)?.col, all.get(step.id)?.col);
-  assert.equal(home.collections.length, 85); assert.ok(home.items.length < index.items.length / 4);
+  assert.equal(home.collections.length, 85 + later.length); assert.ok(home.items.length < index.items.length / 4);
 });
 
 test('home chain is a complete maximum-depth dependency path and workhorse citation counts use the whole graph', () => {

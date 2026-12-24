@@ -1,0 +1,493 @@
+// Syllabus — Media, Journalism and Libraries (curated course; see collection.js for references)
+//
+// Sources consulted (December 2026):
+//   Textbooks and handbooks
+//   - Croteau, Hoynes & Childress, Media/Society, 7th ed.: digital world, technology, economics, politics,
+//     organizations, ideology, inequality, audiences, influence, globalization. Chapter list from search results for
+//     https://us.sagepub.com/en-us/cam/mediasociety/book286984 (the page itself refused access).
+//   - Verification Handbook 1 and 3, contents pages read: https://datajournalism.com/read/handbook/verification-1
+//     and https://datajournalism.com/read/handbook/verification-3
+//   - Ireton & Posetti, Journalism, ‘Fake News’ & Disinformation (UNESCO 2018), seven modules; partial contents from
+//     search results for https://en.unesco.org/fightfakenews (the page could not be read), so cited as a whole book.
+//   - Bawden & Robinson, Introduction to Information Science (2012), contents PDF read:
+//     https://openaccess.city.ac.uk/id/eprint/3224/
+//   - Millar, Archives: Principles and Practices, 2nd ed. (2017): ch. 9 appraisal, 10 preservation, 11 arrangement and
+//     description, from the listing at https://alastore.ala.org/content/archives-second-edition-principles-and-practices
+//   - Manning, Raghavan & Schütze, Introduction to Information Retrieval; the server did not answer, so chapter
+//     numbers (1 Boolean retrieval, 6 tf–idf, 8 evaluation) follow the printed book and should be re-checked.
+//   - Suarez & Woudhuysen, The Book: A Global History (2013), cited as a whole book; contents not retrieved.
+//   Courses
+//   - MIT 21L.015 Introduction to Media Studies, calendar read:
+//     https://ocw.mit.edu/courses/21l-015-introduction-to-media-studies-fall-2003/pages/calendar/
+//   - Michigan SI 633, history of the book from pre-Gutenberg to post-Google (search summary):
+//     https://open.umich.edu/find/open-educational-resources/information/si-633-cultural-material-history-book-pre-gutenberg-post-google
+//   - UCL HART0168 Civilizations of the Book (search summary; the page refused access):
+//     https://www.ucl.ac.uk/social-historical-sciences/hart0168-civilizations-book-indicative-weekly-topics-and-suggested-reading
+//   Standards and reference
+//   - ACRL Framework for Information Literacy: https://www.ala.org/acrl/standards/ilframework
+//   - Wikipedia “Media studies” (traditions by country): https://en.wikipedia.org/wiki/Media_studies
+//   Open material named in the items (read where marked, otherwise confirmed from search results only): The Red Record, Project Gutenberg 14977 (text read: its tables use the
+//     Chicago Tribune counts); feed weights of April 2023, README of github.com/twitter/the-algorithm-ml (read); Upworthy
+//     Research Archive, doi:10.1038/s41597-021-00934-7; Pierre-sur-Haute page views; Damascus hearing certificates;
+//     TK Labels, localcontexts.org; subject-heading change of 2021, ala.org; FCO 141, National Archives (UK).
+// Landmark papers: every DOI was checked at api.crossref.org. Hall 1973 was checked at the Birmingham repository and
+//   Darnton 1982 at Harvard DASH (search record). Crossref gives only first pages for Public Opinion Quarterly.
+// To re-check before writing: first issues of Ka Lama Hawaii, Te Karere o Nui Tireni and Iwe Irohin (2.8).
+//
+// Editing pass (December 2026). Compared with lists that the first draft had not used:
+//   - San José State INFO 256 Archives and Manuscripts, Fall 2021, weekly topics read (description, access and reference):
+//     https://ischoolapps.sjsu.edu/gss/ajax/showSheet.php?id=9914
+//   - Michigan SI 580 Understanding Records and Archives, Winter 2009, syllabus PDF read:
+//     https://openmich.www.lib.umich.edu/sites/default/files/downloads/SI580-Syllabus.pdf
+//   - Wikipedia “Influence of mass media” (theories named) and “Library and information science” (curriculum: reference,
+//     user studies, scholarly communication), both read; Croteau ch. 7 on inequality and representation.
+//   Added after the comparison: McLuhan, the public sphere and Fraser 1990, reporting as a tested hypothesis, access to
+//     public papers, protecting sources, representation, hostile media, licences and community radio, moral panics, the
+//     advert auction, who may use a library, the reference interview and Taylor 1968, finding aids, open access.
+//   Removed as duplicates of lessons planned beside this one: Vedic recitation (relig), copying mistakes (lit), silences in
+//     the archive (hist), reprinted passages (lit). Removed as second lessons on one idea: Yanagizawa-Drott 2014 (now
+//     inside 6.10), Klein et al. 2014 (inside 11.10), Li et al. 2018 (12.4) and Dittmar 2011 (printing is owned by tech).
+//
+// Left out, and why
+//   - Owned by existing collections and used in deps: printing, telegraph, radio and television as inventions (tech);
+//     writing systems and decipherment, stylometry, Zipf (ling); PageRank (stoch); contagion, long tail, echo chambers
+//     (soc); framing (behav); halftone and JPEG (art); kappa, screening tests (epi).
+//   - Left to the new collections planned beside this one: inverted indexes, record linkage and FAIR data, dark
+//     patterns and the 2014 emotional contagion study, polling, content analysis as a method, advertising and brands,
+//     typefaces, film, network shutdowns, literary interpretation, general source criticism, press law in detail.
+//   - No instructions for making deceptive media or running campaigns; hateful broadcasts are not quoted.
+//   - No reproduction of restricted Indigenous material. Lessons use only what communities have published themselves,
+//     and use invented records where a restriction has to be shown.
+//   - Left for later: palimpsests, fragment joining, signatures as a measure of literacy, press-freedom indices,
+//     checking big numbers and rates (epi and the planned survey and chart collections), concentration of ownership, feedback
+//     loops in recommenders (the social-influence result is soc-4.12), impact factors, metadata crosswalks, third-person effect.
+export default {
+  collection: 'media',
+  chapters: [
+    // ───────────────────────────────────────────────────────────── 1
+    {
+      n: 1,
+      title: 'Memory, marks and manuscripts',
+      summary: String.raw`Every medium keeps some things and drops others. Spoken traditions remake the past as they retell it, and drums can carry speech across a forest. Once words are written, copies multiply, travel under someone’s authority, and mostly vanish. This chapter compares ways of keeping a message and asks what we can still learn from what survived.`,
+      items: [
+        { num: '1.1', kind: 'Concept', name: 'What a medium keeps and what it drops', deps: [], refs: ['Croteau & Hoynes ch. 2', 'MIT 21L.015'],
+          pic: 'Send one market announcement by town crier, letter, poster, radio and group chat. Score each for reach, delay, tone of voice, reply and how long it lasts, then change the task from “warn everyone now” to “prove it in ten years” and watch the best choice change.' },
+        { num: '1.2', kind: 'Hypothesis', name: 'Media of time and media of space (Innis, contested)', deps: ['media-1.1'], refs: ['Croteau & Hoynes ch. 2'],
+          pic: 'Place clay, stone, papyrus, palm leaf, paper and radio on axes of durability and portability, then link each to dated states and temples. Look for cases that break Innis’s claim that durable media favour tradition and light media favour empire.' },
+        { num: '1.3', kind: 'Hypothesis', name: '“The medium is the message” (contested)', deps: ['media-1.1'], refs: ['McLuhan 1964, ch. 1', 'Croteau & Hoynes ch. 2'],
+          pic: 'Take one speech and move it between print, radio and television, changing the words or the medium one at a time. Judge which change alters pace, privacy and who may answer, then look for a case where law, money or habit explains more than the device does.' },
+        { num: '1.4', kind: 'Hypothesis', name: 'Living memory drops what no longer fits (contested)', deps: ['media-1.1'], refs: ['Goody & Watt 1963'],
+          pic: 'An invented lineage is retold each generation while its villages split and merge. Turn the pressure to match the present up or down, compare the last telling with a written copy of the first, then weigh cases where oral history kept events that writing missed.' },
+        { num: '1.5', kind: 'Phenomenon', name: 'Talking drums: why the phrases are long', deps: ['ling-1.15', 'info-1.6'], refs: ['Carrington 1949', 'Suarez & Woudhuysen'],
+          pic: 'Strip words to high and low tones, as on the Kele drums of the Congo described by John Carrington, and count how many words now sound alike. Add a stock phrase, such as the one for the moon that looks down at the earth, until only one meaning is left.' },
+        { num: '1.6', kind: 'Concept', name: 'Clay, bamboo, palm leaf or birch bark?', deps: ['tech-3.6', 'tech-3.7'], refs: ['Suarez & Woudhuysen'],
+          pic: 'Equip a scribe in Nineveh, Changsha, Madurai, Novgorod or Oaxaca: choose a surface for a tax list, a letter and a holy text. Local cost, weight and climate set the price and the chance that a museum finds it a thousand years later.' },
+        { num: '1.7', kind: 'Invention', name: 'The codex replaces the roll', deps: ['media-1.6'], refs: ['Suarez & Woudhuysen', 'Michigan SI 633'],
+          pic: 'Race to find five passages in a roll and in a codex, and count the turns. Then set the date marker on a century-by-century count of dated Greek books and test rival reasons for the change: price, handiness, or Christian habit.' },
+        { num: '1.8', kind: 'Method', name: 'Licensed to transmit: hearing certificates', deps: ['media-1.7', 'soc-2.1'], refs: ['Leder et al. 1996'],
+          pic: 'Notes in Damascus manuscripts of 1155–1349 record who heard a book read, from whom, when and where. Turn a set of modelled certificates into a chain of teachers and pupils, find a break or an impossible date, and see which women, children and craftsmen appear.' },
+        { num: '1.9', kind: 'Model', name: 'Estimating the works that are lost', deps: ['ecol-8.4', 'media-1.7'], refs: ['Kestemont et al. 2022'],
+          pic: 'Copy each of 200 invented tales a random number of times, then burn copies with a survival slider. Use only the tales left in one or two copies to guess how many vanished, and find the kind of loss that fools the estimate.' },
+        { num: '1.10', kind: 'Paper', name: 'The Consequences of Literacy',
+          paper: { authors: 'Jack Goody and Ian Watt', year: 1963, title: 'The Consequences of Literacy', venue: 'Comparative Studies in Society and History 5 (3): 304–345', doi: '10.1017/S0010417500001730' },
+          introduces: ['media-1.4'], deps: ['media-1.1', 'tech-3.6'], refs: [],
+          pic: 'Sort the essay’s claims about what alphabetic writing did to memory, logic and history into “shown”, “argued” and “assumed”. Then set each beside evidence from China, the Vai of Liberia and oral historians, and mark which claims need to be narrowed.' },
+        { num: '1.11', kind: 'Paper', name: 'Forgotten books',
+          paper: { authors: 'Mike Kestemont, Folgert Karsdorp, Elisabeth de Bruijn, Matthew Driscoll, Katarzyna A. Kapitan, Pádraig Ó Macháin, Daniel Sawyer, Remco Sleiderink and Anne Chao', year: 2022, title: 'Forgotten books: The application of unseen species models to the survival of culture', venue: 'Science 375 (6582): 765–769', doi: '10.1126/science.abl7655' },
+          introduces: ['media-1.9'], deps: ['ecol-8.4'], refs: [],
+          pic: 'Compare six medieval literatures by works and by surviving copies. Delete single-copy works one tradition at a time and see why Irish and Icelandic tales look safer than English ones; then test how the estimate reacts when a whole library burns.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 2
+    {
+      n: 2,
+      title: 'Print and its publics',
+      summary: String.raw`Print makes the first copy dear and the rest cheap. That simple fact shapes what is printed, for whom, and in which language. Presses in East Asia, Europe, the Ottoman lands, Africa, the Pacific and the Americas followed different paths. A book also passes through many hands, and one copy often reaches many readers and listeners.`,
+      items: [
+        { num: '2.1', kind: 'Model', name: 'The first copy and the thousandth', deps: ['tech-6.2', 'tech-6.3', 'tech-6.4'], refs: ['Croteau & Hoynes ch. 3'],
+          pic: 'Choose a scribe, carved blocks, movable type or a web page. Set the number of characters in the script, the print run and the chance of a reprint, and find where the cost curves cross. A long-lived text in Chinese can favour the block, even after type is known.' },
+        { num: '2.2', kind: 'Method', name: 'Reading a colophon, and spotting a false one', deps: ['media-2.1'], refs: ['Suarez & Woudhuysen'],
+          pic: 'Pull maker, place, date and patron out of end notes from Ashurbanipal’s tablets, the Diamond Sutra of 868 and early printed books. Then test an imprint of “Pierre Marteau, Cologne” against trade records: the publisher never existed, so ask who needed him.' },
+        { num: '2.3', kind: 'Model', name: 'The communications circuit of a book', deps: ['media-2.1'], refs: ['Darnton 1982'],
+          pic: 'Move a manuscript from author to publisher, printer, shipper, bookseller and reader. Block a road, raise a paper tax or add a pirate printer and see who loses money and what readers get; then redraw the circuit for an e-book or a self-published novel in Lagos.' },
+        { num: '2.4', kind: 'Phenomenon', name: 'One copy, many listeners', deps: ['media-2.3'], refs: ['Suarez & Woudhuysen'],
+          pic: 'Start with copies sold and add shared reading: a coffee-house in Cairo, a lector in a Cuban cigar factory, a teacher reading to a village. Change the literacy rate and the size of each circle to see when print reaches people who cannot read.' },
+        { num: '2.5', kind: 'Concept', name: 'The public sphere: who was let in? (contested)', deps: ['media-2.4'], refs: ['Habermas 1962', 'Fraser 1990'],
+          pic: 'Run a debate in a coffee-house of 1700: anybody may argue, and reasons count more than rank. Now check the door for women, servants, colonial subjects and the poor, let them open salons, papers and meetings of their own, and see whether one public or many brings more questions to light.' },
+        { num: '2.6', kind: 'Hypothesis', name: 'Print made the nation imaginable (Anderson, contested)', deps: ['media-2.4', 'ling-9.2'], refs: ['Anderson, Imagined Communities, 1983'],
+          pic: 'On an invented chain of dialects, printers seek the largest market. Watch a few print languages swallow the rest, then add empires, schools and several scripts. Check the pattern against Indonesian, Hindi–Urdu and Swiss cases and decide what print alone explains.' },
+        { num: '2.7', kind: 'Hypothesis', name: 'Did the Ottoman sultans ban print? (contested)', deps: ['tech-6.4', 'media-2.1'], refs: ['Schwartz 2017', 'Suarez & Woudhuysen'],
+          pic: 'Sort the evidence by date and distance: Hebrew printing in Istanbul in the 1490s, a decree of 1588, travellers’ tales, Müteferrika’s licence of 1727. Remove every source written long after the event and see how much of the famous ban is left.' },
+        { num: '2.8', kind: 'Concept', name: 'Newspapers in Cherokee, Hawaiian, Māori and Yoruba', deps: ['media-2.3'], refs: ['Suarez & Woudhuysen'],
+          pic: 'Compare the Cherokee Phoenix (1828), Ka Lama Hawaii (1834), Te Karere o Nui Tireni (1842) and Iwe Irohin (1859). For each, find who owned the press, who wrote, in which language and for which reader, and mark where a mission or state tool became a community’s own voice.' },
+        { num: '2.9', kind: 'Paper', name: 'What Is the History of Books?',
+          paper: { authors: 'Robert Darnton', year: 1982, title: 'What Is the History of Books?', venue: 'Daedalus 111 (3): 65–83', url: 'https://dash.harvard.edu/handle/1/3403038' },
+          introduces: ['media-2.3'], deps: ['tech-6.4'], refs: [],
+          pic: 'Follow the essay’s bookseller, Rigaud of Montpellier, as he orders Voltaire from Switzerland. Choose between a cheap risky shipment and a slow safe one, then compare your choices with the reasons Darnton found in the publisher’s letters.' },
+        { num: '2.10', kind: 'Paper', name: 'Rethinking the Public Sphere',
+          paper: { authors: 'Nancy Fraser', year: 1990, title: 'Rethinking the Public Sphere: A Contribution to the Critique of Actually Existing Democracy', venue: 'Social Text 25/26: 56–80', doi: '10.2307/466240' },
+          introduces: [], deps: ['media-2.5'], refs: [],
+          pic: 'Give an invented town one shared forum or several smaller ones besides. Set how unequal the speakers are and track which complaints ever become public business; then test Fraser’s claim that pretending to be equal is not the same as being so.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 3
+    {
+      n: 3,
+      title: 'Making the news',
+      summary: String.raw`News is not simply what happened. It is what somebody noticed, chose, checked, shaped and sent. The chapter puts the reader at the editor’s desk and then steps back to ask who gets quoted, which places are seen, and what fairness means when evidence is lopsided. It also shows how careful counting can turn a hostile record against itself, and how reporters test a suspicion, obtain papers and protect the people who talk to them.`,
+      items: [
+        { num: '3.1', kind: 'Concept', name: 'News values: why this story and not that one?', deps: [], refs: ['Croteau & Hoynes ch. 5', 'Harcup & O’Neill 2001'],
+          pic: 'Fill eight slots on a front page from thirty short reports. Your picks are scored for nearness, conflict, surprise, power and good news; then a reader in Nairobi, Lima or Seoul fills the same page and the two sets of values are compared.' },
+        { num: '3.2', kind: 'Concept', name: 'What makes a newspaper? Dibao, akhbarat, avvisi', deps: ['media-2.1'], refs: ['Suarez & Woudhuysen'],
+          pic: 'Test Chinese court gazettes, Mughal news reports, Venetian newsletters, Japanese kawaraban and Strasbourg’s Relation of 1605 for four features: regular, public, varied and current. Change the definition and watch the “first newspaper” move across the map.' },
+        { num: '3.3', kind: 'Model', name: 'Gatekeepers: many gates between event and reader', deps: ['media-3.1'], refs: ['White 1950', 'Croteau & Hoynes ch. 5'],
+          pic: 'Send 1,000 invented events through reporter, agency, editor and audience ranking. Give each gate a small leaning and see how leanings multiply; then replace one gate by a crowd or a program and check whether the bias falls or merely moves.' },
+        { num: '3.4', kind: 'Method', name: 'The inverted pyramid: cut from the bottom', deps: ['media-3.1'], refs: ['UNESCO handbook'],
+          pic: 'Drag the sentences of a flood report into order, then let the space shrink line by line. See which facts a reader loses first, and compare the result with the same event told as a chronicle and as a human story.' },
+        { num: '3.5', kind: 'Hypothesis', name: 'Who reports the world? News flows (contested)', deps: ['media-3.3', 'tech-9.6'], refs: ['MacBride report 1980', 'Croteau & Hoynes ch. 10'],
+          pic: 'Route a story from Dakar to Bombay on the news map of about 1900, under the pact of 1870 by which Havas, Reuters and Wolff shared out the globe, and again through the Non-Aligned pool founded in 1975. Then judge both sides of the 1980 dispute: fairer balance, or cover for state control?' },
+        { num: '3.6', kind: 'Method', name: 'Who gets to speak? Counting quotations', deps: ['epi-2.9'], refs: ['Croteau & Hoynes ch. 7'],
+          pic: 'Mark every speaker in ten open news reports by role and, where stated, gender and place. Compare your marks with a second coder, then count voices by number and by words: an official and a witness may each speak once and get very different room.' },
+        { num: '3.7', kind: 'Concept', name: 'Objectivity: a method or a ritual? (contested)', deps: ['media-3.6', 'phil-6.7'], refs: ['Tuchman 1972', 'Croteau & Hoynes ch. 5'],
+          pic: 'Edit one report under three rules: quote both sides, weigh the evidence, or declare a viewpoint. A panel of modelled readers then estimates how settled the facts are; equal space makes a 97-to-3 question look open.' },
+        { num: '3.8', kind: 'Method', name: 'Counting from a hostile source: Ida B. Wells', deps: ['media-3.7'], refs: ['Wells 1895, The Red Record'],
+          pic: 'Use the tables in The Red Record (1895), built from counts printed in the Chicago Tribune. Group the recorded accusations and test the excuse then given for lynching against them; the numbers refute it. Names are treated as people, and no violent image is shown.' },
+        { num: '3.9', kind: 'Method', name: 'A story is a guess to be tested', deps: ['media-3.1', 'phil-6.7'], refs: ['Hunter, Story-Based Inquiry'],
+          pic: 'Start from an invented tip: “the new school was never built, yet the money is gone”. Write it as a claim that could be wrong, split it into parts, and choose which record, visit or person could sink each part. Reporters who only seek support print a false story.' },
+        { num: '3.10', kind: 'Method', name: 'Asking the state for its papers', deps: ['media-3.9'], refs: ['Right to Information Act 2005, India', 'UNESCO handbook'],
+          pic: 'Write a request for wage lists of a public works scheme: too broad is refused, too narrow misses the page. Appeal, then read the list aloud to the invented workers named on it, as villagers in Rajasthan did at public hearings from the 1990s, and count the wages nobody received.' },
+        { num: '3.11', kind: 'Principle', name: 'Protecting a source', deps: ['media-3.9'], refs: ['UNESCO handbook'],
+          pic: 'An invented nurse reports unsafe wards. Strike details from the draft until colleagues can no longer tell who spoke, and see how three harmless facts together point to one person. Then weigh what readers must be told about an unnamed source, and what must be agreed before the talk begins.' },
+        { num: '3.12', kind: 'Principle', name: 'Reporting without adding harm', deps: ['media-3.4'], refs: ['UNESCO handbook', 'WHO media guidance on suicide'],
+          pic: 'Revise a draft that names a child, exposes a survivor’s street and treats a suicide as a puzzle with one cause. Each change is weighed against what the public needs to know, and the result is checked against published guidance, including where to add help. Then a wrong name slips out: choose between a silent edit, a small note and a clear correction.' },
+        { num: '3.13', kind: 'Paper', name: 'The “Gate Keeper”',
+          paper: { authors: 'David Manning White', year: 1950, title: 'The “Gate Keeper”: A Case Study in the Selection of News', venue: 'Journalism Quarterly 27 (4): 383–390', doi: '10.1177/107769905002700403' },
+          introduces: ['media-3.3'], deps: ['media-3.1'], refs: [],
+          pic: 'Sit in for “Mr. Gates”, a wire editor who wrote a reason on each story he refused. Reject stories under a space limit, label your reasons as judgement or lack of room, and see how your labels shift as the deadline nears.' },
+        { num: '3.14', kind: 'Paper', name: 'The Structure of Foreign News',
+          paper: { authors: 'Johan Galtung and Mari Holmboe Ruge', year: 1965, title: 'The Structure of Foreign News: The Presentation of the Congo, Cuba and Cyprus Crises in Four Norwegian Newspapers', venue: 'Journal of Peace Research 2 (1): 64–90', doi: '10.1177/002234336500200104' },
+          introduces: ['media-3.1'], deps: [], refs: [],
+          pic: 'Score invented foreign events on the paper’s factors, such as nearness, clarity and elite people, and predict which are printed. Then drop factors one by one to find how few are needed, and test the claim that a weak score on one is made up by another.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 4
+    {
+      n: 4,
+      title: 'Checking claims',
+      summary: String.raw`Checking is a craft with a few strong habits. Ask what exactly is claimed, leave the page to see who is speaking, go back to the origin, and count independent witnesses only once. Pictures and videos need a place, a time and a first appearance. The chapter also shows the limits of tools: a detector can be good and still be wrong most of the time.`,
+      items: [
+        { num: '4.1', kind: 'Method', name: 'Which claims can be checked?', deps: ['ling-6.3'], refs: ['UNESCO handbook'],
+          pic: 'Split an invented speech into claims and sort them as fact, forecast, value or too vague. Rewrite a vague one until two people would accept the same evidence, and see how the verdict turns on a word such as “most” or “ever”.' },
+        { num: '4.2', kind: 'Method', name: 'Lateral reading: leave the page', deps: ['media-4.1'], refs: ['Wineburg & McGrew 2019', 'ACRL Framework'],
+          pic: 'Judge an unknown institute in a simulated web with a budget of two minutes. Spend time on its smart “About” page or open other tabs on its funders and critics, and compare how quickly each path reveals who is behind it.' },
+        { num: '4.3', kind: 'Method', name: 'Upstream: tracing a claim to its source', deps: ['media-4.1'], refs: ['ACRL Framework', 'VH3 ch. 2'],
+          pic: 'Follow “a lie is halfway round the world before the truth has got its boots on” back through dated texts. Step past Mark Twain, who gets the credit, to Jonathan Swift’s flying falsehood of 1710, and mark where wording, number or author changed.' },
+        { num: '4.4', alias: 'hist-5.2', name: 'Ten reports, one witness' },
+        { num: '4.5', kind: 'Method', name: 'Old picture, new caption', deps: ['media-4.3', 'tech-9.7'], refs: ['VH1 ch. 4', 'VH3 ch. 5'],
+          pic: 'A real picture from the public domain has gained false captions. Order its appearances by date, compare crops and mirror images, and find the earliest one with a named maker. A search that finds no older copy does not prove the picture is new.' },
+        { num: '4.6', kind: 'Method', name: 'Where and when was this taken?', deps: ['media-4.5', 'arch-9.2', 'geog-1.2'], refs: ['VH1 ch. 5'],
+          pic: 'Match a hill line, a minaret and a road bend with an open map, then use the length and direction of a shadow to limit the hour and season. Each clue shades out places and times; some shadows fit two dates. Only public landmarks are used, never private homes.' },
+        { num: '4.7', alias: 'design-12.6', name: 'Which came first? Fenton’s cannonballs' },
+        { num: '4.8', kind: 'Model', name: 'Why a good fake detector is often wrong', deps: ['phil-6.3', 'psych-2.6'], refs: ['VH3 ch. 6'],
+          pic: 'Set how rare faked videos are, how many fakes the detector catches and how many real ones it flags. With one fake in a thousand, most alarms are false; then let fakes change in style and watch yesterday’s accuracy fade.' },
+        { num: '4.9', kind: 'Invention', name: 'Content credentials: a signed history for a picture', deps: ['crypto-10.1', 'media-4.5'], refs: ['VH3 ch. 6'],
+          pic: 'Sign a photo at the camera, crop it, edit it and share it through a site that strips the record. See which step breaks the chain, and test four conclusions: the signature can show who vouched and what changed, but not that the scene was honest.' },
+        { num: '4.10', kind: 'Paper', name: 'Lateral Reading and the Nature of Expertise',
+          paper: { authors: 'Sam Wineburg and Sarah McGrew', year: 2019, title: 'Lateral Reading and the Nature of Expertise: Reading Less and Learning More When Evaluating Digital Information', venue: 'Teachers College Record 121 (11): 1–40', doi: '10.1177/016146811912101102' },
+          introduces: ['media-4.2'], deps: ['media-4.1'], refs: [],
+          pic: 'Compare modelled click paths of historians, students and fact-checkers on one task. Replay your own path beside them, count seconds spent on the first page, and ask what the study’s small samples can and cannot say about experts.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 5
+    {
+      n: 5,
+      title: 'Audiences and effects',
+      summary: String.raw`Do media tell people what to think, or only what to think about? Early scholars feared a strong, direct effect. Later work found active audiences, talk between friends, and effects that are real but often small. The chapter builds the main models, lets the reader break them, and ends with studies that use the uneven spread of broadcasting as a natural experiment.`,
+      items: [
+        { num: '5.1', kind: 'Definition', name: 'Reach, frequency and share', deps: [], refs: ['Croteau & Hoynes ch. 8'],
+          pic: 'Record what 100 invented households watch in a week. The same grid gives reach, frequency and share; move the threshold for “watched” from one minute to ten and see the ranking of programmes change, then see who a paper diary misses.' },
+        { num: '5.2', kind: 'Model', name: 'Two-step flow: from media to talk', deps: ['soc-2.1', 'soc-5.12'], refs: ['Katz 1957', 'Croteau & Hoynes ch. 9'],
+          pic: 'Send a message straight to everybody or through the best-informed people in a network. Move the opinion leaders, cut their links or let friends disagree, and find when talk carries further than the broadcast and when it stops it.' },
+        { num: '5.3', kind: 'Concept', name: 'Uses and gratifications: what people do with media', deps: ['media-5.1'], refs: ['Croteau & Hoynes ch. 8'],
+          pic: 'Keep a one-day diary of media use and tag each entry as news, company, escape, identity or habit. Compare the reason you gave before with the one after, and see why the same serial serves different needs in different homes.' },
+        { num: '5.4', kind: 'Model', name: 'Encoding and decoding: three readings of one message', deps: ['media-5.3'], refs: ['Hall 1973', 'Croteau & Hoynes ch. 8'],
+          pic: 'Read one invented strike report as a dominant, negotiated or oppositional reader. Pick the words each reader accepts or resists, then change the reader’s own history and see which readings the text makes easy, hard or nearly impossible.' },
+        { num: '5.5', kind: 'Method', name: 'Who appears, and as what?', deps: ['media-3.6', 'epi-2.9', 'exper-10.7'], refs: ['Croteau & Hoynes ch. 7', 'Global Media Monitoring Project 2020'], pic: 'Code the people in an invented week of news and drama by job, age, disability, region and whether they act or are acted upon. Compare with a census, then fix the counts and see that a cast can match the population and still give every migrant the same part.' },
+        { num: '5.6', kind: 'Model', name: 'Agenda-setting: what to think about', deps: ['media-3.1', 'causal-1.6'], refs: ['McCombs & Shaw 1972', 'Croteau & Hoynes ch. 9'],
+          pic: 'Give six issues space in the news and let voters rank their importance. Then turn on two other causes, real events and journalists who follow voters, and find a time lag or an experiment that tells the three apart.' },
+        { num: '5.7', kind: 'Method', name: 'Finding the frame of a story', deps: ['behav-3.3', 'media-3.4'], refs: ['Entman 1993'],
+          pic: 'Mark the problem, cause, judgement and remedy in three open reports about one flood. Rebuild a fourth with the same facts and another frame, and test which sentence, once removed, makes the frame collapse.' },
+        { num: '5.8', kind: 'Phenomenon', name: 'Both sides call the same report biased', deps: ['media-5.4'], refs: ['Vallone et al. 1985'],
+          pic: 'Two groups of invented fans rate one match report line by line. Strengthen their loyalty and watch both count more lines against their own team; then really tilt the report and find out whether complaints from both sides show that a story is fair.' },
+        { num: '5.9', kind: 'Hypothesis', name: 'The spiral of silence (contested)', deps: ['soc-6.6', 'soc-1.8'], refs: ['Croteau & Hoynes ch. 9'],
+          pic: 'People speak only if they think enough others agree. Let the news exaggerate one side and see a real majority fall quiet; then add a stubborn minority, close friends or anonymity and find when the spiral stops.' },
+        { num: '5.10', kind: 'Hypothesis', name: 'The knowledge gap', deps: ['media-5.1'], refs: ['Tichenor et al. 1970'],
+          pic: 'Two groups learn from the same health campaign at different speeds. Repeat it, simplify it, or show it on shared village sets as in India’s satellite trial of 1975–76, and see when the gap widens, closes or only seems to close because the quiz is too easy.' },
+        { num: '5.11', kind: 'Phenomenon', name: 'Parasocial bonds: a friend who cannot see you', deps: ['media-5.3'], refs: ['Horton & Wohl 1956'],
+          pic: 'Build a programme host from cues: eye contact, first names, private jokes, replies to viewers. Watch modelled closeness rise while contact stays one-sided, then add a paid endorsement and decide what the viewer is owed.' },
+        { num: '5.12', kind: 'Hypothesis', name: 'Cultivation: does heavy viewing colour the world?', deps: ['epi-4.6', 'media-5.1'], refs: ['Croteau & Hoynes ch. 9'],
+          pic: 'In invented survey data, heavy viewers guess that crime is more common. Hold age, income and neighbourhood fixed, or let fearful people stay in and watch more, and see how much of the link remains and which way it may run.' },
+        { num: '5.13', kind: 'Paper', name: 'The Agenda-Setting Function of Mass Media',
+          paper: { authors: 'Maxwell E. McCombs and Donald L. Shaw', year: 1972, title: 'The Agenda-Setting Function of Mass Media', venue: 'Public Opinion Quarterly 36 (2): 176–187', doi: '10.1086/267990' },
+          introduces: ['media-5.6'], deps: ['media-5.2'], refs: [],
+          pic: 'Rank issues for undecided voters of Chapel Hill in 1968 and compare your order with the order in the press. Swap single issues to see how a rank correlation over so few issues jumps, and why a high value does not say who led whom.' },
+        { num: '5.14', kind: 'Paper', name: 'Soap Operas and Fertility: Evidence from Brazil',
+          paper: { authors: 'Eliana La Ferrara, Alberto Chong and Suzanne Duryea', year: 2012, title: 'Soap Operas and Fertility: Evidence from Brazil', venue: 'American Economic Journal: Applied Economics 4 (4): 1–31', doi: '10.1257/app.4.4.1' },
+          introduces: [], deps: ['causal-6.10', 'media-5.11'], refs: [],
+          pic: 'Switch on a television signal in modelled districts in different years, as the Globo network reached Brazil, and compare births before and after. Add a trend that was already falling and see whether the comparison still finds the effect of small on-screen families.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 6
+    {
+      n: 6,
+      title: 'Propaganda and censorship',
+      summary: String.raw`Persuasion is part of public life; propaganda hides its aims, bends the evidence or shuts out other voices. The line is argued over, so the reader has to draw it. Control also has many forms: a ban, a delay, a licence, a flood of noise. The hardest cases, such as hate radio in Rwanda, are treated through evidence and competing studies, without repeating the words used.`,
+      items: [
+        { num: '6.1', kind: 'Concept', name: 'Persuasion, propaganda or public information?', deps: ['media-5.7'], refs: ['Croteau & Hoynes ch. 6', 'Lasswell 1927'],
+          pic: 'Sort real public-domain posters on vaccination, war loans, voting and colonial rule by four tests: open source, honest evidence, room for reply and whose interest. Move the boundary and find which cases you agree with only because you like the cause.' },
+        { num: '6.2', kind: 'Method', name: 'The seven devices of 1937', deps: ['media-6.1'], refs: ['Institute for Propaganda Analysis 1937'],
+          pic: 'Tag name-calling, glittering generalities, transfer, testimonial, plain folks, card stacking and bandwagon in posters from the Library of Congress. Apply the same tags to a message you support, and see that a device alone does not show a claim to be false.' },
+        { num: '6.3', kind: 'Model', name: 'Why propaganda must sometimes tell the truth', deps: ['phil-6.2', 'game-9.8', 'media-6.1'], refs: ['Croteau & Hoynes ch. 4'],
+          pic: 'A state station chooses how often to admit bad news; modelled listeners know this and update their beliefs. Raise the share of praise until nobody learns or listens, and find how one foreign station changes the best lie.' },
+        { num: '6.4', kind: 'Hypothesis', name: 'The propaganda model: five filters (contested)', deps: ['media-3.3'], refs: ['Herman & Chomsky 1988', 'Croteau & Hoynes ch. 3'],
+          pic: 'Pass matched stories through filters for ownership, advertising, sourcing, flak and ideology, and predict which get space. Then try rival accounts, such as audience taste or newsroom habit, and look for a pair of cases that would tell them apart.' },
+        { num: '6.5', kind: 'Concept', name: 'Fear, friction and flooding', deps: ['media-3.3'], refs: ['UNESCO handbook'],
+          pic: 'Hide one invented report from a public by threat, by slow access or by a flood of trivia. Compare who still finds it, who notices the control and what it costs; then add licences, tax on newsprint and self-censorship, which leaves no trace at all.' },
+        { num: '6.6', kind: 'Concept', name: 'Who may broadcast? State, market, public, community', deps: ['media-6.5', 'tech-11.5'], refs: ['Croteau & Hoynes ch. 4', 'O’Connor 2004'],
+          pic: 'Share ten frequencies in a mining valley among a state network, advertisers, a licence-funded public body and a miners’ union, as in Bolivia from the late 1940s. Follow a strike, a storm warning and a lullaby in Quechua through each, then see who can switch each station off.' },
+        { num: '6.7', kind: 'Concept', name: 'Lists of forbidden books', deps: ['media-6.5'], refs: ['Suarez & Woudhuysen'],
+          pic: 'Compare entries from the Roman Index, the Qianlong emperor’s inquiry and apartheid South Africa: author, reason, period, penalty. Sort by stated reason and then by who gained, and see how a list meant to erase books became a guide to them.' },
+        { num: '6.8', kind: 'Phenomenon', name: 'When a ban draws a crowd', deps: ['media-6.5', 'soc-5.8'], refs: ['Croteau & Hoynes ch. 4'],
+          pic: 'In April 2013 a French security service had a dull article on a radio station deleted; it became the most-read page of French Wikipedia. Study the jump in views, then set how many bans never make the news and see why famous failures mislead.' },
+        { num: '6.9', kind: 'Method', name: 'Samizdat: publishing with carbon paper', deps: ['media-2.3', 'media-6.5', 'soc-5.8'], refs: ['Chronicle of Current Events, 1968–1983'],
+          pic: 'Type a page with five carbons, hand copies on and ask each reader to retype. Balance speed, faded copies, errors and the risk of arrest, and see how a chain without a printer reaches thousands. Then compare it with cassettes and shared memory cards.' },
+        { num: '6.10', kind: 'Hypothesis', name: 'Did radio drive the killing in Rwanda? (contested)', deps: ['causal-6.1', 'media-5.6'], refs: ['Straus 2007', 'Yanagizawa-Drott 2014'],
+          pic: 'Set two careful studies side by side. In a sketch with invented villages, move a transmitter so that hills block its signal, then let the hills affect roads and wealth too: that is the first study’s problem. The second uses dates, places and interviews with perpetrators. Match each to what it can show, and separate “radio caused it all” from “radio had some effect”. No broadcast is quoted.' },
+        { num: '6.11', kind: 'Paper', name: 'How Censorship in China Allows Criticism…',
+          paper: { authors: 'Gary King, Jennifer Pan and Margaret E. Roberts', year: 2013, title: 'How Censorship in China Allows Government Criticism but Silences Collective Expression', venue: 'American Political Science Review 107 (2): 326–343', doi: '10.1017/S0003055413000014' },
+          introduces: [], deps: ['media-6.5', 'soc-8.1'], refs: [],
+          pic: 'Invented posts vary in two ways: critical or not, and likely to gather people or not. Look at which vanish, guess the censor’s rule, and find which mix of posts is needed to tell “stop criticism” from “stop crowds”.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 7
+    {
+      n: 7,
+      title: 'Rumour, misinformation and repair',
+      summary: String.raw`Not every false message is a lie, and not every rumour is foolish. Stories change as they are retold, repetition makes them feel true, and a correction seldom wipes the slate clean. Famous findings such as the backfire effect have themselves needed correcting. The chapter tests what helps, and why trust that was broken by real harm needs more than a fact-check.`,
+      items: [
+        { num: '7.1', kind: 'Concept', name: 'Mistake, lie or leak? Three kinds of bad information', deps: ['media-4.1'], refs: ['UNESCO handbook', 'VH3 introduction'],
+          pic: 'Place cases on a grid of false or true and meant or not meant to harm. A satire shared as fact, an honest error and a stolen private letter land in different boxes; add what you know of the sender and see how often intent stays unknown.' },
+        { num: '7.2', kind: 'Phenomenon', name: 'Levelling, sharpening, assimilation', deps: ['media-1.4'], refs: ['Allport & Postman 1946'],
+          pic: 'Pass a short report through ten modelled tellers who each keep only five details. Watch it grow shorter, sharper and closer to what tellers expect; then let them talk back and ask questions, as people outside the laboratory do.' },
+        { num: '7.3', kind: 'Event', name: 'Martians on the radio: 1938 and 1949 (contested)', deps: ['tech-11.5', 'media-4.4'], refs: ['Pooley & Socolow 2013'],
+          pic: 'Grade newspaper claims of mass panic in the United States in 1938 against audience estimates and the papers’ quarrel with radio. Then do the same for Quito in 1949, where a crowd did burn the station and people died, and explain why one tale is better supported.' },
+        { num: '7.4', kind: 'Model', name: 'Moral panic: how a scare is built (contested)', deps: ['media-3.3', 'media-7.1'], refs: ['Cohen 1972'],
+          pic: 'Begin with a scuffle between two youth groups, as at Clacton in 1964. Let papers exaggerate, experts warn, police patrol and new cases get noticed because people now look. Hold the real number of fights still, compare concern with harm, and ask when “panic” is an unfair name for a real worry.' },
+        { num: '7.5', kind: 'Phenomenon', name: 'The illusory truth effect', deps: ['psych-11.4', 'media-4.1'], refs: ['Hasher et al. 1977'],
+          pic: 'Rate odd trivia statements now and again after a break, some of them repeated. See whether repeats gain credit, even for facts you could have known, and try a rule that weakens the effect: judge accuracy the first time you meet a claim.' },
+        { num: '7.6', kind: 'Phenomenon', name: 'The continued influence effect', deps: ['psych-9.15', 'media-7.5'], refs: ['Lewandowsky et al. 2012'],
+          pic: 'Read invented bulletins about a warehouse fire, one of them later withdrawn, and answer questions. Compare a bare denial with one that offers another cause: the gap left by the retracted detail is what keeps pulling it back.' },
+        { num: '7.7', kind: 'Hypothesis', name: 'The backfire effect (contested)', deps: ['media-7.6', 'psych-12.8'], refs: ['Wood & Porter 2019'],
+          pic: 'Run many modelled trials in which a correction helps a little, does nothing or hurts. Pick only the striking results, as headlines do, and backfire looks common; pool all trials and compare with the large study that found almost none.' },
+        { num: '7.8', kind: 'Model', name: 'Inoculation against misleading tricks', deps: ['media-6.2', 'media-7.6'], refs: ['McGuire & Papageorgis 1961', 'Roozenbeek & van der Linden 2019'],
+          pic: 'Warn modelled readers about a trick with a weak dose, before or after they meet it. Track how protection fades and when a booster helps, and check the false alarms: a reader taught to doubt everything rejects true news as well.' },
+        { num: '7.9', kind: 'Model', name: 'Late corrections chase early rumours', deps: ['soc-5.9', 'soc-5.10', 'media-7.6'], refs: ['Lewandowsky et al. 2012'],
+          pic: 'Release a rumour in a network, then a correction hours later. Change the delay, the overlap of audiences and how willing people are to pass on each; often a dull correction reaches those who never saw the rumour.' },
+        { num: '7.10', kind: 'Phenomenon', name: 'The liar’s dividend', deps: ['media-4.8', 'phil-6.2'], refs: ['Schiff, Schiff & Bueno 2025'],
+          pic: 'A politician is caught in a true report and calls it fake. Raise the public’s belief that fakes are everywhere and see the denial gain power; swap text for video and compare with the survey experiments, where the trick worked for text but hardly for video.' },
+        { num: '7.11', kind: 'Concept', name: 'Rumours with a history: vaccines in Kano, 2003–04', deps: ['media-7.1'], refs: ['UNESCO handbook'],
+          pic: 'Order the events behind the polio vaccine boycott in northern Nigeria, among them an earlier disputed drug trial, politics abroad and local distrust. Choose replies such as a fact sheet, independent tests or trusted local leaders, and see which answer the reason for doubt.' },
+        { num: '7.12', kind: 'Paper', name: 'An Analysis of Rumor',
+          paper: { authors: 'Gordon W. Allport and Leo Postman', year: 1946, title: 'An Analysis of Rumor', venue: 'Public Opinion Quarterly 10 (4): 501–517', doi: '10.1086/265813' },
+          introduces: ['media-7.2'], deps: ['media-7.1'], refs: [],
+          pic: 'Test the paper’s rule that a rumour needs both importance and uncertainty: multiply the two, then add them, and see where the predictions part. Try it on dated wartime and disaster rumours, and list what the formula leaves out, such as trust.' },
+        { num: '7.13', kind: 'Paper', name: 'The spread of true and false news online',
+          paper: { authors: 'Soroush Vosoughi, Deb Roy and Sinan Aral', year: 2018, title: 'The spread of true and false news online', venue: 'Science 359 (6380): 1146–1151', doi: '10.1126/science.aap9559' },
+          introduces: [], deps: ['soc-5.8', 'media-4.1'], refs: [],
+          pic: 'Compare modelled cascades by size, depth and speed. False stories lead in the study’s sample of fact-checked claims; now change which claims get checked and see how far the result can be stretched to “lies always travel faster”.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 8
+    {
+      n: 8,
+      title: 'Platforms, feeds and attention',
+      summary: String.raw`When there is more to read than time to read it, choosing becomes the scarce skill. Feeds make that choice by predicting what we will do next. This chapter opens the box: the reader sets the weights, builds a recommender, moderates a queue and audits a system from outside. Strong claims about bubbles and radical feeds are set beside what field studies found.`,
+      items: [
+        { num: '8.1', kind: 'Concept', name: 'Attention is the scarce thing', deps: ['behav-8.7'], refs: ['Simon 1971', 'Croteau & Hoynes ch. 3'],
+          pic: 'Share sixty minutes among friends, news and fun while the number of posts grows a hundredfold. See what drops out, then add filters by time, friend, editor or prediction; each saves minutes and hides something different.' },
+        { num: '8.2', kind: 'Model', name: 'The auction behind an advert', deps: ['media-8.1', 'micro-13.13'], refs: ['Croteau & Hoynes ch. 3', 'VH3 ch. 9'],
+          pic: 'In the instant a page opens, let five invented advertisers bid for one reader. Hide or reveal her age, place and past searches and see price and winner change; then set a floor price, or sell by the topic of the page, and compare what publisher, middlemen and reader each get.' },
+        { num: '8.3', kind: 'Algorithm', name: 'Ranking a feed by predicted engagement', deps: ['stat-13.10', 'media-8.1'], refs: ['the-algorithm-ml README, April 2023'],
+          pic: 'Give twenty posts chances of a like, a reply or a report, and sort them with the weights Twitter published in April 2023: 0.5 for a like, 13.5 for a reply, −369 for a report. Change a weight and see which kind of post you have just rewarded.' },
+        { num: '8.4', kind: 'Algorithm', name: 'Collaborative filtering: people who liked this', deps: ['nla-1.8'], refs: ['Goldberg et al. 1992'],
+          pic: 'Rate ten films and fill a table with other people’s ratings from the open MovieLens data. Predict a gap from like-minded people or from a few hidden tastes, then arrive as a new user, or a lover of rare films, and see the method stumble.' },
+        { num: '8.5', kind: 'Hypothesis', name: 'The filter bubble (contested)', deps: ['soc-6.5', 'media-8.3'], refs: ['Croteau & Hoynes ch. 8'],
+          pic: 'Separate three causes of a one-sided news diet: who your friends are, what is ranked high, and what you click. Turn each off in a model, then compare the shares with published studies, which differ by platform, country and year.' },
+        { num: '8.6', kind: 'Method', name: 'Auditing a ranking from outside', deps: ['media-8.3', 'stat-6.17'], refs: ['Huszár et al. 2022'],
+          pic: 'You cannot see the code of an invented feed. Create test accounts that differ in one trait, collect what each is shown and compare with a feed in time order. Find how many accounts you need, and which trait you forgot to hold fixed.' },
+        { num: '8.7', kind: 'Method', name: 'Testing headlines: what a click rewards', deps: ['stat-6.17', 'media-3.1'], refs: ['Matias et al. 2021'],
+          pic: 'Guess the winner in real headline tests from the open Upworthy archive of 32,487 experiments. Then judge the same headlines by whether they match the story and whether readers would thank you, and see three measures pick three winners.' },
+        { num: '8.8', kind: 'Model', name: 'Moderation at scale: errors are certain', deps: ['psych-2.12', 'media-4.8'], refs: ['UNESCO handbook'],
+          pic: 'Set a removal threshold for a million invented posts. Each step trades harm left up against speech wrongly removed; then see errors rise in a language with few moderators, add an appeal route and choose which figures a platform should publish.' },
+        { num: '8.9', kind: 'Method', name: 'Crowd or campaign? Signs of coordination', deps: ['media-8.6', 'phil-6.3'], refs: ['VH3 ch. 3'],
+          pic: 'Compare posting times, wording and shared links in two invented bursts: a fan club and a hired campaign. Combine weak signs into a careful verdict; the fans look guilty on timing alone, and a wrong label can harm real people.' },
+        { num: '8.10', kind: 'Model', name: 'Forwarding limits as a brake', deps: ['soc-5.8', 'media-7.9'], refs: ['WhatsApp, 2018–2020'],
+          pic: 'Cap how many chats a message may be sent to at once: twenty, five, then one for messages already passed on many times, as WhatsApp did from 2018 to 2020. Vary group size and the share of people who forward again, and see when a cap ends a cascade, only slows it, or blocks a useful warning.' },
+        { num: '8.11', kind: 'Concept', name: 'An encyclopaedia by strangers', deps: ['soc-8.4', 'media-4.4'], refs: ['ACRL Framework', 'Giles 2005'],
+          pic: 'Replay the public edit history of a disputed article: additions, reverts, citations and talk. Try rules such as “cite a source”, “three reverts” or “editors only” and watch accuracy, speed and newcomers; then map which places have few articles, and few sources to cite.' },
+        { num: '8.12', kind: 'Paper', name: 'Using collaborative filtering to weave a Tapestry',
+          paper: { authors: 'David Goldberg, David Nichols, Brian M. Oki and Douglas Terry', year: 1992, title: 'Using collaborative filtering to weave an information tapestry', venue: 'Communications of the ACM 35 (12): 61–70', doi: '10.1145/138859.138867' },
+          introduces: ['media-8.4'], deps: [], refs: [],
+          pic: 'Write a filter for a crowded mailbox: “show what Ana replied to, but not what the list sent at night”. Compare filters you can read and mend with a learned one that you cannot, and see how both rely on somebody reading first.' },
+        { num: '8.13', kind: 'Paper', name: 'How do social media feed algorithms affect attitudes?',
+          paper: { authors: 'Andrew M. Guess, Neil Malhotra, Jennifer Pan, Pablo Barberá, Hunt Allcott, Taylor Brown and others', year: 2023, title: 'How do social media feed algorithms affect attitudes and behavior in an election campaign?', venue: 'Science 381 (6656): 398–404', doi: '10.1126/science.abp9364' },
+          introduces: [], deps: ['media-8.5', 'causal-1.5'], refs: [],
+          pic: 'Assign modelled users to a ranked or a time-ordered feed for three months. What they see changes a lot, their attitudes hardly at all; then ask what a trial on single users cannot catch, such as effects on whole societies or on what creators make.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 9
+    {
+      n: 9,
+      title: 'Libraries: naming and arranging',
+      summary: String.raw`A library is a set of promises: that a thing can be found by its author, its title or its subject, and that related things stand together. Keeping those promises means choosing names and classes, and each choice carries a view of the world. The reader shelves the same books by the schemes of Baghdad, Beijing, Dewey and the Kahnawà:ke Mohawk librarian Brian Deer, and sees what moves. The last question is who was let through the door.`,
+      items: [
+        { num: '9.1', kind: 'Concept', name: 'When is an antelope a document? (Briet)', deps: [], refs: ['Bawden & Robinson ch. 4'],
+          pic: 'Decide whether a star, a stone, a wild antelope, one in a zoo, a photo of it and a woven belt are documents. Try Suzanne Briet’s test of 1951, that a document is evidence arranged for use, and find your own hard case.' },
+        { num: '9.2', kind: 'Concept', name: 'Catalogues that tried to hold everything', deps: ['media-1.7'], refs: ['Suarez & Woudhuysen', 'Bawden & Robinson ch. 2'],
+          pic: 'Shelve the same twenty works by Ibn al-Nadīm’s ten discourses (Baghdad, 987), the four branches of the Siku Quanshu (Beijing, 1782) and a modern scheme. Follow one book, on medicine or on magic, and see what counted as central, minor or missing.' },
+        { num: '9.3', kind: 'Principle', name: 'Find, gather, choose: what a catalogue is for', deps: ['media-9.2'], refs: ['Cutter 1876', 'Bawden & Robinson ch. 6'],
+          pic: 'Three readers arrive: one knows the title, one wants all by an author, one wants a good beginner’s book. Add or remove entries on a card until all three succeed, following Charles Cutter’s aims of 1876, and count the cost of each extra card.' },
+        { num: '9.4', kind: 'Model', name: 'Work, expression, manifestation, item', deps: ['media-9.3'], refs: ['IFLA, FRBR 1998', 'Bawden & Robinson ch. 6'],
+          pic: 'Sort a pile of One Thousand and One Nights: Arabic texts, translations, a comic, a film, a coffee-stained copy. Group them on four levels, then answer “do you have it?” for a child, a translator and a restorer, who mean different things.' },
+        { num: '9.5', kind: 'Method', name: 'Dewey’s decimals: a number that is an address', deps: ['media-9.3'], refs: ['Bawden & Robinson ch. 6'],
+          pic: 'Build a shelf number digit by digit and see neighbours appear. Squeeze in a new subject without moving a single book, then try to place a work on the history of the mathematics of music, which has a right to three shelves.' },
+        { num: '9.6', kind: 'Method', name: 'Facets: Ranganathan’s colon', deps: ['media-9.5'], refs: ['Bawden & Robinson ch. 6'],
+          pic: 'Describe “treatment of rice blight in Kerala in the 1950s” by combining personality, matter, energy, space and time instead of looking it up in a list. Swap the order of facets and the whole shelf regroups; compare with the filters of a web shop.' },
+        { num: '9.7', kind: 'Phenomenon', name: 'Every classification has a point of view', deps: ['media-9.5', 'ling-6.11'], refs: ['Olson 2001'],
+          pic: 'Fill the religion class of an old Dewey table, where 220–280 serve Christianity and 290 all the rest. Give each tradition space by books, by believers or equally, and see which design is easy to defend and which still hides a choice.' },
+        { num: '9.8', kind: 'Method', name: 'Brian Deer’s classification and its heirs', deps: ['media-9.7'], refs: ['X̱wi7x̱wa Library, UBC'],
+          pic: 'Take published books on First Nations from a scheme that files them under early American history and shelve them by relations between nations, land and present life, as Kahnawà:ke Mohawk librarian Brian Deer proposed. See why libraries adapt it with local nations rather than copy it.' },
+        { num: '9.9', kind: 'Method', name: 'One author, thirty spellings', deps: ['media-9.4', 'ling-7.1'], refs: ['Bawden & Robinson ch. 6'],
+          pic: 'Decide which of Ibn Sīnā, Avicenna and ابن سينا, and which of two people named Wang Wei, belong together. Link names by dates and works, pick a form to show each reader, and watch a hasty merge give one person another’s books.' },
+        { num: '9.10', kind: 'Concept', name: 'Changing a subject heading', deps: ['media-9.7', 'media-9.3'], refs: ['Library of Congress 2016–2021'],
+          pic: 'Replace the heading “Illegal aliens”, as the Library of Congress did in 2021 after years of dispute. Weigh respect, common use, precision and old links; split one heading in two and see which books must be read again by a person.' },
+        { num: '9.11', kind: 'Principle', name: 'Five laws of library science', deps: ['media-9.3'], refs: ['Ranganathan 1931'],
+          pic: 'Run a small library for a year with S. R. Ranganathan’s five laws, from “books are for use” to “a library is a growing organism”. Set opening hours, open shelves, late fees and weeding, and find a week in which two laws pull apart.' },
+        { num: '9.12', kind: 'Concept', name: 'Who may come in, and what may they read?', deps: ['media-9.11'], refs: ['American Library Association, Library Bill of Rights', 'Tougaloo Nine, 1961'],
+          pic: 'Set rules on residence, fees, papers, opening hours and disputed titles, and send twelve invented readers to the door. Compare with Jackson, Mississippi, where nine Tougaloo College students were arrested in 1961 for reading in the library kept for whites, and decide who should settle a complaint about a book.' },
+        { num: '9.13', kind: 'Paper', name: 'The Power to Name',
+          paper: { authors: 'Hope A. Olson', year: 2001, title: 'The Power to Name: Representation in Library Catalogs', venue: 'Signs: Journal of Women in Culture and Society 26 (3): 639–668', doi: '10.1086/495624' },
+          introduces: ['media-9.7'], deps: ['media-9.3'], refs: [],
+          pic: 'Search a sample catalogue for “women physicians” and “physicians”. Find what is treated as normal and what gets a label, then rewrite ten headings by one rule and see whether the readers named in them can now find themselves.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 10
+    {
+      n: 10,
+      title: 'Searching and judging what you find',
+      summary: String.raw`A search is a guess about the words that somebody else used, and a good librarian helps to find the real question first. This chapter shows how to widen and narrow that guess, how to measure what was missed, and how citations lead from one work to the next. It then turns to what no search shows: garbled scans, languages left out, withdrawn papers still in use. A fluent machine answer needs the same care as any other source.`,
+      items: [
+        { num: '10.1', kind: 'Method', name: 'The question behind the question', deps: ['media-9.3'], refs: ['Taylor 1968', 'Bawden & Robinson ch. 9'],
+          pic: 'A visitor asks for “something on chemistry”. As the librarian, choose open or closed questions and find out that she wants to know whether two cleaning products are safe together. Count the turns, note where a hasty guess ends the talk, and keep what she told you private.' },
+        { num: '10.2', kind: 'Method', name: 'From a question to a query', deps: ['media-9.3'], refs: ['IIR ch. 1', 'ACRL Framework'],
+          pic: 'Turn “do street trees cool cities?” into blocks joined by AND, OR and NOT. Add synonyms, a second language or a subject heading and see which known papers come in or fall out; a careless NOT throws away the best one.' },
+        { num: '10.3', kind: 'Definition', name: 'Precision and recall', deps: ['psych-2.2', 'media-10.2'], refs: ['IIR ch. 8'],
+          pic: 'Slide a cut-off down a ranked list and count good results found, good results missed and junk. Then choose a cut-off for a pub quiz, a patent check and a medical review, and see why “accuracy” says almost nothing when relevant papers are rare.' },
+        { num: '10.4', kind: 'Model', name: 'Rare words weigh more: tf–idf', deps: ['ling-4.1', 'info-1.1'], refs: ['IIR ch. 6'],
+          pic: 'Score open texts by how often they use your words. Common words drown the signal until each word is divided by how many texts contain it; stuff a page with one word, or make it ten times longer, and mend the score.' },
+        { num: '10.5', kind: 'Phenomenon', name: 'What the scanner misread', deps: ['media-10.3', 'algo-7.8'], refs: ['ACRL Framework'],
+          pic: 'Search old newspaper scans for a name and compare the machine’s text with the page. Allow one or two wrong letters and watch false matches grow; then plot a “rise” of a word that is only a rise in scan quality or in the number of pages.' },
+        { num: '10.6', kind: 'Method', name: 'Citation chasing: backwards and forwards', deps: ['soc-2.2', 'media-4.3'], refs: ['Bawden & Robinson ch. 8', 'ACRL Framework'],
+          pic: 'From one good paper walk back through its references and forward through those who cite it. Compare the finds with a word search, and mark why a work is cited: as support, as method, or to be corrected. Counts treat all three alike.' },
+        { num: '10.7', kind: 'Law', name: 'Bradford’s law of scattering', deps: ['soc-4.7', 'ling-4.1'], refs: ['Bradford 1934', 'Bawden & Robinson ch. 8'],
+          pic: 'List journals by how many papers each has on a topic and cut the list into three parts with equal numbers of papers. The parts need ever more journals; use this to buy ten journals for a small library, then see which rare topics the purchase fails.' },
+        { num: '10.8', kind: 'Phenomenon', name: 'Retracted, and still cited', deps: ['media-10.6'], refs: ['ACRL Framework'],
+          pic: 'Use open Crossref retraction data to place each citation before or after the retraction notice. Read whether it warns or relies on the paper, trace a claim into a review, and test how a clearer notice or a tool in the writer’s software would change the curve.' },
+        { num: '10.9', kind: 'Phenomenon', name: 'Whose research can be found?', deps: ['media-10.2', 'media-9.7'], refs: ['ACRL Framework'],
+          pic: 'Search one question on cassava farming in an English-language index, SciELO, African Journals Online and a library catalogue. Compare languages, countries and paywalls, and see an “absence of evidence” shrink when the place you search changes.' },
+        { num: '10.10', kind: 'Method', name: 'Checking a machine’s answer against its sources', deps: ['media-4.2', 'media-10.6', 'ling-4.9'], refs: ['ACRL Framework'],
+          pic: 'A fluent invented answer has eight sentences and six references. Open each: one work does not exist, one says less than claimed, one is good. Mark every sentence as supported, stretched or unsupported, and decide what you may pass on.' },
+        { num: '10.11', kind: 'Paper', name: 'Citation Indexes for Science',
+          paper: { authors: 'Eugene Garfield', year: 1955, title: 'Citation Indexes for Science: A New Dimension in Documentation through Association of Ideas', venue: 'Science 122 (3159): 108–111', doi: '10.1126/science.122.3159.108' },
+          introduces: ['media-10.6'], deps: ['media-9.3'], refs: [],
+          pic: 'Build a small index on cards: under each old paper, write those that later cited it. Use it to find a criticism that no subject heading would show, which was Garfield’s aim, and see how the same cards can be misused to rank people.' },
+        { num: '10.12', kind: 'Paper', name: 'A Statistical Interpretation of Term Specificity',
+          paper: { authors: 'Karen Spärck Jones', year: 1972, title: 'A Statistical Interpretation of Term Specificity and Its Application in Retrieval', venue: 'Journal of Documentation 28 (1): 11–21', doi: '10.1108/eb026526' },
+          introduces: ['media-10.4'], deps: ['media-10.3'], refs: [],
+          pic: 'Run test queries on a small collection with all words equal, then with rare words weighted up. Draw precision against recall for both, and let the collection grow to see why a word’s weight should depend on the company it keeps.' },
+        { num: '10.13', kind: 'Paper', name: 'An evaluation of a full-text retrieval system',
+          paper: { authors: 'David C. Blair and M. E. Maron', year: 1985, title: 'An evaluation of retrieval effectiveness for a full-text document-retrieval system', venue: 'Communications of the ACM 28 (3): 289–299', doi: '10.1145/3166.3197' },
+          introduces: [], deps: ['media-10.3'], refs: [],
+          pic: 'Search a modelled legal file on an accident until you feel sure that you have three quarters of the relevant papers. Then sample the ones you never saw; the lawyers in the study had found about a fifth, because witnesses used words nobody had thought of.' },
+        { num: '10.14', kind: 'Paper', name: 'Question-Negotiation and Information Seeking',
+          paper: { authors: 'Robert S. Taylor', year: 1968, title: 'Question-Negotiation and Information Seeking in Libraries', venue: 'College & Research Libraries 29 (3): 178–194', doi: '10.5860/crl_29_03_178' },
+          introduces: ['media-10.1'], deps: ['media-9.3'], refs: [],
+          pic: 'Carry one need through Taylor’s four stages: a vague unease, a thought in the mind, a spoken question and one trimmed to fit the system. Edit each step and see what is lost, then compare how a librarian, a search box and a chat program win it back.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 11
+    {
+      n: 11,
+      title: 'Archives and lasting memory',
+      summary: String.raw`Archives keep the traces of acts, not only finished works. Archivists throw most things away, keep the rest in context, and decide with others who may see them. Some records were taken from the people they describe, and some are kept from them still. The second half is about survival: acid paper, dead formats, broken links and the use of many copies.`,
+      items: [
+        { num: '11.1', kind: 'Principle', name: 'Provenance and original order', deps: ['media-9.1'], refs: ['Millar ch. 11'],
+          pic: 'A clerk’s desk is emptied on the table: letters, drafts, receipts. Sort them by subject, then by who made them and how they were filed, and try to answer “who knew, and when?”. Only the second order keeps the evidence.' },
+        { num: '11.2', kind: 'Method', name: 'Appraisal: keep three boxes in a hundred', deps: ['media-11.1'], refs: ['Millar ch. 9'],
+          pic: 'Save three boxes out of a hundred from an invented city office, by legal need, sample, fame or likely use. Fifty years later the questions arrive, about rents, epidemics or a missing child, and show what each policy made unknowable.' },
+        { num: '11.3', kind: 'Method', name: 'The finding aid: from the whole to the part', deps: ['media-11.1', 'media-9.3'], refs: ['Millar ch. 11'],
+          pic: 'Describe forty boxes of an invented shipping firm with a budget of ten hours: one note on the whole, notes on each series, or a line for every letter. Three researchers then arrive with questions, and you see which level of detail helps whom and which boxes stay in the dark.' },
+        { num: '11.4', kind: 'Concept', name: 'Whose archive? Records moved by empires', deps: ['media-11.1', 'media-11.2', 'hist-11.10'], refs: ['FCO 141, National Archives (UK)'], pic: 'Files from many former British colonies were held out of sight until a case brought by Kenyan survivors led to their admission in 2011. Trace a file’s journey, then compare return, shared custody and copies by who can read it, correct it and pay for it.' },
+        { num: '11.5', kind: 'Principle', name: 'Community protocols and TK Labels', deps: ['media-11.4', 'media-9.8'], refs: ['Local Contexts'],
+          pic: 'Catalogue invented recordings whose makers’ community has set conditions by season, kinship or purpose. Compare a bare “public domain” tag with labels chosen by the community, and practise the first step, which is to ask. Labels inform; they do not replace law or consent.' },
+        { num: '11.6', kind: 'Concept', name: 'Open, closed or blacked out?', deps: ['media-11.2'], refs: ['Millar'],
+          pic: 'Decide on requests to read an invented secret-police file: by the person watched, by a historian, by an employer. Choose closure, redaction or access under several real models, such as the Stasi records law, and see how two harmless papers together can reveal a hidden name.' },
+        { num: '11.7', kind: 'Model', name: 'Slow fires: how fast paper dies', deps: ['kin-2.1'], refs: ['Millar ch. 10'],
+          pic: 'Set temperature, dampness and acid in a book store and project the strength of rag paper and of wood-pulp paper of 1880. Cool the room by five degrees or treat the acid; with a fixed budget, choose which books in Kolkata, Lima or Oslo to help first.' },
+        { num: '11.8', kind: 'Phenomenon', name: 'Dead formats: migrate or emulate?', deps: ['tech-11.15', 'media-11.1'], refs: ['Rothenberg 1995', 'Millar ch. 10'],
+          pic: 'Open a file from 1986 after thirty years: the disc, the drive, the program or the meaning of the codes may be gone. Move it to a new format again and again, or rebuild the old machine in software, and compare what each path loses and costs.' },
+        { num: '11.9', kind: 'Model', name: 'Lots of copies, checked often', deps: ['dist-8.12', 'crypto-5.6', 'prob-2.1.2'], refs: ['Maniatis et al. 2005', 'Millar ch. 10'],
+          pic: 'Keep three copies of an archive and let bits rot, staff err and one flood strike. Copies in one cellar die together, and unchecked copies fail in silence; tune number, distance and checks to find the cheapest plan that lasts a century.' },
+        { num: '11.10', kind: 'Phenomenon', name: 'Link rot and content drift', deps: ['tech-12.8', 'media-4.3'], refs: ['Klein et al. 2014'],
+          pic: 'Click the links in old articles: some are dead, others work but now say something else. Match each to the web-archive copy nearest in date, and see how a saved page can mix pieces from different days into one that never existed.' },
+        { num: '11.11', kind: 'Paper', name: 'Archives, Records, and Power',
+          paper: { authors: 'Joan M. Schwartz and Terry Cook', year: 2002, title: 'Archives, records, and power: The making of modern memory', venue: 'Archival Science 2 (1–2): 1–19', doi: '10.1007/BF02435628' },
+          introduces: [], deps: ['media-11.2', 'media-11.3'], refs: [],
+          pic: 'Write two honest catalogue notes for the same invented strike photographs, one as a police file and one as a union gift. Give both to modelled searchers, see which story each finds, and add a note that tells users what choices you made.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 12
+    {
+      n: 12,
+      title: 'Copyright, money and the commons',
+      summary: String.raw`Somebody has to be paid to write, print, report and preserve, and everybody gains when works are free to use. Copyright is one bargain between these aims, and it sits badly with works that belong to a people or were built by machines from millions of others. News faces the same puzzle: it is costly to gather, easy to copy, and missed when it is gone.`,
+      items: [
+        { num: '12.1', kind: 'Concept', name: 'What copyright covers: the words, not the idea', deps: [], refs: ['Bawden & Robinson ch. 12'],
+          pic: 'Compare pairs: the same recipe in other words, a traced map, a phone list, a plot retold, a photo of an old painting. Place each on the line between idea and expression, then switch the country and see hard cases such as the plain photo change sides.' },
+        { num: '12.2', kind: 'Event', name: 'From printers’ privileges to the Act of 1710', deps: ['media-2.3', 'media-6.7'], refs: ['Statute of Anne 1710'],
+          pic: 'Play a London stationer, an author, an Edinburgh reprinter and a reader before and after the Statute of Anne. Give each the rules in force and see who holds the right, for how long, and why its fourteen years, once renewable, alarmed the book trade.' },
+        { num: '12.3', kind: 'Method', name: 'Is it in the public domain? Ask where', deps: ['media-12.1'], refs: ['Bawden & Robinson ch. 12'],
+          pic: 'Enter author, dates and country for works by Rabindranath Tagore, Frida Kahlo and others. The term may be 60 years after death (India), 70 (much of Europe) or counted from publication (many United States cases). Kahlo is free in France, yet disputed at home in Mexico.' },
+        { num: '12.4', kind: 'Model', name: 'How long should copyright last?', deps: ['micro-10.4', 'micro-11.8', 'law-8.10'], refs: ['Landes & Posner 1989', 'Li, MacGarvie & Moser 2018'], pic: 'Slide the term from 0 to 150 years. Longer terms bring the maker a little more, worth less the later it comes, while readers pay more and reuse falls. Find the best term, then see it move with the discount rate, the cost of making and love of the work.' },
+        { num: '12.5', kind: 'Concept', name: 'Using a work without asking', deps: ['media-12.1'], refs: ['Marrakesh Treaty 2013'],
+          pic: 'Judge a parody, a quotation, a class copy, a thumbnail and a braille edition under open-ended fair use and under a closed list of exceptions. Then send the braille file abroad before and after the Marrakesh Treaty, made for blind and other print-disabled readers.' },
+        { num: '12.6', kind: 'Method', name: 'Mixing open licences', deps: ['media-12.3'], refs: ['Creative Commons 4.0'],
+          pic: 'Join a photo, a tune and a text under different Creative Commons licences into one lesson. The checker follows the conditions of credit, share-alike, no trade and no changes, shows which mixes are blocked, and helps to write a credit line that works.' },
+        { num: '12.7', kind: 'Phenomenon', name: 'Orphan works and the missing century', deps: ['media-12.4'], refs: ['Heald 2014'],
+          pic: 'Plot books now for sale by the decade in which they first appeared: old free ones and new ones are there, those between are scarce. Hunt for the owner of an invented 1948 novel, and compare silence, risk, a fee fund and an open licence after a real search.' },
+        { num: '12.8', kind: 'Concept', name: 'Shared designs, single authors: the carpets case', deps: ['media-12.1', 'media-11.5'], refs: ['Milpurrurru v Indofurn 1994'],
+          pic: 'Aboriginal artists sued in Australia after their designs were copied on carpets. Sort the harms into those the Copyright Act could see, such as lost sales, and those it saw poorly, such as a duty to one’s clan. Then compare how other laws try to name a group as holder.' },
+        { num: '12.9', kind: 'Hypothesis', name: 'May machines learn from every book? (contested)', deps: ['media-12.5', 'ling-4.9'], refs: ['UNESCO handbook'],
+          pic: 'Separate four acts: collecting copies, training, storing patterns and printing out a near copy. For each, weigh the case of writers, readers, model makers and small languages, and compare permission, opting out, payment and free research use by who gains and who is left out.' },
+        { num: '12.10', kind: 'Model', name: 'Who pays for the news?', deps: ['micro-12.8', 'micro-12.12', 'media-8.1'], refs: ['Croteau & Hoynes ch. 3'],
+          pic: 'Balance a small-town paper on adverts, subscriptions, a public grant or a rich owner. Move the small ads to a website and see the bundle fall apart, though readers are as many as before; each cure buys back reporters and brings its own pressure.' },
+        { num: '12.11', kind: 'Concept', name: 'Who pays for a journal?', deps: ['micro-12.8', 'media-10.9'], refs: ['Bawden & Robinson ch. 10', 'ACRL Framework'],
+          pic: 'Fund an invented journal by subscriptions, by fees from authors or by a public consortium, as SciELO is in Latin America. Send readers and authors from rich and poor universities and see who is shut out of reading and who of publishing; then add a journal that takes the fee and skips the review.' },
+        { num: '12.12', kind: 'Paper', name: 'The Political Economy of Government Responsiveness',
+          paper: { authors: 'Timothy Besley and Robin Burgess', year: 2002, title: 'The Political Economy of Government Responsiveness: Theory and Evidence from India', venue: 'The Quarterly Journal of Economics 117 (4): 1415–1451', doi: '10.1162/003355302320935061' },
+          introduces: [], deps: ['media-5.6', 'causal-6.10'], refs: [],
+          pic: 'Strike modelled Indian states with bad harvests and compare food relief where many or few people read newspapers. Add state income, voting and local-language papers one at a time, and see which story the data support and which link stays a guess.' },
+      ],
+    },
+  ],
+};

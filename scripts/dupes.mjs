@@ -17,14 +17,16 @@ const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').rep
 const linked = (a, b) => [a.deps, a.see].some((L) => L?.includes(b.id)) || [b.deps, b.see].some((L) => L?.includes(a.id));
 const T = nodes.map((it) => ({ it, t: new Set(norm(it.name)) })).filter((x) => x.t.size);
 const out = [];
-for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) {
-  const A = T[i], B = T[j];
-  if (A.it.col === B.it.col || linked(A.it, B.it)) continue;
-  if (only.size && !only.has(A.it.col) && !only.has(B.it.col)) continue;
+const mine = T.map((_, k) => k).filter((k) => !only.size || only.has(T[k].it.col)); // with names given, only pairs that touch them
+for (const m of mine) for (let k = only.size ? 0 : m + 1; k < T.length; k++) {
+  if (k === m || (k < m && only.has(T[k].it.col))) continue; // each pair once
+  const A = T[Math.min(m, k)], B = T[Math.max(m, k)];
+  if (A.it.col === B.it.col) continue;
   if (!all && book.has(A.it.col) && book.has(B.it.col)) continue;
   let inter = 0; for (const w of A.t) if (B.t.has(w)) inter++;
+  if (!inter) continue;
   const jac = inter / (A.t.size + B.t.size - inter);
-  if (jac >= min && (inter >= 2 || (jac === 1 && [...A.t][0].length > 5))) out.push({ jac, A: A.it, B: B.it });
+  if (jac >= min && (inter >= 2 || (jac === 1 && [...A.t][0].length > 5)) && !linked(A.it, B.it)) out.push({ jac, A: A.it, B: B.it });
 }
 out.sort((a, b) => b.jac - a.jac || a.A.id.localeCompare(b.A.id));
 const tag = (it) => `${it.id}${it.planned ? '' : '*'}`;

@@ -1,0 +1,468 @@
+// Syllabus — Accounting, Management and Organizations (curated course; see collection.js for references)
+//
+// Sources consulted (research pass, December 2026):
+//   Open textbooks (contents read from the online editions; FA = Financial, MA = Managerial, OB = Organizational Behavior)
+//   - OpenStax, Principles of Accounting 1: 1 Role of accounting … 3 Transactions, 4 Adjustment, 5 Accounting cycle,
+//     8 Fraud, controls and cash, 9 Receivables, 10 Inventory, 11 Long-term assets, 12–13 Liabilities, 14 Corporations,
+//     15 Partnerships, 16 Cash flows: https://openstax.org/books/principles-financial-accounting/pages/preface
+//   - OpenStax, Principles of Accounting 2: 2 Cost behaviour, 3 Cost–volume–profit, 4–6 Costing, 7 Budgeting, 8 Variances,
+//     9 Responsibility accounting, 10 Short-term decisions, 11 Capital budgeting, 12 Scorecards, 13 Sustainability:
+//     https://openstax.org/books/principles-managerial-accounting/pages/preface
+//   - OpenStax, Principles of Management; Organizational Behavior; Principles of Marketing; Entrepreneurship:
+//     https://openstax.org/books/principles-management/pages/preface
+//     https://openstax.org/books/organizational-behavior/pages/preface
+//     https://openstax.org/books/principles-marketing/pages/preface
+//     https://openstax.org/books/entrepreneurship/pages/preface
+//   Handbook
+//   - Edwards & Walker (eds), The Routledge Companion to Accounting History, 2nd ed. (2020), 29 chapters: ancient accounting,
+//     bookkeeping, management accounting, auditing, scandals, race, colonialism and indigenous peoples, religion, the state …
+//     https://www.routledge.com/The-Routledge-Companion-to-Accounting-History/Edwards-Walker/p/book/9781032236643
+//   Courses
+//   - MIT 15.501 Financial and Managerial Accounting (26 lectures):
+//     https://ocw.mit.edu/courses/15-501-introduction-to-financial-and-managerial-accounting-spring-2004/pages/calendar/
+//   - MIT 15.810 Marketing Management (segmentation, value to the customer, lifetime value, brand, price, distribution):
+//     https://ocw.mit.edu/courses/15-810-marketing-management-fall-2010/pages/calendar/
+//   - MIT 15.311 Organizational Processes (decision-making, structure, teams, ethics):
+//     https://ocw.mit.edu/courses/15-311-organizational-processes-fall-2003/pages/calendar/
+//   Second pass (independent review, December 2026), contents lists not used in the first draft:
+//   - Wharton/Coursera Introduction to Financial Accounting: https://www.coursera.org/learn/wharton-accounting
+//   - MIT 15.668 People and Organizations (design, political and cultural lenses, negotiation, change):
+//     https://ocw.mit.edu/courses/15-668-people-and-organizations-fall-2010/pages/calendar/
+//   - MIT 15.501 lectures 12 (deferred taxes), 17 (leases) and 21 (business combinations), read again.
+//   Special sources
+//   - Hoskin & Macve, LSE Economic History Working Paper 156/12, on the disputed evidence for Chinese double entry:
+//     https://www.lse.ac.uk/asset-library/information/wp160.pdf ; the four-column form in real shop books, WP 220:
+//     https://www.lse.ac.uk/asset-library/information/wp220.pdf
+//   - Englund on Ur III labour accounts, JNES 50 (1991), doi:10.1086/373514; tablets at https://cdli.earth
+//   - Pacioli in English: Geijsbeek, Ancient Double-Entry Bookkeeping (1914): https://archive.org/details/ancientdoubleent00geij
+//   - Arthashastra, tr. Shamasastry (1915): https://archive.org/details/kautilyasarthash00sham
+//   - Erie Railroad organization diagram (1855), Library of Congress: https://www.loc.gov/item/2017586274
+//   - Daimler-Benz Annual Report 1993 (net income DM 615 million under German rules, reconciliation to US GAAP):
+//     https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1993.pdf
+// Gaps filled after the comparison (absent from the standard textbooks): accounts outside Europe, disputed origins, errors
+//   a trial balance misses, the ledger as a graph, inflation accounting, what should not be priced, budget gaming,
+//   plantation accounts, field experiments on audit and management, endowments, cooperatives. Added in review: deferred tax,
+//   leases, carbon scopes, audit opinion, culture, hiring, negotiation, worker voice, five forces.
+// Covered by other new collections, so not repeated here: savings circles (econh, anthro), infant formula (nutr), Taylor’s pig
+//   iron (manuf), the 2005 Science paper on khipu (anthro; cited here in refs), hash-chained ledgers (crypto-5.14).
+// Left to existing collections (cited in deps): present value, NPV and IRR (fin-1), capital structure (fin-6), cost curves,
+//   price discrimination and bundling (micro-7, 10), moral hazard and agency (micro-13), GDP (macro-1), biases (behav),
+//   diffusion and structural holes (soc), clay tokens (ling-7.2), abacus (tech-3.8), long-run wages (bighist).
+// Left to other new collections: inventory policy, queues, scheduling and logistics (ops); lean, quality and reliability
+//   (manuf); company and contract law (law); firms, guilds and trade in economic history (econh); software teams and Conway’s
+//   law (se); logos and layout (design); news and advertising as media (media).
+// Deliberate omissions: national tax codes and payroll rules (local and short-lived), journal formats for every transaction
+//   type, partnership dissolution, process and job costing arithmetic, Huff’s shop model (close to demo-8.3),
+//   advertising-response curves (close to ode-1.6), personality tests and most consultants’ “grids” (no testable claim).
+// Landmark papers: each citation was checked against its Crossref record; Pacioli 1494 against the archive.org record of
+//   Geijsbeek’s translation. Crossref gives only the first page for Ball & Brown; the last page is from memory.
+//   Works cited only in refs (Holmström & Milgrom, DiMaggio & Powell, Weber & Camerer, Sackett et al. …) were mostly looked up in Crossref too.
+// Data checked: the 434/3 BC Parthenon account is translated on Attic Inscriptions Online (OR 145, CC BY-SA 3.0); the needle-shop
+//   plate is reported (press articles only) to be in the National Museum of China; find a museum record first (draw it afresh, do not copy a museum photograph).
+// Invented data are to be marked as invented in the lesson; named cases use published reports.
+export default {
+  collection: 'acct',
+  chapters: [
+    // ───────────────────────────────────────────────────────────── 1
+    {
+      n: 1,
+      title: 'Giving an account',
+      summary: String.raw`Accounting begins when one person looks after things for another and must explain what became of them. This chapter works with records people really left: clay tablets, split sticks, knotted cords, temple stones, monastery scrolls and merchants’ letters. Very different societies found the same few ideas: count what flows in and out, carry the balance forward, and let someone else check.`,
+      items: [
+        { num: '1.1', kind: 'Concept', name: 'Accountability: who answers to whom', deps: [], refs: ['OpenStax FA §1.1', 'Edwards & Walker ch. 2'],
+          pic: 'You lend a flock, a shop or a village fund to a steward and choose what the steward must report. Each missing report opens a loss that you cannot explain; find the shortest report that closes them all.' },
+        { num: '1.2', kind: 'Principle', name: 'Opening + in − out = closing', deps: ['acct-1.1'], refs: ['OpenStax FA §2.1'],
+          pic: 'Fill and drain a grain store day by day, then hide one of the four numbers. The other three give it back, unless grain was lost; decide from a physical count whether something is missing.' },
+        { num: '1.3', kind: 'Method', name: 'Money of account: adding unlike things', deps: ['macro-5.1', 'tech-3.10'], refs: ['Edwards & Walker ch. 4'],
+          pic: 'Add up a chest of cloth, silver and mixed coins by choosing one unit to count in. Switch between silver by weight, pounds–shillings–pence and strings of forty cowries, and see which totals survive a change of rates.' },
+        { num: '1.4', kind: 'Method', name: 'Labour accounts of Ur III', deps: ['acct-1.2', 'tech-3.6'], refs: ['Edwards & Walker ch. 4', 'Englund 1991'],
+          pic: 'Rebuild a foreman’s yearly account from tablets in the open CDLI database: workdays owed against workdays delivered. The deficit is carried into the next year, so raise the expected norm and watch a debt grow that no team can work off.' },
+        { num: '1.5', kind: 'Method', name: 'Accounts cut in stone: Athens pays for the Parthenon', deps: ['acct-1.1', 'acct-1.2'], refs: ['Edwards & Walker ch. 4'],
+          pic: 'Place the surviving lines of the Parthenon building accounts for one year, 434/3 BC (Attic Inscriptions Online, CC BY-SA), under balance from last year, income and spending. Mark what is lost, then decide what a citizen could and could not have checked.' },
+        { num: '1.6', kind: 'Invention', name: 'The split tally stick', deps: ['acct-1.1'], refs: ['Edwards & Walker ch. 27'],
+          pic: 'Cut notches for pounds, shillings and pence as the twelfth-century Dialogue of the Exchequer describes, then split the stick. Try to cheat by adding a notch to one half and see why the two halves give you away.' },
+        { num: '1.7', alias: 'anthro-10.5', name: 'Khipu: sums that travel upward' },
+        { num: '1.8', kind: 'Method', name: 'China’s four-column account (sì zhù)', deps: ['acct-1.2'], refs: ['Edwards & Walker ch. 5', 'Hoskin & Macve 2012'],
+          pic: 'Sort the entries of a monastery-style grain account into old balance, new receipts, outlays and present balance, modelled on tenth-century monastery accounts found at Dunhuang (figures invented). Hide a payment and find out which slips the four columns reveal and which they let through.' },
+        { num: '1.9', kind: 'Method', name: 'Settling with a distant agent: Geniza merchants', deps: ['acct-1.1', 'acct-1.3'], refs: ['Princeton Geniza Project'],
+          pic: 'Follow goods sent from Fustat to a partner overseas in eleventh-century letters of Jewish merchants (Princeton Geniza Project). Rebuild the account of sales from freight, tolls, broker and price, and choose which costs you would dispute.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 2
+    {
+      n: 2,
+      title: 'Double entry',
+      summary: String.raw`Every exchange has two sides, and double entry writes down both. The result is a web of accounts that must balance, which catches many slips but not all. Where the method began, and whether it helped to make capitalism, are still argued over; the evidence is here to weigh.`,
+      items: [
+        { num: '2.1', kind: 'Concept', name: 'The business is not its owner', deps: ['acct-1.1'], refs: ['OpenStax FA §3.1'],
+          pic: 'A baker pays rent, buys flour and takes bread home. Sort each event into household or bakery, then mix the two on purpose and watch the bakery’s profit stop meaning anything.' },
+        { num: '2.2', kind: 'Principle', name: 'The accounting equation', deps: ['acct-2.1'], refs: ['OpenStax FA §3.2'],
+          pic: 'Load a balance with what a firm has on one side and what it owes to lenders and owners on the other. Try to find a real event that tips it; every true event moves two weights at once.' },
+        { num: '2.3', kind: 'Definition', name: 'Accounts, debits and credits', deps: ['acct-2.2'], refs: ['OpenStax FA §3.5'],
+          pic: 'Drop increases and decreases on the left or right of each T-account until the whole ledger balances. The words debit and credit turn out to mean only left and right, and a bank statement shows them mirrored.' },
+        { num: '2.4', kind: 'Method', name: 'The journal entry', deps: ['acct-2.3'], refs: ['OpenStax FA §3.4–3.5'],
+          pic: 'Turn plain sentences, such as a goat sold on credit or a deposit taken for a wedding dress, into two-sided entries. A wrong choice still balances, so find out which statement it distorts.' },
+        { num: '2.5', kind: 'Method', name: 'Posting and the trial balance', deps: ['acct-2.4'], refs: ['OpenStax FA §3.5–3.6'],
+          pic: 'Carry a month of entries from journal to ledger and add both columns. When they disagree, bisect the ledger to trap the error in few checks. A gap that divides by nine hints at two swapped digits; see how far you can trust the hint.' },
+        { num: '2.6', kind: 'Phenomenon', name: 'Errors that still balance', deps: ['acct-2.5'], refs: ['OpenStax FA §3.6'],
+          pic: 'Plant one of six kinds of mistake: missing entry, doubled entry, wrong account, wrong amount on both sides, reversed sides, one-sided slip. Only one kind breaks the trial balance; design a second check that catches another.' },
+        { num: '2.7', kind: 'Proposition', name: 'A ledger is a network of flows', deps: ['acct-2.4', 'graph-1.9.6'], refs: ['OpenStax FA §3.4'],
+          pic: 'Draw accounts as nodes and entries as arrows of money. Send an amount around a closed loop and every balance stays the same; use this to see why balances alone can never recover the story of the transactions.' },
+        { num: '2.8', kind: 'Paper', name: 'Summa de arithmetica: the bookkeeping treatise',
+          paper: { authors: 'Luca Pacioli', year: 1494, title: 'Summa de arithmetica, geometria, proportioni et proportionalita (treatise “Particularis de computis et scripturis”)', venue: 'Venice: Paganino de Paganini; English translation in J. B. Geijsbeek, Ancient Double-Entry Bookkeeping (Denver, 1914)', url: 'https://archive.org/details/ancientdoubleent00geij' },
+          introduces: [], deps: ['acct-2.5'], refs: ['Edwards & Walker ch. 5'],
+          pic: 'Follow Pacioli’s advice with his three books, the waste book, journal and ledger, and record a Venetian merchant’s day. Compare his steps with a modern set of books and mark what he describes, omits, or says others already did.' },
+        { num: '2.9', kind: 'Hypothesis', name: 'Where did double entry begin? (contested)', deps: ['acct-2.5', 'acct-1.8'], refs: ['Lee 1977', 'Lall Nigam 1986; reply by Nobes 1987'],
+          pic: 'Score claims for Tuscany (the Farolfi ledger of 1299–1300), Genoa, Indian bahi-khata, Islamic state offices and China against one list: a dated original, two-sided entries, a balance check. Raise or lower the bar for “double entry”, separate surviving books from later reports, and see the verdict move.' },
+        { num: '2.10', kind: 'Method', name: 'Closing the Dragon Gate: Lóngmén books (contested)', deps: ['acct-1.8', 'acct-2.2'], refs: ['Hoskin & Macve 2012', 'Lin 1992'],
+          pic: 'Work out profit twice in the textbook version of a Shanxi merchant’s books: receipts less payments, and holdings less debts. The gate closes when both agree; then compare with what historians say surviving books really show.' },
+        { num: '2.11', kind: 'Hypothesis', name: 'Did double entry make capitalism? (contested)', deps: ['acct-2.9'], refs: ['Yamey 1949', 'Carruthers & Espeland 1991', 'Edwards & Walker ch. 17'],
+          pic: 'Sombart said that capitalism needs these books. Set his claim beside Yamey’s merchants, who often left ledgers unbalanced, and sort each piece of evidence: useful tool for decisions, persuasive show of order, or neither.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 3
+    {
+      n: 3,
+      title: 'Three statements, one story',
+      summary: String.raw`A ledger is too long to read, so it is folded into a few statements. One shows a moment, one a period, one the cash, and each figure must fit the others. The chapter shows why a firm can earn a profit and still run out of money, and why the same year can look good in one country and bad in another.`,
+      items: [
+        { num: '3.1', kind: 'Concept', name: 'The balance sheet', deps: ['acct-2.2'], refs: ['OpenStax FA §2.2–2.3'],
+          pic: 'Sort the possessions and debts of a food stall into a balance sheet as of one evening. Move the date by a day and see which lines jump; decide what valuable things never appear at all.' },
+        { num: '3.2', kind: 'Concept', name: 'The income statement', deps: ['acct-2.3'], refs: ['OpenStax FA §2.1, 6.6'],
+          pic: 'Pour a year of sales through costs, wages, interest and tax and watch what is left. Stop the pour at different levels to see how gross, operating and net profit answer different questions.' },
+        { num: '3.3', kind: 'Principle', name: 'Accrual: earned is not the same as paid', deps: ['acct-3.2'], refs: ['OpenStax FA §4.1'],
+          pic: 'Slide cash dates for a yearly rent, a season ticket and a late customer. The cash line jerks about while the accrual line follows the work done; find a case where the smoother line misleads.' },
+        { num: '3.4', kind: 'Method', name: 'Adjusting and closing the books at year-end', deps: ['acct-3.3', 'acct-2.5'], refs: ['OpenStax FA §4.2–4.4, 5.1–5.2'],
+          pic: 'Four things are unrecorded on the last day: used-up insurance, unpaid wages, wear on a van and work done but not billed. Add each entry, then empty the year’s income and costs into the owners’ share; skip one step and trace the error into next year.' },
+        { num: '3.5', kind: 'Method', name: 'The cash flow statement', deps: ['acct-3.1', 'acct-3.2'], refs: ['OpenStax FA §16.1–16.4'],
+          pic: 'Sort cash movements into operating, investing and financing, then rebuild the same operating figure by starting from profit. Every adjustment has a direction; get one sign wrong and the closing cash refuses to match.' },
+        { num: '3.6', kind: 'Principle', name: 'How the statements lock together', deps: ['acct-3.1', 'acct-3.2', 'acct-3.5'], refs: ['OpenStax FA §2.1'],
+          pic: 'Change one event, such as a loan, a sale on credit or a dividend, and follow it through all three statements. Then repair a damaged report in which one figure was altered, using only the links between them.' },
+        { num: '3.7', kind: 'Concept', name: 'Working capital and the cash cycle', deps: ['acct-3.5'], refs: ['OpenStax FA §5.3, 16.5'],
+          pic: 'Set how long stock sits, how fast customers pay and how long suppliers wait. The gap in days becomes money that must be found; push the gap below zero and see who is lending to whom.' },
+        { num: '3.8', kind: 'Paradox', name: 'Profitable and out of cash', deps: ['acct-3.7'], refs: ['OpenStax FA §16.1'],
+          pic: 'Grow a firm that earns a profit on every sale. Raise the growth rate until the bank balance dies while profit still climbs, and find the fastest growth it can pay for by itself.' },
+        { num: '3.9', kind: 'Method', name: 'Group accounts: removing sales to yourself', deps: ['acct-3.6'], refs: ['MIT 15.501, lecture 21'],
+          pic: 'Two sister firms sell the same goods back and forth and both report growth. Consolidate them, cancel what the group sold to itself, and see how much of the turnover was ever real.' },
+        { num: '3.10', kind: 'Event', name: 'Daimler-Benz 1993: one year, two results', deps: ['acct-3.2', 'acct-3.6'], refs: ['Daimler-Benz Annual Report 1993', 'Edwards & Walker ch. 8'],
+          pic: 'Walk through the 1993 reconciliation from a profit of DM 615 million under German rules to a net loss under American ones. Switch each adjustment on and off and decide which question each set of rules was built to answer.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 4
+    {
+      n: 4,
+      title: 'What is it worth, and when?',
+      summary: String.raw`Accounts look exact, but they rest on judgements about the future: how long a machine will last, who will pay, what a promise costs. Rules narrow the choices without removing them, and some promises, such as a long lease, were once kept off the page. The last lessons ask what happens when money itself shrinks, and what should not be given a price at all.`,
+      items: [
+        { num: '4.1', kind: 'Principle', name: 'Revenue recognition', deps: ['acct-3.3'], refs: ['OpenStax FA §9.1, 9.5'],
+          pic: 'Place a phone with a two-year contract, a gift card, a concert ticket and a half-built bridge on a time line of promises kept. Move the moment of sale and see how one contract makes either a record quarter or a dull one.' },
+        { num: '4.2', kind: 'Method', name: 'Inventory cost flow: FIFO, average, LIFO', deps: ['acct-3.2'], refs: ['OpenStax FA §10.1–10.4'],
+          pic: 'Buy the same sacks of rice at rising prices and sell half. Change only the assumed order of sale: the same rice gives three profits; then make prices fall and watch the ranking flip.' },
+        { num: '4.3', kind: 'Method', name: 'Depreciation: spreading a cost over time', deps: ['acct-3.3'], refs: ['OpenStax FA §11.3'],
+          pic: 'Spread a bus over its life in equal parts, front-loaded or by distance driven. Compare each path with resale prices, change the guessed lifetime, and find how much profit one guess can move.' },
+        { num: '4.4', kind: 'Principle', name: 'Expense it or capitalize it?', deps: ['acct-4.3'], refs: ['OpenStax FA §11.2'],
+          pic: 'Sort repairs, software, research and network fees into this year’s cost or a lasting asset. Then replay WorldCom’s 2001 choice with rounded published figures and see ordinary bills turn into profit.' },
+        { num: '4.5', kind: 'Concept', name: 'Deferred tax: two calendars for one profit', deps: ['acct-4.3'], refs: ['MIT 15.501, lecture 12', 'IAS 12'],
+          pic: 'Give one machine a slow lifetime in the published accounts and a fast one in the tax return. Fill the gap between the two tax figures year by year, see it drain away again, then keep buying machines and find when the tax put off never seems to fall due.' },
+        { num: '4.6', kind: 'Principle', name: 'Provisions and contingent liabilities', deps: ['acct-3.3', 'prob-1.6.1a', 'prob-2.2.3'], refs: ['OpenStax FA §12.3'],
+          pic: 'Give each lawsuit, warranty and clean-up duty a chance and a cost. Book it, disclose it or stay silent, then run a hundred possible futures and see when one big case and many small ones need different treatment.' },
+        { num: '4.7', kind: 'Principle', name: 'Leases: the debt that was not on the page', deps: ['acct-3.1', 'fin-1.9'], refs: ['MIT 15.501, lecture 17', 'IFRS 16'],
+          pic: 'Buy a delivery van with a loan, or rent it for the same years, and turn the rents into a debt with your own interest rate. Under old rules only one firm looks indebted; try to draft a contract that slips past a bright-line test, then judge it by who really controls the van.' },
+        { num: '4.8', kind: 'Principle', name: 'Historical cost or fair value?', deps: ['acct-3.1'], refs: ['OpenStax FA §3.1, 11.1', 'Edwards & Walker ch. 7'],
+          pic: 'Hold the same land, shares and odd-shaped factory through a boom and a crash under both rules. One is late, the other jumps; remove the market price and see how fair value becomes a model’s opinion.' },
+        { num: '4.9', kind: 'Concept', name: 'Goodwill: paying more than the parts', deps: ['acct-3.9', 'acct-4.8'], refs: ['OpenStax FA §11.4'],
+          pic: 'Buy a firm, value each part you can name, and see the rest become goodwill. Build the same brand yourself and nothing appears; then lower the forecast and decide when the goodwill should be written down.' },
+        { num: '4.10', kind: 'Method', name: 'Accounts when money is melting', deps: ['acct-3.6', 'macro-1.7', 'macro-5.8'], refs: ['IAS 29', 'Edwards & Walker ch. 7'],
+          pic: 'Run a shop through high inflation with published price indices for Argentina or Türkiye. Restate each line into year-end money and see an apparent profit turn into a loss, and who gains by holding debts.' },
+        { num: '4.11', kind: 'Paper', name: 'The Conservatism Principle and Asymmetric Timeliness',
+          paper: { authors: 'Sudipta Basu', year: 1997, title: 'The conservatism principle and the asymmetric timeliness of earnings', venue: 'Journal of Accounting and Economics 24 (1): 3–37', doi: '10.1016/S0165-4101(97)00014-1' },
+          introduces: [], deps: ['acct-4.6', 'fin-5.4'], refs: ['Edwards & Walker ch. 7'],
+          pic: 'Plot reported profit against share return in simulated firms and fit one line for good news and one for bad. Turn the prudence rule up and down and see the kink appear; bad news reaches the books first.' },
+        { num: '4.12', kind: 'Proposition', name: 'Over a whole life, profit equals cash', deps: ['acct-3.6', 'acct-4.3'], refs: ['OpenStax FA §4.1'],
+          pic: 'Run a food truck from purchase to sale under any depreciation, stock and credit rules you like. Yearly profits move, but their sum never does; use this to see that such choices shift time, not the total.' },
+        { num: '4.13', kind: 'Concept', name: 'What should not be priced: taonga and heritage', deps: ['acct-3.1', 'acct-4.8'], refs: ['Craig, Taonui & Wild 2012', 'Edwards & Walker ch. 23'],
+          pic: 'Compare how standards define an asset with how Māori scholars explain taonga, treasures held through kinship and duty. Test each word (control, benefit, measurable) and choose between a price, a description or silence; no taonga is valued here.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 5
+    {
+      n: 5,
+      title: 'Reading between the lines',
+      summary: String.raw`Reports are written by people who want something, and read by people who want something else. Ratios make firms comparable; statistics show which figures carry news and which are managed. The lessons use open filings and published studies, and keep asking how often a clever signal gives a false alarm.`,
+      items: [
+        { num: '5.1', kind: 'Method', name: 'Common-size statements: guess the industry', deps: ['acct-3.1', 'acct-3.2'], refs: ['OpenStax FA app. A'],
+          pic: 'Shrink six real filers from the SEC’s open data to percentages and remove their names. Match each to a bank, supermarket, airline, drug maker, power company or software firm, and say which line gave it away.' },
+        { num: '5.2', kind: 'Method', name: 'Can it pay? Liquidity and leverage ratios', deps: ['acct-5.1', 'acct-3.7'], refs: ['OpenStax FA §5.3, 16.5'],
+          pic: 'Hit three firms with the same bad quarter and see who can still pay. Then pay one bill on the last day of the year and watch a ratio improve although nothing about the firm is safer.' },
+        { num: '5.3', kind: 'Proposition', name: 'The DuPont identity', deps: ['acct-5.1', 'fin-6.9'], refs: ['OpenStax MA §12.3'],
+          pic: 'Break return on equity into margin, turnover and leverage. Steer a jeweller and a grocer to the same return by different routes, then find the one that rises only because the firm borrowed.' },
+        { num: '5.4', kind: 'Theorem', name: 'Residual income valuation', deps: ['acct-4.12', 'fin-1.5', 'fin-1.11'], refs: ['Ohlson 1995', 'OpenStax MA §12.3'],
+          pic: 'Value one firm by its dividends and by its book value plus future residual income. Bend the depreciation rule as you like: the two totals still agree, provided every gain and loss passes through profit.' },
+        { num: '5.5', kind: 'Paper', name: 'An Empirical Evaluation of Accounting Income Numbers',
+          paper: { authors: 'Ray Ball and Philip Brown', year: 1968, title: 'An Empirical Evaluation of Accounting Income Numbers', venue: 'Journal of Accounting Research 6 (2): 159–178', doi: '10.2307/2490232' },
+          introduces: [], deps: ['acct-3.2', 'fin-5.4'], refs: ['Edwards & Walker ch. 7'],
+          pic: 'Sort simulated firms by good or bad profit news and rebuild the paper’s famous fan of returns over the year. Measure how much of the news the market already knew before the announcement day.' },
+        { num: '5.6', kind: 'Paper', name: 'Financial Ratios and the Prediction of Bankruptcy',
+          paper: { authors: 'Edward I. Altman', year: 1968, title: 'Financial Ratios, Discriminant Analysis and the Prediction of Corporate Bankruptcy', venue: 'The Journal of Finance 23 (4): 589–609', doi: '10.1111/j.1540-6261.1968.tb00843.x' },
+          introduces: [], deps: ['acct-5.2', 'stat-6.5', 'epi-2.3'], refs: ['Beaver 1966'],
+          pic: 'Weigh five ratios into one score and move the cut-off between failed and surviving firms. Then change the share of firms that really fail from half to one in a hundred and count the false alarms.' },
+        { num: '5.7', kind: 'Paper', name: 'Do Stock Prices Fully Reflect Accruals and Cash Flows?',
+          paper: { authors: 'Richard G. Sloan', year: 1996, title: 'Do Stock Prices Fully Reflect Information in Accruals and Cash Flows About Future Earnings?', venue: 'The Accounting Review 71 (3): 289–315', doi: '10.2308/tar-9608042309' },
+          introduces: [], deps: ['acct-3.5', 'fin-5.1'], refs: ['OpenStax FA ch. 16'],
+          pic: 'Split profit into its cash part and its accrual part and forecast next year from each. Set how long each part lasts, then find the price error made by a reader who looks only at the bottom line.' },
+        { num: '5.8', kind: 'Phenomenon', name: 'The gap just below zero profit (contested)', deps: ['acct-3.4', 'stat-7.13'], refs: ['Burgstahler & Dichev 1997', 'OpenStax FA §9.4'],
+          pic: 'Build a histogram of firms’ profits and see too few small losses and too many small gains. Change the bin width, the scaling and the sample rule, and decide how much of the notch comes from managers and how much from method.' },
+        { num: '5.9', kind: 'Phenomenon', name: '“Adjusted” profit: the disappearing costs', deps: ['acct-3.2'], refs: ['OpenStax FA §9.4'],
+          pic: 'Start from a company’s official loss and tick off the costs it calls special. Follow the same “one-off” cost for five years, rebuild the bridge both ways, and write a rule that treats good and bad surprises alike.' },
+        { num: '5.10', kind: 'Phenomenon', name: 'Sustainability ratings that disagree', deps: ['acct-1.1', 'epi-2.9', 'micro-12.1'], refs: ['Berg, Kölbel & Rigobon 2022', 'OpenStax MA ch. 13'],
+          pic: 'Rate the same firms by choosing what to count, how to measure it and how to weigh it. Compare with a rival rater and split the disagreement into these three causes; the published study found an average correlation of only 0.54.' },
+        { num: '5.11', kind: 'Method', name: 'Carbon accounts: scopes 1, 2 and 3', deps: ['acct-3.9', 'energy-1.7'], refs: ['GHG Protocol Corporate Standard', 'OpenStax MA ch. 13'],
+          pic: 'Trace one loaf from field to bakery to shop and book each emission as own, bought power or somebody else’s. Add the firms together and find the tonnes counted twice; then outsource the oven and see which total falls although the air has not changed.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 6
+    {
+      n: 6,
+      title: 'What does it cost?',
+      summary: String.raw`Ask what a loaf, a surgery visit or a bus ride costs and the honest reply is: for which decision? Some costs move with volume, some are shared, and some are already spent. Dividing shared costs is always partly a choice, and a poor choice can make a firm drop its best product.`,
+      items: [
+        { num: '6.1', kind: 'Method', name: 'Cost behaviour: fixed, variable and stepped', deps: ['micro-7.11'], refs: ['OpenStax MA §2.2–2.3'],
+          pic: 'Fit a cost line to a clinic’s monthly bills with two extreme months, by eye and by least squares. Add a storm month and see which method breaks; then stretch the forecast past the point where a new building is needed.' },
+        { num: '6.2', kind: 'Model', name: 'Contribution margin and break-even', deps: ['acct-6.1'], refs: ['OpenStax MA §3.1–3.4'],
+          pic: 'Set price, cost per meal and rent for a canteen and find the plate that pays the last of the rent. Add a second dish and watch the single break-even point become a whole line of mixes.' },
+        { num: '6.3', kind: 'Method', name: 'Sharing overhead: every key has a bias', deps: ['acct-6.1', 'game-8.8'], refs: ['OpenStax MA §6.1'],
+          pic: 'Share the heating, rent and director of a community centre by area, hours, income or heads. Each key looks fair to somebody; try to find one that no group could call unreasonable.' },
+        { num: '6.4', kind: 'Method', name: 'Activity-based costing', deps: ['acct-6.3'], refs: ['OpenStax MA §6.2–6.4', 'MIT 15.501, lectures 23–24'],
+          pic: 'A pen factory makes plain blue pens and a few rare colours. Move the cost of set-ups, orders and checks from volume to activity and see which “profitable” pen was living off the other.' },
+        { num: '6.5', kind: 'Paradox', name: 'The death spiral of dropped products', deps: ['acct-6.3', 'micro-7.13'], refs: ['OpenStax MA §10.4'],
+          pic: 'Close the ward, bus route or product that shows a loss. Its share of overhead lands on the rest and makes the next one fail; find which cost figure would have stopped the spiral at the first step.' },
+        { num: '6.6', kind: 'Paradox', name: 'Making unsold goods raises profit', deps: ['acct-6.3', 'acct-4.2'], refs: ['OpenStax MA §6.5', 'Harris 1936'],
+          pic: 'Hold sales still and raise output. Under absorption costing profit climbs as fixed cost hides in the warehouse; switch to variable costing and the gain is gone, then guess what happens when the stock is finally sold.' },
+        { num: '6.7', kind: 'Method', name: 'Relevant costs: make, buy or refuse', deps: ['acct-6.1', 'micro-7.13', 'micro-1.2'], refs: ['OpenStax MA §10.1–10.5'],
+          pic: 'A special order offers less than the full cost. Strike out every figure that will be the same either way, add what you give up, and decide; then make the customer talk to your regular ones and decide again.' },
+        { num: '6.8', kind: 'Method', name: 'Target costing (genka kikaku)', deps: ['acct-6.4', 'acct-6.2'], refs: ['Kato 1993'],
+          pic: 'Begin with the price buyers will pay and the profit you need, and get the cost you are allowed. Trade parts of a bicycle against that ceiling at the drawing stage, then see how little can still be saved once production starts.' },
+        { num: '6.9', kind: 'Paper', name: 'Are Selling and Administrative Costs “Sticky”?',
+          paper: { authors: 'Mark C. Anderson, Rajiv D. Banker and Surya N. Janakiraman', year: 2003, title: 'Are Selling, General, and Administrative Costs “Sticky”?', venue: 'Journal of Accounting Research 41 (1): 47–63', doi: '10.1111/1475-679X.00095' },
+          introduces: [], deps: ['acct-6.1'], refs: [],
+          pic: 'Plot yearly changes in office costs against changes in sales for simulated firms, rising and falling years apart. Set how costly it is to dismiss and rehire people and see costs climb easily but come down slowly.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 7
+    {
+      n: 7,
+      title: 'Plans, budgets and targets',
+      summary: String.raw`A budget is a plan, a permission and a yardstick at once, and these three uses pull against each other. People respond to the numbers they are judged by, sometimes by doing better and sometimes by moving the numbers. The chapter also looks at control used against people, and at citizens who write the budget themselves.`,
+      items: [
+        { num: '7.1', kind: 'Method', name: 'The master budget', deps: ['acct-3.6', 'acct-6.1'], refs: ['OpenStax MA §7.1–7.3'],
+          pic: 'Start a school-uniform workshop’s plan from expected sales and let it drive cloth, hours, cash and a planned balance sheet. Shift the peak month and find where the first shortage appears.' },
+        { num: '7.2', kind: 'Method', name: 'Flexible budgets and variances', deps: ['acct-7.1'], refs: ['OpenStax MA §7.4, 8.1–8.5'],
+          pic: 'Overspending of 900 has several causes. Draw planned and actual cost as rectangles and split the gap into volume, price and quantity; then see a “good” price for cheap cloth cause a “bad” waste figure next door.' },
+        { num: '7.3', kind: 'Phenomenon', name: 'Budget padding and the ratchet', deps: ['acct-7.1', 'micro-13.10'], refs: ['Jensen 2003', 'OpenStax MA §7.5'],
+          pic: 'Play the manager who proposes a target, then the head office that sets next year’s from this year’s result. Discover why it pays to promise little and to hide a good year, and redraw the bonus line so that honesty wins.' },
+        { num: '7.4', kind: 'Phenomenon', name: 'Spend it or lose it: the year-end rush', deps: ['acct-7.1'], refs: ['Liebman & Mahoney 2017'],
+          pic: 'Run an office whose unspent money vanishes on the last day. Watch purchases crowd into the final week, compare with weekly United States federal contract data, and try carry-over rules that calm the rush.' },
+        { num: '7.5', kind: 'Concept', name: 'Responsibility centres and their yardsticks', deps: ['acct-7.2'], refs: ['OpenStax MA §9.1–9.4, 12.3'],
+          pic: 'Give each unit of a hospital group charge of costs, income, profit or investment. Judge one by its percentage return and it refuses a good project that would lower it; switch to residual income and see the choice reverse.' },
+        { num: '7.6', kind: 'Method', name: 'Transfer prices and where profit appears', deps: ['acct-7.5', 'acct-3.9'], refs: ['Tørsløv, Wier & Zucman 2022', 'OpenStax MA §9.4'],
+          pic: 'Set the price at which one part of a group sells to another in a different country. Group profit stays the same while the tax changes; compare profit per worker across countries in the open “missing profits” data.' },
+        { num: '7.7', kind: 'Method', name: 'The balanced scorecard', deps: ['acct-7.5'], refs: ['OpenStax MA §12.1–12.4'],
+          pic: 'Choose a few measures for a library beyond money: readers, processes, learning. Draw the causes you believe in, then test the links against simulated years and drop the measures that never predicted anything.' },
+        { num: '7.8', kind: 'Principle', name: 'Goodhart’s law: when a measure becomes a target', deps: ['acct-7.7', 'macro-9.10'], refs: ['Ridgway 1956', 'OpenStax MA §12.2'],
+          pic: 'Pick a measure that tracks good work well, then pay people for it. Watch the cloud of points bend as effort moves to the measure; add a second measure, a random check or a delay, and see which holds longest.' },
+        { num: '7.9', kind: 'Paper', name: 'Accounting in Service to Racism',
+          paper: { authors: 'Richard K. Fleischman and Thomas N. Tyson', year: 2004, title: 'Accounting in service to racism: monetizing slave property in the antebellum South', venue: 'Critical Perspectives on Accounting 15 (3): 376–399', doi: '10.1016/S1045-2354(03)00102-3' },
+          introduces: [], deps: ['acct-1.1', 'acct-4.13'], refs: ['Edwards & Walker ch. 22', 'Northup, Twelve Years a Slave (1853)'],
+          pic: 'Set the printed headings of Affleck’s plantation account book, such as the daily weight of cotton each named person picked, beside Solomon Northup’s 1853 testimony of the same weighing. Mark what each column records, what it was used for and what it hides; people are never priced in this lesson.' },
+        { num: '7.10', kind: 'Method', name: 'Participatory budgeting: Porto Alegre and after', deps: ['acct-7.1', 'polsci-8.2'], refs: ['Gonçalves 2014'],
+          pic: 'Share a city’s investment money between districts by need, population and votes, using rules like those begun in Porto Alegre in 1989. Change the weights or the turnout and see whose street gets its drain.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 8
+    {
+      n: 8,
+      title: 'Trust, audit and fraud',
+      summary: String.raw`Most accounts are honest, some are mistaken and a few are lies. Good systems make honesty easy: separate duties, matched records, and an outsider who looks at a well-chosen sample. You play the checker here, learn what each test can and cannot show, and see experiments on what makes auditors tell the truth.`,
+      items: [
+        { num: '8.1', kind: 'Principle', name: 'Separation of duties', deps: ['acct-1.1'], refs: ['OpenStax FA §8.2–8.3'],
+          pic: 'Share ordering, receiving, recording and paying among the staff of a small charity. Test which single person, and then which pair, could lose money unseen; find the cheapest arrangement for only three people.' },
+        { num: '8.2', kind: 'Method', name: 'Bank reconciliation', deps: ['acct-2.5'], refs: ['OpenStax FA §8.6'],
+          pic: 'Match a club’s cash book with its bank statement line by line. Late cheques and fees explain most of the gap; decide what the last unexplained line is, a slip of the pen, a timing gap or something to ask about.' },
+        { num: '8.3', kind: 'Method', name: 'Audit sampling and materiality', deps: ['acct-3.6', 'stat-6.17'], refs: ['Edwards & Walker ch. 10'],
+          pic: 'Decide how large an error would change a reader’s mind, then draw invoices at random or in proportion to value from ten thousand. Find the sample size for the risk you accept, and a tiny error that matters all the same.' },
+        { num: '8.4', kind: 'Concept', name: 'What an audit opinion promises, and what it does not', deps: ['acct-8.3'], refs: ['ISA 700 and ISA 570', 'Porter 1993'],
+          pic: 'Read six short case files and choose the report: clean, qualified, adverse, no opinion, or clean with a warning about survival. Then sort what readers believe a clean report means (no fraud, good investment, no failure) against what the auditor really signs.' },
+        { num: '8.5', kind: 'Concept', name: 'Kautilya’s forty ways of embezzlement', deps: ['acct-8.1'], refs: ['Arthashastra 2.8, tr. Shamasastry 1915'],
+          pic: 'Sort items from the Arthashastra’s ancient list into false date, false amount, false person and false measure. Pair each group with a modern check and see which cheats of the state store are still with us.' },
+        { num: '8.6', kind: 'Model', name: 'The fraud triangle (contested)', deps: ['acct-8.1'], refs: ['OpenStax FA §8.1', 'Morales, Gendron & Guénin-Paracini 2014'],
+          pic: 'Code published court cases for pressure, opportunity and excuse. Then code matched honest cases the same way and see how often the triangle appears there too; decide what it explains and what it only describes afterwards.' },
+        { num: '8.7', kind: 'Method', name: 'Benford’s law as an audit test', deps: ['prob-6.2.7', 'stat-7.10'], refs: ['Nigrini & Mittermaier 1997'],
+          pic: 'Compare first digits in city spending data, telephone numbers and prices ending in 99 with Benford’s curve. Honest data can fail and false data can pass; learn when the test is a reason to look and when it is noise.' },
+        { num: '8.8', kind: 'Paper', name: 'The Detection of Earnings Manipulation',
+          paper: { authors: 'Messod D. Beneish', year: 1999, title: 'The Detection of Earnings Manipulation', venue: 'Financial Analysts Journal 55 (5): 24–36', doi: '10.2469/faj.v55.n5.2296' },
+          introduces: [], deps: ['acct-5.7', 'stat-6.5'], refs: [],
+          pic: 'Compute the paper’s warning signs, such as sales growing slower than unpaid invoices, for a set of old filings. Move the alarm level and weigh the cost of a missed fraud against the cost of accusing an honest firm.' },
+        { num: '8.9', kind: 'Event', name: 'The cash that was not there: three cases', deps: ['acct-8.2'], refs: ['OpenStax FA §8.7', 'Edwards & Walker ch. 20'],
+          pic: 'Lay Parmalat 2003, Satyam 2009 and Wirecard 2020 side by side with published findings. Rank each piece of proof of cash by who produced it and how it travelled, and decide which independent check could have exposed each one sooner.' },
+        { num: '8.10', kind: 'Model', name: 'Why a Ponzi scheme must collapse', deps: ['fin-1.1', 'ode-1.6'], refs: ['OpenStax FA §8.1'],
+          pic: 'Change the promised return, the arrival of new savers and the wish to withdraw in an invented scheme. Nothing is earned, so watch promised and real money part; find which small change brings the end, and which warning signs a saver could see.' },
+        { num: '8.11', kind: 'Paper', name: 'Truth-telling by Third-party Auditors',
+          paper: { authors: 'Esther Duflo, Michael Greenstone, Rohini Pande and Nicholas Ryan', year: 2013, title: 'Truth-telling by Third-party Auditors and the Response of Polluting Firms: Experimental Evidence from India', venue: 'The Quarterly Journal of Economics 128 (4): 1499–1545', doi: '10.1093/qje/qjt024' },
+          introduces: [], deps: ['acct-8.3', 'causal-2.1', 'micro-13.10'], refs: [],
+          pic: 'Audit factories in Gujarat, first chosen and paid by the factory, then assigned at random, paid from a pool and re-checked. Compare the pile of readings just under the legal limit and see what each change does.' },
+        { num: '8.12', kind: 'Paper', name: 'Monitoring Corruption: a Field Experiment in Indonesia',
+          paper: { authors: 'Benjamin A. Olken', year: 2007, title: 'Monitoring Corruption: Evidence from a Field Experiment in Indonesia', venue: 'Journal of Political Economy 115 (2): 200–249', doi: '10.1086/517935' },
+          introduces: [], deps: ['acct-8.1', 'causal-2.2'], refs: [],
+          pic: 'Dig sample holes in a village road and compare the stone found with the stone billed. Assign sure audits or open village meetings at random across 600 projects and compare how much spending still goes missing.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 9
+    {
+      n: 9,
+      title: 'How organizations are built',
+      summary: String.raw`Why work inside an organization at all instead of buying everything from strangers? Once people gather, someone must divide the work, join it up again and decide who may decide. The chapter tests shapes and rules against each other, and shows that real organizations often copy, drift and muddle through.`,
+      items: [
+        { num: '9.1', kind: 'Principle', name: 'Division of labour and the Babbage principle', deps: ['micro-1.12'], refs: ['OpenStax Management ch. 3', 'Babbage 1832'], pic: 'Rebuild Babbage’s table of pin-making (free at Project Gutenberg) with its workers, times and wages. Give each step to the cheapest able hand, compare with one all-round worker, and set a boredom cost that reverses the gain.' },
+        { num: '9.2', kind: 'Paper', name: 'The Nature of the Firm',
+          paper: { authors: 'R. H. Coase', year: 1937, title: 'The Nature of the Firm', venue: 'Economica 4 (16): 386–405', doi: '10.1111/j.1468-0335.1937.tb00002.x' },
+          introduces: ['acct-9.3'], deps: ['micro-2.7'], refs: [],
+          pic: 'Bring tasks inside a film studio one at a time. Finding, bargaining and checking outside get cheaper to avoid, while managing inside gets harder; find the size where the next task costs the same either way.' },
+        { num: '9.3', kind: 'Concept', name: 'Make or buy: transaction costs and hold-up', deps: ['acct-6.7', 'micro-12.5', 'game-7.1'], refs: ['Coase 1937', 'OpenStax MA §10.3'],
+          pic: 'Build a factory that suits only one customer, then let the customer ask for a lower price. Vary how special the factory is and how much a contract can foresee, and choose between a spot sale, a long contract and one firm.' },
+        { num: '9.4', kind: 'Invention', name: 'The organization chart: Erie Railroad, 1855', deps: ['acct-9.1'], refs: ['Library of Congress, McCallum & Henshaw 1855'],
+          pic: 'Explore McCallum’s tree-shaped railway diagram in the Library of Congress scan, where the board is at the root. Send a report of a broken bridge along it, count the steps, and redraw it as a pyramid to see what changes.' },
+        { num: '9.5', kind: 'Model', name: 'Span of control and layers of managers', deps: ['acct-9.4'], refs: ['OpenStax Management ch. 10', 'Graicunas 1933'],
+          pic: 'Set how many people each manager looks after and see how many layers 5,000 workers need. Wide spans crowd the manager with relationships, narrow ones garble the message; look for the best span when tasks are simple or strange.' },
+        { num: '9.6', kind: 'Model', name: 'Functional, divisional and matrix forms', deps: ['acct-9.4', 'acct-7.5'], refs: ['OpenStax Management ch. 10', 'OpenStax OB ch. 16'],
+          pic: 'Group the same people by skill, by product or by both, then send in a stream of problems. Count the borders each problem crosses, and change the world from calm to restless to see the winner change.' },
+        { num: '9.7', kind: 'Model', name: 'Bureaucracy: Weber’s ideal type', deps: ['acct-9.4'], refs: ['OpenStax Management §3.5', 'Weber 1922'],
+          pic: 'Run a permit office by personal favour, by custom or by written rules. Measure speed, equal treatment and strange cases handled well; then add rules until fairness stops improving and the queue does not.' },
+        { num: '9.8', kind: 'Model', name: 'The garbage can model of decisions', deps: ['acct-9.7'], refs: ['Cohen, March & Olsen 1972'],
+          pic: 'Let problems, solutions, people and meetings drift through a university, as in the 1972 simulation. Count how many decisions solve a problem and how many happen while nobody looks, then change who may attend.' },
+        { num: '9.9', kind: 'Phenomenon', name: 'Why organizations grow alike (isomorphism)', deps: ['acct-9.7', 'soc-5.4'], refs: ['DiMaggio & Powell 1983', 'OpenStax OB ch. 15'],
+          pic: 'Start with varied hospitals and turn on law, imitation and shared training one by one. They grow alike even when nobody gains; look at a new policy on the map and guess which of the three pressures spread it.' },
+        { num: '9.10', kind: 'Concept', name: 'Organizational culture: the code nobody wrote', deps: ['acct-9.7', 'game-1.5'], refs: ['Weber & Camerer 2003', 'OpenStax Management §4.5'],
+          pic: 'Two teams each build a private shorthand for naming the same sixteen office pictures, as in a well-known merger experiment. Merge them, measure how much slower they become, and choose whose words survive or whether to start a new code together.' },
+        { num: '9.11', kind: 'Paper', name: 'Exploration and Exploitation in Organizational Learning',
+          paper: { authors: 'James G. March', year: 1991, title: 'Exploration and Exploitation in Organizational Learning', venue: 'Organization Science 2 (1): 71–87', doi: '10.1287/orsc.2.1.71' },
+          introduces: [], deps: ['acct-9.7'], refs: ['OpenStax Management ch. 18'],
+          pic: 'Rebuild March’s model, in which people learn from the organization’s code and the code learns from them. Teach newcomers faster and knowledge first rises, then freezes too early; find how much slowness and turnover helps.' },
+        { num: '9.12', kind: 'Paper', name: 'Does Management Matter? Evidence from India',
+          paper: { authors: 'Nicholas Bloom, Benn Eifert, Aprajit Mahajan, David McKenzie and John Roberts', year: 2013, title: 'Does Management Matter? Evidence from India', venue: 'The Quarterly Journal of Economics 128 (1): 1–51', doi: '10.1093/qje/qjs044' },
+          introduces: [], deps: ['causal-2.1', 'acct-7.2'], refs: [],
+          pic: 'Give randomly chosen textile plants near Mumbai help with stock lists, defect logs and upkeep. Follow defects, stock and output against the comparison plants, and ask with so few plants how sure you can be.' },
+        { num: '9.13', kind: 'Concept', name: 'Pyramids: control without ownership', deps: ['acct-3.9'], refs: ['La Porta et al. 1998', 'Bebchuk, Kraakman & Triantis 1999'],
+          pic: 'Stack companies so that a family holds just over half of each one below. Compute how little of the bottom firm’s profit it owns while still commanding it, then move profit between levels and see who pays.' },
+        { num: '9.14', kind: 'Concept', name: 'Endowments: waqf, temple and college', deps: ['fin-1.9', 'acct-1.1'], refs: ['Kuran 2001', 'South Indian Inscriptions vol. II'],
+          pic: 'Give an orchard or a sum of money for ever and let only the yield be spent. Compare rules from Ottoman waqf deeds, the Thanjavur temple inscriptions and a college fund, then change prices and needs and see when “for ever” becomes a trap.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 10
+    {
+      n: 10,
+      title: 'Pay, teams and leadership',
+      summary: String.raw`People do not work only for money, and money does not always do what its giver hopes. The chapter puts hiring, pay schemes, bargaining, famous workplace studies and popular theories to the test, and asks what happens when workers have a say. Some well-known stories shrink when the old data are read again, while quieter findings about safety and shared information hold up better.`,
+      items: [
+        { num: '10.1', kind: 'Method', name: 'Choosing people: interview, test or work sample?', deps: ['causal-3.10', 'psych-12.1'], refs: ['Sackett, Zhang, Berry & Lievens 2022', 'OpenStax Management ch. 11'],
+          pic: 'Hire ten of sixty invented applicants by free chat, by the same questions for all, by a test or by a work sample. Later see how each did, including those you refused; then judge your method from the hired alone, see its value look smaller, and check whom each method shuts out.' },
+        { num: '10.2', kind: 'Paper', name: 'Was There Really a Hawthorne Effect?',
+          paper: { authors: 'Steven D. Levitt and John A. List', year: 2011, title: 'Was There Really a Hawthorne Effect at the Hawthorne Plant? An Analysis of the Original Illumination Experiments', venue: 'American Economic Journal: Applied Economics 3 (1): 224–238', doi: '10.1257/app.3.1.224' },
+          introduces: [], deps: ['epi-6.1', 'causal-3.4'], refs: ['OpenStax Management §3.6'],
+          pic: 'Lights change on Sundays and output rises on Mondays. Separate lamp, weekday and season in data built like the factory’s, and see how much of the legend that attention alone raises output is left.' },
+        { num: '10.3', kind: 'Hypothesis', name: 'Maslow’s ladder of needs at work (contested)', deps: ['psych-12.1'], refs: ['OpenStax OB §7.2', 'Bridgman, Cummings & Ballard 2019'],
+          pic: 'Order your own needs, then compare with invented survey answers from several countries. See how rarely one fixed ladder fits everyone, and place the famous pyramid on a time line: Maslow’s 1943 article has no such drawing.' },
+        { num: '10.4', kind: 'Paper', name: 'Performance Pay and Productivity',
+          paper: { authors: 'Edward P. Lazear', year: 2000, title: 'Performance Pay and Productivity', venue: 'American Economic Review 90 (5): 1346–1361', doi: '10.1257/aer.90.5.1346' },
+          introduces: [], deps: ['micro-13.10', 'causal-3.4'], refs: ['OpenStax OB ch. 8'],
+          pic: 'Switch a windscreen fitter from hourly pay to pay per window. Average output jumps, but split it: part is the same people working faster, part is who stays and who joins; then watch the quality of the glass.' },
+        { num: '10.5', kind: 'Model', name: 'Many tasks, one bonus', deps: ['acct-7.8', 'micro-13.10'], refs: ['Holmström & Milgrom 1991'],
+          pic: 'A teacher divides effort between test scores and curiosity, and only one is easy to measure. Raise the bonus and curiosity drains away; find when a flat salary, or splitting the job in two, does better.' },
+        { num: '10.6', kind: 'Model', name: 'Tournaments: paying by rank', deps: ['game-1.3', 'micro-13.10'], refs: ['Lazear & Rosen 1981', 'OpenStax OB ch. 8'],
+          pic: 'Set the prize for promotion and the role of luck between two colleagues. A bigger gap draws more effort until helping stops and sabotage pays; tune the gap so that the office still works.' },
+        { num: '10.7', kind: 'Hypothesis', name: 'The Peter principle (contested)', deps: ['acct-10.6', 'stat-12.9'], refs: ['Benson, Li & Shue 2018'],
+          pic: 'Promote the best seller, the likely best manager or a random person, and follow the whole firm. Set how alike the two jobs are, and separate true misfit from last year’s luck wearing off.' },
+        { num: '10.8', kind: 'Phenomenon', name: 'Social loafing: the more hands, the less each pulls', deps: ['micro-12.10'], refs: ['Latané, Williams & Harkins 1979', 'OpenStax OB ch. 9'],
+          pic: 'Add people to a rope and compare the total pull with the sum of single pulls. Split the loss into poor timing and lower effort, as the later rope and shouting studies did, then make each pull visible.' },
+        { num: '10.9', kind: 'Phenomenon', name: 'The hidden profile: teams discuss what all know', deps: ['soc-7.2'], refs: ['Stasser & Titus 1985', 'OpenStax OB §6.6'],
+          pic: 'Three people choose a candidate, and the best one’s strengths are scattered among them. Let them talk freely and the shared facts win; change the order of speaking or give each a field to report and see the answer flip.' },
+        { num: '10.10', kind: 'Method', name: 'Negotiation: the pie is not fixed', deps: ['micro-1.8', 'game-7.1'], refs: ['Thompson 1991', 'OpenStax OB §14.4'],
+          pic: 'Settle start date, pay, place and training with a partner whose priorities you cannot see. Split every issue in the middle first; then ask, trade what matters less to you for what matters more, and plot how far both can move beyond the even split and who walks away at which point.' },
+        { num: '10.11', kind: 'Paper', name: 'Psychological Safety and Learning Behavior in Teams',
+          paper: { authors: 'Amy Edmondson', year: 1999, title: 'Psychological Safety and Learning Behavior in Work Teams', venue: 'Administrative Science Quarterly 44 (2): 350–383', doi: '10.2307/2666999' },
+          introduces: [], deps: ['psych-12.1'], refs: ['Edmondson 1996', 'OpenStax OB ch. 10'],
+          pic: 'Run factory work teams, like the 51 the paper studied, and set what it costs to admit a slip. The team with more reported errors may be the safer one; tell error rate from reporting rate and see which team learns faster.' },
+        { num: '10.12', kind: 'Phenomenon', name: 'The romance of leadership', deps: ['stat-12.9', 'psych-11.6'], refs: ['Meindl, Ehrlich & Dukerich 1985', 'OpenStax Management ch. 13'],
+          pic: 'Give a hundred identical firms lucky and unlucky years and read invented press notes about their chiefs. Replace the worst and the results improve by themselves; work out how many changes you need to see a real effect.' },
+        { num: '10.13', kind: 'Hypothesis', name: 'Measuring national culture at work (contested)', deps: ['psych-12.1', 'causal-4.4'], refs: ['McSweeney 2002', 'OpenStax Management §6.2–6.4'],
+          pic: 'Place invented workers from two countries on a “power distance” scale and see country averages differ while the people overlap widely. Try to predict one colleague from the flag, then list what one company’s staff survey cannot show.' },
+        { num: '10.14', kind: 'Hypothesis', name: 'Worker voice: unions, councils, board seats (contested)', deps: ['acct-9.7', 'micro-11.5'], refs: ['Freeman & Medoff 1984', 'Jäger, Schoefer & Heining 2021'],
+          pic: 'Take a complaint about unsafe shifts through four workplaces: leave or stay silent, a union, a works council, workers on the board. Track pay, quits and fixes, then predict what German board seats did to wages and investment and compare with the study built on a 1994 change in the law.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 11
+    {
+      n: 11,
+      title: 'Markets, customers and messages',
+      summary: String.raw`Marketing asks who might want a thing, what it is worth to them and how they will hear of it. Many of its rules can now be tested with open purchase records and field experiments. The results are often humbling: loyalty follows size, much advertising is hard to measure, and a good product does not always keep its own profit.`,
+      items: [
+        { num: '11.1', kind: 'Method', name: 'Value to the customer', deps: ['micro-1.2', 'micro-3.6'], refs: ['MIT 15.810, sessions 4 and 7', 'OpenStax Marketing ch. 1'],
+          pic: 'Work out what a solar lamp is worth to a family that now buys paraffin: next best choice, plus savings, minus effort and risk. Change the household and see one product have many values and only one price tag.' },
+        { num: '11.2', kind: 'Method', name: 'Segmentation: one market or many?', deps: ['acct-11.1', 'ml-22.1c'], refs: ['Smith 1956', 'OpenStax Marketing ch. 5'],
+          pic: 'Group anonymous shoppers from the open UCI Online Retail records by how recently, how often and how much they buy. Change the number of groups and the scale, and test whether the groups stay the same in the next half-year.' },
+        { num: '11.3', kind: 'Paper', name: 'Conjoint Measurement for Quantifying Judgmental Data',
+          paper: { authors: 'Paul E. Green and Vithala R. Rao', year: 1971, title: 'Conjoint Measurement for Quantifying Judgmental Data', venue: 'Journal of Marketing Research 8 (3): 355–363', doi: '10.1177/002224377100800312' },
+          introduces: [], deps: ['acct-11.1', 'stat-12.1'], refs: ['OpenStax Marketing ch. 6'],
+          pic: 'Rank a few bus services that differ in price, speed and seats. Your ranking is split into a value for each feature; predict your own next choice with it, and find an answer pattern that the adding rule cannot fit.' },
+        { num: '11.4', kind: 'Concept', name: 'Brands as promises: from Pompeii to Jinan', deps: ['micro-13.6'], refs: ['OpenStax Marketing ch. 9'],
+          pic: 'Compare the labelled fish-sauce jars of Umbricius Scaurus in Pompeii with the White Rabbit mark on the Song-dynasty printing plate of the Liu needle shop in Jinan. Then run a market with and without marks, let copies in, and see when quality survives.' },
+        { num: '11.5', kind: 'Law', name: 'Double jeopardy: small brands lose twice', deps: ['acct-11.2'], refs: ['Ehrenberg, Goodhardt & Barwise 1990'],
+          pic: 'Give shoppers a stable habit for each brand and count buyers and repeat buying. Small brands have fewer buyers who also buy a little less often; look for a true cult brand and see how rare the exception is.' },
+        { num: '11.6', kind: 'Method', name: 'Customer lifetime value', deps: ['fin-1.5', 'demo-2.4'], refs: ['MIT 15.810, session 4', 'Fader, Hardie & Lee 2005'],
+          pic: 'Set how much a subscriber brings, how many leave each month and what it cost to win them. Then let loyal and restless people be mixed: the average leaving rate falls by itself and the simple formula goes wrong.' },
+        { num: '11.7', kind: 'Paper', name: 'Consumer Heterogeneity and Paid Search Effectiveness',
+          paper: { authors: 'Thomas Blake, Chris Nosko and Steven Tadelis', year: 2015, title: 'Consumer Heterogeneity and Paid Search Effectiveness: A Large-Scale Field Experiment', venue: 'Econometrica 83 (1): 155–174', doi: '10.3982/ECTA12423' },
+          introduces: [], deps: ['causal-2.1', 'causal-6.10'], refs: ['Lewis & Rao 2015'],
+          pic: 'Turn off search adverts for a well-known site in random regions. Most visitors come anyway by the free link beneath; compare the return the click report claimed with the return the experiment shows.' },
+        { num: '11.8', kind: 'Method', name: 'Who gets the price of a cup of coffee?', deps: ['acct-6.1', 'micro-10.21'], refs: ['OpenStax Marketing chs. 17, 19'],
+          pic: 'Follow a coffee bean from an Ethiopian or Colombian farm to a café through mill, exporter, ship and roaster, and divide the cup’s price by step. Use the World Bank’s open monthly coffee prices, double the grower’s share, and see how little the cup must rise.' },
+        { num: '11.9', kind: 'Hypothesis', name: 'Where profit lives: the five forces (contested)', deps: ['micro-8.7', 'acct-5.3'], refs: ['Porter 1979; Rumelt 1991', 'OpenStax Management §8.4'], pic: 'Turn the power of rivals, newcomers, suppliers, buyers and substitutes for an airline and a soft-drink maker, and see who keeps the margin. Then split the returns of many invented firms into industry, firm and luck, as the later tests did, and decide how much the industry explains.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 12
+    {
+      n: 12,
+      title: 'Enterprise and sharing the surplus',
+      summary: String.raw`New ventures are bets made before the odds are known. This chapter follows them from the first test to the few that grow and the many that close. It gives equal room to the street stall and the cooperative, which are how much of the world does business, and to experiments on what really helps.`,
+      items: [
+        { num: '12.1', kind: 'Method', name: 'Testing a business idea', deps: ['acct-11.1', 'stat-6.17'], refs: ['Camuffo et al. 2020', 'OpenStax Entrepreneurship §10.1, 11.3'],
+          pic: 'Write down the riskiest assumption behind a repair café and buy a cheap test for it. Set in advance what result would stop you; then see how many bad ideas get through when friends are asked if they “like it”.' },
+        { num: '12.2', kind: 'Method', name: 'Unit economics and runway', deps: ['acct-6.2', 'acct-11.6', 'acct-3.8'], refs: ['OpenStax Entrepreneurship §9.4'],
+          pic: 'Set the monthly spending, the profit per customer and the growth of a delivery start-up. Read off the month when the money ends, and find out whether more customers save it or sink it faster.' },
+        { num: '12.3', kind: 'Method', name: 'The cap table: who owns what after each round', deps: ['acct-3.1'], refs: ['OpenStax Entrepreneurship §9.2'],
+          pic: 'Raise money in three rounds and watch founders’ slices shrink while the pie, you hope, grows. Add investors’ right to be paid first, sell the firm cheaply, and see who gets nothing although the price sounds large.' },
+        { num: '12.4', kind: 'Phenomenon', name: 'Venture returns: a few pay for all', deps: ['soc-4.8', 'acct-12.3'], refs: ['Kerr, Nanda & Rhodes-Kropf 2014'],
+          pic: 'Draw funds of twenty bets from a very unequal world of outcomes. Most funds sit below the average; change how many bets you make, and see why investors ask every firm to aim for the improbable.' },
+        { num: '12.5', kind: 'Phenomenon', name: 'Up or out: how young firms live and die', deps: ['demo-2.4', 'epi-6.8'], refs: ['Decker et al. 2014', 'OpenStax Entrepreneurship §10.2'],
+          pic: 'Follow each year’s new firms in the United States Census open business data. Split jobs by age and by size of firm, and see the claim that small firms create the jobs turn into a claim about young ones.' },
+        { num: '12.6', kind: 'Paper', name: 'Returns to Capital in Microenterprises',
+          paper: { authors: 'Suresh de Mel, David McKenzie and Christopher Woodruff', year: 2008, title: 'Returns to Capital in Microenterprises: Evidence from a Field Experiment', venue: 'The Quarterly Journal of Economics 123 (4): 1329–1372', doi: '10.1162/qjec.2008.123.4.1329' },
+          introduces: [], deps: ['causal-2.1', 'micro-7.2'], refs: [],
+          pic: 'Give random grants to tiny Sri Lankan firms and compare monthly profits. The gain per rupee beats bank interest by far; split the owners into women and men, ask why the results differ, and what the average hides.' },
+        { num: '12.7', kind: 'Paper', name: 'The Miracle of Microfinance?',
+          paper: { authors: 'Abhijit Banerjee, Esther Duflo, Rachel Glennerster and Cynthia Kinnan', year: 2015, title: 'The Miracle of Microfinance? Evidence from a Randomized Evaluation', venue: 'American Economic Journal: Applied Economics 7 (1): 22–53', doi: '10.1257/app.20130533' },
+          introduces: [], deps: ['causal-6.5', 'acct-12.6'], refs: ['Banerjee, Karlan & Zinman 2015'],
+          pic: 'Compare Hyderabad neighbourhoods that got a lender early with those that did not. Look at borrowing, business profits and household spending with their ranges, and choose the honest headline: miracle, disaster or modest tool.' },
+        { num: '12.8', kind: 'Paper', name: 'Teaching Personal Initiative Beats Traditional Training',
+          paper: { authors: 'Francisco Campos, Michael Frese, Markus Goldstein, Leonardo Iacovone, Hillary C. Johnson, David McKenzie and Mona Mensmann', year: 2017, title: 'Teaching personal initiative beats traditional training in boosting small business in West Africa', venue: 'Science 357 (6357): 1287–1290', doi: '10.1126/science.aan5329' },
+          introduces: [], deps: ['causal-2.1'], refs: [],
+          pic: 'Assign small-business owners in Togo to book-keeping lessons, initiative training or neither. Follow profits for two years with their uncertainty, and work out how long each course takes to pay back its cost.' },
+        { num: '12.9', kind: 'Concept', name: 'Cooperatives: one member, one vote', deps: ['acct-3.4', 'soc-8.4'], refs: ['Holyoake, History of the Rochdale Pioneers', 'OpenStax Entrepreneurship §3.2'],
+          pic: 'Share out one year’s surplus by shares, by purchases as at Rochdale, by milk as at Amul in Gujarat, or by work. See who gains under each rule, then vote on how much to keep for a new machine.' },
+        { num: '12.10', kind: 'Principle', name: 'Who bears the loss? Forms of enterprise', deps: ['acct-2.1', 'micro-13.9'], refs: ['OpenStax Entrepreneurship ch. 13', 'OpenStax FA ch. 15'],
+          pic: 'Send the same failed voyage through a sole trader, a partnership, an Islamic muḍāraba and a limited company. See whose house is at risk each time, and how limiting the loss changes the size of the next bet.' },
+        { num: '12.11', kind: 'Hypothesis', name: 'What is a business for? (contested)', deps: ['acct-1.1', 'acct-5.10', 'micro-12.1'], refs: ['OpenStax Management §5.6', 'OpenStax MA ch. 13'],
+          pic: 'Decide a plant closure as the voice of owners, workers, neighbours or future generations. Write the duty you would put in the company’s charter, then swap seats and see which outcomes your own rule now allows.' },
+      ],
+    },
+  ],
+};

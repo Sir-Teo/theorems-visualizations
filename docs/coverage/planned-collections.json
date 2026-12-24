@@ -1,0 +1,291 @@
+{
+  "purpose": "Collections planned after the reviewed coverage registry (version 0.3.0, 85 collections) was fixed. They hold planned inventories; the registry stays unchanged. Each has one primary planning domain and may serve others.",
+  "addedOn": "2026-12-24",
+  "collections": [
+    {
+      "id": "geom",
+      "domainId": "D01",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "elem",
+      "domainId": "D01",
+      "alsoDomainIds": [
+        "D19"
+      ]
+    },
+    {
+      "id": "cat",
+      "domainId": "D01",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "ag",
+      "domainId": "D01",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "recm",
+      "domainId": "D01",
+      "alsoDomainIds": [
+        "D30"
+      ]
+    },
+    {
+      "id": "exper",
+      "domainId": "D02",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "dviz",
+      "domainId": "D02",
+      "alsoDomainIds": [
+        "D25"
+      ]
+    },
+    {
+      "id": "os",
+      "domainId": "D03",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "net",
+      "domainId": "D03",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "db",
+      "domainId": "D03",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "se",
+      "domainId": "D03",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "hci",
+      "domainId": "D03",
+      "alsoDomainIds": [
+        "D25"
+      ]
+    },
+    {
+      "id": "nucl",
+      "domainId": "D04",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "plasma",
+      "domainId": "D04",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "bioph",
+      "domainId": "D04",
+      "alsoDomainIds": [
+        "D07"
+      ]
+    },
+    {
+      "id": "org",
+      "domainId": "D05",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "inorg",
+      "domainId": "D05",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "anal",
+      "domainId": "D05",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "ocean",
+      "domainId": "D06",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "hydro",
+      "domainId": "D06",
+      "alsoDomainIds": [
+        "D10"
+      ]
+    },
+    {
+      "id": "planet",
+      "domainId": "D04",
+      "alsoDomainIds": [
+        "D06"
+      ]
+    },
+    {
+      "id": "cell",
+      "domainId": "D07",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "biochem",
+      "domainId": "D07",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "mbio",
+      "domainId": "D07",
+      "alsoDomainIds": [
+        "D09"
+      ]
+    },
+    {
+      "id": "devo",
+      "domainId": "D07",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "plant",
+      "domainId": "D07",
+      "alsoDomainIds": [
+        "D10"
+      ]
+    },
+    {
+      "id": "zool",
+      "domainId": "D07",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "agri",
+      "domainId": "D10",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "nutr",
+      "domainId": "D09",
+      "alsoDomainIds": [
+        "D10"
+      ]
+    },
+    {
+      "id": "clin",
+      "domainId": "D09",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "anat",
+      "domainId": "D09",
+      "alsoDomainIds": [
+        "D30"
+      ]
+    },
+    {
+      "id": "civil",
+      "domainId": "D11",
+      "alsoDomainIds": [
+        "D12"
+      ]
+    },
+    {
+      "id": "cheme",
+      "domainId": "D11",
+      "alsoDomainIds": [
+        "D05"
+      ]
+    },
+    {
+      "id": "manuf",
+      "domainId": "D11",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "acct",
+      "domainId": "D14",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "ops",
+      "domainId": "D14",
+      "alsoDomainIds": [
+        "D01"
+      ]
+    },
+    {
+      "id": "econh",
+      "domainId": "D13",
+      "alsoDomainIds": [
+        "D20"
+      ]
+    },
+    {
+      "id": "law",
+      "domainId": "D16",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "intl",
+      "domainId": "D15",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "anthro",
+      "domainId": "D17",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "educ",
+      "domainId": "D19",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "sport",
+      "domainId": "D30",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "media",
+      "domainId": "D28",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "film",
+      "domainId": "D27",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "design",
+      "domainId": "D25",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "craft",
+      "domainId": "D29",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "hist",
+      "domainId": "D20",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "archaeo",
+      "domainId": "D20",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "lit",
+      "domainId": "D24",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "relig",
+      "domainId": "D22",
+      "alsoDomainIds": []
+    },
+    {
+      "id": "ethics",
+      "domainId": "D21",
+      "alsoDomainIds": []
+    }
+  ]
+}

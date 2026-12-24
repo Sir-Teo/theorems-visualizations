@@ -4,10 +4,10 @@ import { mkdtemp, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { loadRegistry } from '../scripts/lib.mjs';
-import { readCoverage, validateCoverage, validateBriefFiles, classificationReviewDigest, validateClassificationReviewFiles } from '../scripts/validate-coverage.mjs';
+import { readCoverage, readPlannedCollections, validatePlannedCollections, validateCoverage, validateBriefFiles, classificationReviewDigest, validateClassificationReviewFiles } from '../scripts/validate-coverage.mjs';
 
 const data = await readCoverage(), runtime = await loadRegistry();
-const ids = runtime.collections.map(x => x.id);
+const planned = await readPlannedCollections(), all = runtime.collections.map(x => x.id), ids = all.filter(id => !planned.some(p => p.id === id)); // the reviewed registry covers the first 85
 const validate = (d) => validateCoverage(d, ids, runtime.fields.length);
 function mutation(name, edit, expected) {
   test(name, () => {
@@ -20,6 +20,11 @@ test('registry matches actual collection metadata and all brief files', async ()
   assert.deepEqual(validate(data), []);
   assert.deepEqual(await validateBriefFiles(data), []);
   assert.deepEqual(await validateClassificationReviewFiles(data), []);
+});
+test('collections planned later have one known domain each and stay outside the reviewed registry', () => {
+  assert.equal(ids.length, 85); assert.deepEqual(validatePlannedCollections(planned, data.registry, all), []);
+  const bad = [...planned, planned[0], { id: 'pma', domainId: 'D01' }, { id: 'nowhere', domainId: 'D99' }], errors = validatePlannedCollections(bad, data.registry, all).join('; ');
+  for (const e of [/listed twice/, /already in the registry: pma/, /no folder: nowhere/, /unknown domain D99/]) assert.match(errors, e);
 });
 mutation('losing a collection primary is detected', d => {
   d.registry.collectionMappings = d.registry.collectionMappings.filter(x => x.collectionId !== 'pma');

@@ -206,6 +206,19 @@ export async function readCoverage(root = ROOT) {
   return { registry, inventory, sources, pilots };
 }
 
+/** Collections planned after the reviewed registry was fixed: each has one primary domain and none is in the registry. */
+export async function readPlannedCollections(root = ROOT) { return JSON.parse(await readFile(resolve(root, 'docs/coverage/planned-collections.json'), 'utf8')).collections; }
+export function validatePlannedCollections(planned, registry, runtimeIds) {
+  const errors = [], domains = new Set(registry.domains.map((d) => d.id)), mapped = new Set(registry.collectionMappings.map((m) => m.collectionId)), seen = new Set();
+  for (const p of planned) {
+    if (seen.has(p.id)) errors.push('planned collection listed twice: ' + p.id); seen.add(p.id);
+    if (mapped.has(p.id)) errors.push('planned collection is already in the registry: ' + p.id);
+    if (!runtimeIds.includes(p.id)) errors.push('planned collection has no folder: ' + p.id);
+    for (const d of [p.domainId, ...(p.alsoDomainIds ?? [])]) if (!domains.has(d)) errors.push(`planned collection ${p.id}: unknown domain ${d}`);
+  }
+  return errors;
+}
+
 export async function validateBriefFiles(data, root = ROOT) {
   const errors = [];
   for (const p of data.pilots.pilots) {
@@ -246,9 +259,9 @@ export async function validateClassificationReviewFiles(data,root=ROOT) {
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   try {
-    const [data, runtime] = await Promise.all([readCoverage(), loadRegistry()]);
+    const [data, runtime, planned] = await Promise.all([readCoverage(), loadRegistry(), readPlannedCollections()]), ids = runtime.collections.map(x => x.id), later = new Set(planned.map(p => p.id));
     const errors = runtime.problems.filter(x => x.level === 'error').map(x => x.where + ': ' + x.msg);
-    errors.push(...validateCoverage(data, runtime.collections.map(x => x.id), runtime.fields.length));
+    errors.push(...validateCoverage(data, ids.filter(id => !later.has(id)), runtime.fields.length), ...validatePlannedCollections(planned, data.registry, ids));
     errors.push(...await validateBriefFiles(data));
     errors.push(...await validateClassificationReviewFiles(data));
     if (errors.length) {

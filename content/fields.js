@@ -21,6 +21,7 @@ export default [
       { id: 'inference', title: 'Statistical inference' },
       { id: 'learning', title: 'Machine learning' },
       { id: 'causality', title: 'Causality' },
+      { id: 'practice', title: 'Measurement, design & display' },
     ],
   },
   {
@@ -32,6 +33,7 @@ export default [
       { id: 'information', title: 'Information & security' },
       { id: 'systems', title: 'Systems & languages' },
       { id: 'graphics', title: 'Geometry & graphics' },
+      { id: 'practice', title: 'Software in practice' },
     ],
   },
   {
@@ -43,6 +45,7 @@ export default [
       { id: 'quantum', title: 'Quantum physics' },
       { id: 'relativity', title: 'Relativity & astrophysics' },
       { id: 'continua', title: 'Continuum physics' },
+      { id: 'subatomic', title: 'Nuclei, particles & plasmas' },
     ],
   },
   {
@@ -52,6 +55,7 @@ export default [
       { id: 'physical', title: 'Physical chemistry' },
       { id: 'quantumchem', title: 'Quantum chemistry & structure' },
       { id: 'materials', title: 'Materials' },
+      { id: 'molecular', title: 'Organic, inorganic & analytical chemistry' },
     ],
   },
   {
@@ -61,6 +65,8 @@ export default [
       { id: 'solid', title: 'Solid Earth' },
       { id: 'climate', title: 'Atmosphere, ocean & climate' },
       { id: 'geography', title: 'Geography & cartography' },
+      { id: 'water', title: 'Oceans, water & soils' },
+      { id: 'planets', title: 'Planets' },
     ],
   },
   {
@@ -70,6 +76,8 @@ export default [
       { id: 'evolution', title: 'Evolution & ecology' },
       { id: 'neuro', title: 'Neuroscience' },
       { id: 'molecular', title: 'Molecular & systems biology' },
+      { id: 'organisms', title: 'Organisms & development' },
+      { id: 'food', title: 'Agriculture & food' },
     ],
   },
   {
@@ -80,6 +88,7 @@ export default [
       { id: 'pharmacology', title: 'Pharmacology' },
       { id: 'public', title: 'Epidemiology & evidence' },
       { id: 'technology', title: 'Medical technology' },
+      { id: 'clinical', title: 'Body, nutrition & clinical reasoning' },
     ],
   },
   {
@@ -89,6 +98,7 @@ export default [
       { id: 'signals', title: 'Signals, systems & control' },
       { id: 'electrical', title: 'Electrical & energy' },
       { id: 'mechanical', title: 'Mechanical, aerospace & robotics' },
+      { id: 'process', title: 'Civil, chemical & production engineering' },
     ],
   },
   {
@@ -99,6 +109,7 @@ export default [
       { id: 'macro', title: 'Macroeconomics' },
       { id: 'finance', title: 'Finance' },
       { id: 'strategy', title: 'Strategy & decisions' },
+      { id: 'business', title: 'Business, operations & development' },
     ],
   },
   {
@@ -109,6 +120,9 @@ export default [
       { id: 'society', title: 'Networks & society' },
       { id: 'politics', title: 'Politics & social choice' },
       { id: 'population', title: 'Population' },
+      { id: 'law', title: 'Law & international affairs' },
+      { id: 'culture', title: 'Culture, learning & everyday life' },
+      { id: 'media', title: 'Media & information' },
     ],
   },
   {
@@ -118,6 +132,8 @@ export default [
       { id: 'music', title: 'Music' },
       { id: 'visual', title: 'Visual art & colour' },
       { id: 'built', title: 'Architecture' },
+      { id: 'performance', title: 'Stage, dance & film' },
+      { id: 'design', title: 'Design & crafts' },
     ],
   },
   {
@@ -127,6 +143,8 @@ export default [
       { id: 'language', title: 'Language' },
       { id: 'philosophy', title: 'Philosophy & reasoning' },
       { id: 'history', title: 'History & technology' },
+      { id: 'past', title: 'History & archaeology' },
+      { id: 'texts', title: 'Literature & religion' },
     ],
   },
 ];

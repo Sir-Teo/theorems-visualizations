@@ -55,7 +55,7 @@ export function stateAt(name, { after = false } = {}) {
   const bytes = (file) => { const rel = path.relative(ROOT, path.resolve(ROOT, file)); return undone.reduce((b, t) => (Object.hasOwn(t.bindings, rel) ? original(rel, b, t.bindings[rel]) : b), fs.readFileSync(path.resolve(ROOT, file))); };
   const generated = (files = generatedTree()) => undone.reduce((now, t) => {
     assert.equal(hashes(now), t.data.after, 'complete generated tree after the step');
-    const was = Object.fromEntries(Object.entries(now).map(([k, b]) => [k, t.data.files[k] ? original(k, b, t.data.files[k]) : b]));
+    const was = Object.fromEntries(Object.entries(now).filter(([k]) => !t.data.added?.includes(k)).map(([k, b]) => [k, t.data.files[k] ? original(k, b, t.data.files[k]) : b]));
     assert.equal(hashes(was), t.data.before, 'complete generated tree before the step'); return was;
   }, files);
   const load = async () => {

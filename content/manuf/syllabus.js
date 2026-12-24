@@ -1,0 +1,540 @@
+// Syllabus — Manufacturing, Metrology and Reliability (curated course; see collection.js for references)
+//
+// Sources consulted (research pass, Dec 2026):
+//   Books and handbooks
+//   - Groover, Fundamentals of Modern Manufacturing, 4e: the 42 chapter titles read on the publisher’s companion site;
+//     “Groover ch. N” means this edition (numbers differ in later ones):
+//     https://bcs.wiley.com/he-bcs/Books?action=contents&itemId=0470467002&bcsId=5352
+//   - Kalpakjian & Schmid, Manufacturing Engineering and Technology, 7e, SI edition, full contents read (review pass):
+//     https://www.pearson.de/media/muster/toc/toc_9781292372891.pdf
+//   - ASQ Certified Reliability Engineer, Body of Knowledge map 2018, read (review pass):
+//     https://www.asq.org/cert/resource/docs/2017/2018_CRE_BOK_Map.pdf
+//   - Leach, Fundamental Principles of Engineering Nanometrology, 2e, chapter list (1 Introduction, 2 Some basics of
+//     measurement, 3 Instrument design principles, 4 Length traceability using interferometry, 5 Displacement,
+//     6 Surface topography instruments, 7 Scanning probe and particle beam, 8 Surface characterisation,
+//     9 Coordinate metrology, 10 Mass and force):
+//     https://www.perlego.com/book/1835601/fundamental-principles-of-engineering-nanometrology-pdf
+//   - Hopp & Spearman, Factory Physics, 3e, Part II (6 A science of manufacturing, 7 Basic factory dynamics,
+//     8 Variability basics, 9 The corrupting influence of variability, 10 Push and pull): seen through a search listing;
+//     https://en.wikipedia.org/wiki/Factory_Physics
+//   - NIST/SEMATECH e-Handbook of Statistical Methods, ch. 2 Measurement process characterization and ch. 8 Assessing
+//     product reliability, chapter pages read: https://www.itl.nist.gov/div898/handbook/mpc/mpc.htm and
+//     https://www.itl.nist.gov/div898/handbook/apr/apr.htm ; ch. 6 (process monitoring) cited at chapter level.
+//   - Rausand, Barros & Høyland, System Reliability Theory, 3e, chapter list (3 Failures and faults, 4 Qualitative
+//     analysis, 5 Probability distributions, 6 System analysis, 7 Importance metrics, 8 Dependent failures, 9 Maintenance,
+//     10 Counting processes, 11 Markov analysis, 12 Preventive maintenance, 13 Safety systems, 14 Data analysis,
+//     15 Bayesian analysis): https://www.perlego.com/book/2776836/system-reliability-theory-models-statistical-methods-and-applications-pdf
+//   - Wikipedia, List of manufacturing processes (page read, for coverage of process families):
+//     https://en.wikipedia.org/wiki/List_of_manufacturing_processes
+//   Courses
+//   - MIT 2.008 Design and Manufacturing II, Spring 2025 (injection moulding, thermoforming, cutting, variation and
+//     quality, statistical process control, layered manufacturing): https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2025/pages/calendar/
+//     and Spring 2004 (metal casting): https://ocw.mit.edu/courses/2-008-design-and-manufacturing-ii-spring-2004/pages/syllabus/
+//   - MIT 2.830J Control of Manufacturing Processes, Spring 2008 (process control, yield modelling, nested variance):
+//     https://ocw.mit.edu/courses/2-830j-control-of-manufacturing-processes-sma-6303-spring-2008/pages/readings/
+//   - NPTEL (India) Engineering Metrology, lecture list seen in a search listing (limits, fits, comparators, slip gauges):
+//     https://archive.nptel.ac.in/courses/112104250
+//   Cases and data
+//   - Pero Tafur on the Venetian Arsenal, English text read: https://depts.washington.edu/silkroad/texts/tafur.html
+//   - Tafur’s editor dates his return to Venice to 1438, other books say 1436; the title says “1430s”.
+//   - Shang Yang’s square sheng (344 BCE; 202.15 cm³): https://global.chinadaily.com.cn/a/201802/10/WS5a7e1a59a3106e7dcc13be7c.html
+//   - Kilogram: Girard 1994, doi:10.1088/0026-1394/31/4/007 ; the 2014 campaign, doi:10.1088/0026-1394/52/2/310
+//   - Gimli Glider figures: https://en.wikipedia.org/wiki/Gimli_Glider
+//   - Baltimore 1904 and hose couplings: https://www.nist.gov/history-0 and https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7158.pdf
+//     (18 of the 48 largest US cities fully met the standard in 2004; about 40 had at least standard hose connections)
+//   - Aisin fire: https://sloanreview.mit.edu/article/the-toyota-group-and-the-aisin-fire (sources differ on the length of the stop)
+//   - NUMMI and Uddevalla: https://sloanreview.mit.edu/article/designed-for-learning-a-tale-of-two-auto-plants and
+//     https://sloanreview.mit.edu/article/pointcounterpoint-nummi-vs-uddevalla/
+//   - Flight 5390 (AAIB report 1/92, read through summaries): https://en.wikipedia.org/wiki/British_Airways_Flight_5390
+//   - Suame Magazine, Kumasi: https://ajol.info/index.php/glj/article/view/275072/259652 (estimates of its size differ tenfold)
+//   - NASA/IMS bearing run-to-failure data (US government work): https://data.nasa.gov/dataset/ims-bearings
+//
+// Already owned elsewhere, so cited and not repeated: interchangeable parts, the screw-cutting lathe, the moving assembly
+//   line, boring mill, quartz and atomic clocks (tech); learning curves and life-cycle assessment (energy); Little’s law
+//   and queues (stoch); fatigue, residual stress, contact stress (solid); hardenability, creep, corrosion, Weibull strength
+//   (mat); hazard functions, Kaplan–Meier, Wald’s bombers (epi); PID control (ctrl); form closure and robot arms (robot);
+//   Moore’s law (circ). Uncertainty budgets, designed experiments and robust design belong to Experiments, Surveys and
+//   Measurement; reference materials and guard bands to Analytical Chemistry; five whys and software reliability growth to
+//   Software Engineering.
+// Left out on purpose: lot sizes, safety stock, the bullwhip effect, job-shop scheduling (→ Operations Research and
+//   Logistics); cost accounting and leadership (→ Accounting, Management and Organizations); hazard studies of chemical
+//   plants (→ Chemical and Process Engineering); textiles and pottery (→ Craft); full ISO tolerance tables and standards
+//   texts (paid documents; only small examples of our own); lost-wax and section-mould casting as crafts, and capillary
+//   brazing (→ Craft); gears, composite lay-up, atomic layer deposition, spare-parts stock, warranty, derating and
+//   human-error rates, which are good candidates to append later.
+// Added in the review pass after comparison with Kalpakjian & Schmid and the ASQ list: laser interferometer, sine bar,
+//   mould families, directional solidification, blow moulding, press and sinter, extrusion and wire drawing, solid-state
+//   welding, plating, tool materials, grinding, board soldering, layout, controls for hazards, hidden failures, growth.
+// Items without a reference rest on the cases listed above or on their own pages; add a handbook section when writing.
+// Safety: process lessons use dimensionless or teaching-scale models, not working recipes. All simulated data are to be
+//   marked as invented. Accident lessons name decisions and systems, not culprits.
+// Landmark papers: each DOI was looked up in Crossref (api.crossref.org) and authors, year, volume and pages compared.
+//   Crossref dates the volume of Taylor’s paper 1906; the address is usually cited as 1907, the year used here.
+//   Wrege & Perroni 1974, used in 9.3: doi:10.2307/254767. Wong & Lindstrom 1988, used in 11.2: doi:10.1109/ARMS.1988.196476.
+//   Chvorinov 1940 (Giesserei) has no DOI and no record could be opened, so it is not listed as a Paper.
+export default {
+  collection: 'manuf',
+  chapters: [
+    // ───────────────────────────────────────────────────────────── 1
+    {
+      n: 1,
+      title: 'How things get made',
+      summary: String.raw`Every object around you was poured, squeezed, cut, joined or built up. Each way leaves marks, wastes a different amount of material and suits a different number of copies. This chapter teaches you to read those marks and to choose a route. It also shows that careful mass production is much older than the modern factory.`,
+      items: [
+        { num: '1.1', kind: 'Concept', name: 'Pour, squeeze, cut or add: one bracket, four routes', deps: [], refs: ['Groover ch. 1'],
+          pic: 'Make the same small bracket by casting, forging, milling and printing: choose a route and watch material, scrap, time and grain direction add up. No route wins on every count, and changing the batch or the load changes your choice.' },
+        { num: '1.2', kind: 'Method', name: 'Reading the marks a process leaves', deps: ['manuf-1.1'], refs: ['Groover ch. 1'],
+          pic: 'Inspect a drawn bottle, key, spanner, spoon and toy brick for parting lines, gate scars, tool marks and layers, then name the process of each. Every clue you use is scored, and two look-alike marks can mislead you.' },
+        { num: '1.3', kind: 'Method', name: 'Which process can make this part?', deps: ['mat-1.7', 'manuf-1.1'], refs: ['Groover ch. 40'],
+          pic: 'Set the material, shape, wall thickness, tolerance and batch of a part and watch process after process drop out of a chart. Then relax one demand and see which cheaper routes come back.' },
+        { num: '1.4', kind: 'Model', name: 'Tooling against unit cost: the break-even batch', deps: ['micro-7.11'], refs: ['Kalpakjian & Schmid ch. 40'],
+          pic: 'Slide mould cost, piece cost and batch size for a printed, a machined and a moulded part. Find the crossing points on a log scale, then make demand uncertain and see when an expensive mould is a bad bet.' },
+        { num: '1.5', kind: 'Concept', name: 'Job shop, batch line or flow: volume against variety', deps: ['manuf-1.4'], refs: ['Hopp & Spearman, “Manufacturing in America”'],
+          pic: 'Place a hearse builder, a bakery, a shirt maker and a cement works on a grid of volume and variety. Move one off the diagonal and a small simulation shows idle machines or long queues.' },
+        { num: '1.6', kind: 'Method', name: 'Design for assembly: does this part need to exist?', deps: ['manuf-1.1'], refs: ['Groover ch. 32', 'Kalpakjian & Schmid ch. 37'],
+          pic: 'Take a twenty-part pump apart and ask three questions of each part: must it move, be another material, or come off for service? Merge what fails the test and watch assembly time fall, until a merged part becomes impossible to repair.' },
+        { num: '1.7', kind: 'Method', name: 'The route sheet: which operation comes first?', deps: ['algo-8.14', 'manuf-1.3'], refs: ['Groover ch. 40'],
+          pic: 'Drag operations such as drill, bend, harden, grind and paint into an order for one part. A wrong order bends a finished hole or grinds off the paint; the precedence graph shows every order that works.' },
+        { num: '1.8', kind: 'Concept', name: 'Where the metal goes: yield from ingot to part', deps: ['manuf-1.1'], refs: ['Groover ch. 1'],
+          pic: 'Follow one tonne of metal through cropping, trimming, stamping and machining, with a yield slider at every step. Compare saving scrap at the last step with saving it at the first, and see how much melting each choice avoids.' },
+        { num: '1.9', kind: 'Event', name: 'Venice, 1430s: ten galleys towed past the storehouses', deps: [], refs: [], tags: ['history'],
+          pic: 'Mark each supply and station named in Pero Tafur’s own report of the Arsenal, then rebuild the canal as a line and test his ten galleys “between the hours of three and nine”. Decide what the text supports: fitting out in flow, or building whole ships in hours.' },
+        { num: '1.10', kind: 'Paper', name: 'The Bronze Triggers of China’s Terracotta Army',
+          paper: { authors: 'Xiuzhen Janice Li, Andrew Bevan, Marcos Martinón-Torres, Thilo Rehren, Wei Cao, Yin Xia and Kun Zhao', year: 2014, title: 'Crossbows and imperial craft organisation: the bronze triggers of China’s Terracotta Army',
+                   venue: 'Antiquity 88 (339): 126–140', doi: '10.1017/S0003598X00050262' },
+          introduces: [], deps: ['tech-3.2'], refs: [],
+          pic: 'Sort an invented set of trigger parts by size and shape, then place them on a pit plan and ask whether batches sit together. Compare one long production line with several small workshops, and see which pattern the authors argued for.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 2
+    {
+      n: 2,
+      title: 'Units and standards',
+      summary: String.raw`A measurement compares a thing with a unit, so someone must keep the unit. States once kept units in bronze and platinum; today seven constants of nature fix them. The chapter follows the metre, the kilogram and the second on that journey. It ends with the practical question: how does a unit travel from a laboratory to a workshop without getting lost?`,
+      items: [
+        { num: '2.1', kind: 'Definition', name: 'The SI: seven constants, seven units', deps: [], refs: ['SI Brochure §2'],
+          pic: 'Pick a constant such as the speed of light or the Planck constant and see which units light up behind it. Try to build the kilogram, the ampere and the kelvin from the seven fixed numbers, and find which constants each one needs.' },
+        { num: '2.2', kind: 'Event', name: 'One measure for one state: the square sheng of Qin', deps: ['tech-3.10'], refs: ['Leach ch. 2'], tags: ['history'],
+          pic: 'The bronze measure of 344 BCE bears a text that gives its size as 16⅕ cubic cun. Work out the length of the cun from the vessel’s volume, then run a grain tax in which each town keeps its own measure and see who gains.' },
+        { num: '2.3', kind: 'Event', name: 'Measuring the Earth to make a metre (1792–1799)', deps: ['geog-2.5', 'geog-1.6'], refs: ['Leach ch. 2'], tags: ['history'],
+          pic: 'Carry a chain of triangles from Dunkirk to Barcelona from measured baselines, with small angle errors. Then add the wrong flattening of the Earth, and find why the metre came out about 0.2 mm short although the surveyors worked with great care.' },
+        { num: '2.4', kind: 'Concept', name: 'Bar, wavelength, light-second: three lives of the metre', deps: ['manuf-2.1', 'manuf-2.3', 'waves-6.8'], refs: ['Leach ch. 4', 'SI Brochure App. 1'],
+          pic: 'Compare two metres kept in Paris and Tokyo under the definitions of 1889, 1960 and 1983. Read engraved lines, count krypton waves or time a light pulse, and see how the smallest difference you can detect shrinks.' },
+        { num: '2.5', kind: 'Paper', name: 'Speed of Light from the Methane-Stabilized Laser',
+          paper: { authors: 'K. M. Evenson, J. S. Wells, F. R. Petersen, B. L. Danielson, G. W. Day, R. L. Barger and J. L. Hall', year: 1972, title: 'Speed of Light from Direct Frequency and Wavelength Measurements of the Methane-Stabilized Laser',
+                   venue: 'Physical Review Letters 29 (19): 1346–1349', doi: '10.1103/PhysRevLett.29.1346' },
+          introduces: [], deps: ['manuf-2.4', 'tech-12.1'], refs: [],
+          pic: 'Multiply a measured laser frequency by a measured wavelength to get c, and trade the two uncertainties. The wavelength side soon dominates because the krypton metre itself is blurred, which is the case for fixing c and letting it define the metre.' },
+        { num: '2.6', kind: 'Event', name: 'The kilogram that would not stay still', deps: ['tech-3.10'], refs: ['Leach ch. 10'], tags: ['history'],
+          pic: 'Plot how the official copies differed from the prototype in Paris at the checks of 1889, 1946 and about 1990. Hold the prototype fixed, then a copy, then the average, and see that weighings alone cannot tell who changed; in the 2014 check the copies agree again, but the BIPM’s own working standards have drifted by 35 µg.' },
+        { num: '2.7', kind: 'Model', name: 'The Kibble balance: weighing with electricity', deps: ['manuf-2.1', 'em-7.1', 'em-9.3', 'cm-2.13', 'cm-6.10'], refs: ['Leach ch. 10'],
+          pic: 'Balance a mass with a current in a coil, then move the same coil and read its voltage. Change the unknown magnet strength and coil length and watch both cancel; spoil the alignment or local gravity and the error stays.' },
+        { num: '2.8', kind: 'Paper', name: 'The Gyromagnetic Ratio of the Proton: Strong Field',
+          paper: { authors: 'B. P. Kibble', year: 1976, title: 'A Measurement of the Gyromagnetic Ratio of the Proton by the Strong Field Method',
+                   venue: 'Atomic Masses and Fundamental Constants 5: 545–551 (Plenum)', doi: '10.1007/978-1-4684-2682-3_80' },
+          introduces: ['manuf-2.7'], deps: ['em-7.1'], refs: [],
+          pic: 'Try to find the force on a coil by measuring its shape with a ruler, then by moving it and reading the voltage. The second way removes the coil’s dimensions from the answer, the idea Kibble brought to this experiment.' },
+        { num: '2.9', kind: 'Method', name: 'Counting the atoms in a silicon sphere', deps: ['manuf-2.1', 'xtal-1.8'], refs: ['Leach ch. 10'],
+          pic: 'Measure a sphere’s diameter, its lattice spacing, its isotope mix and its oxide skin to count the atoms inside. Give each measurement an error and find which one ruins the count first: the diameter counts three times.' },
+        { num: '2.10', kind: 'Concept', name: 'The second, the leap second and a clash with the Sun', deps: ['tech-11.9', 'astro-3.2'], refs: ['SI Brochure §2'],
+          pic: 'Run an atomic clock beside an uneven Earth and insert leap seconds by hand. Then stop inserting them, as the 2022 decision plans to do by 2035, and see how slowly noon drifts, how a limit on the gap could be widened, and which computer systems break either way.' },
+        { num: '2.11', kind: 'Concept', name: 'Traceability: an unbroken chain of comparisons', deps: ['manuf-2.1'], refs: ['Leach ch. 2', 'e-Handbook §2.3'],
+          pic: 'Link a shop calliper to the definition of the metre through gauge blocks and lasers, giving each link its uncertainty. Skip a link, let a certificate expire or use a doubtful middle step, and see what the final reading can still claim.' },
+        { num: '2.12', kind: 'Event', name: 'Pounds for kilograms: the Gimli Glider (1983)', deps: ['manuf-2.1'], refs: ['SI Brochure §5'], tags: ['history'],
+          pic: 'Redo the crew’s fuel sum: 7,682 litres in the tanks, 22,300 kg needed, density “1.77”. Write the units beside every number, catch the slip, then design a form on which the same mistake cannot pass.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 3
+    {
+      n: 3,
+      title: 'Instruments and gauges',
+      summary: String.raw`Measuring to a hundredth of a millimetre is easy to claim and hard to do. Warmth, tilt, dirt and the hand of the user all move the reading. The tools of this chapter win precision with simple ideas: magnify, reverse, average, compare. The last step is to ask whether the gauge itself is good enough for the job.`,
+      items: [
+        { num: '3.1', kind: 'Invention', name: 'Vernier and micrometer: magnifying a small distance', deps: ['tech-2.4'], refs: ['Groover ch. 5', 'Leach ch. 5'],
+          pic: 'Slide a vernier scale and turn a micrometer drum to measure the same pin. Change the number of divisions or the pitch of the screw, read blind, and see how finer resolution does not always bring a truer value.' },
+        { num: '3.2', kind: 'Principle', name: 'Abbe’s principle: measure in line with the scale', deps: ['manuf-3.1'], refs: ['Leach ch. 3'],
+          pic: 'Tilt the jaw of a calliper by a thousandth of a radian and move the part closer to or away from the scale. In line, the error is second order; offset, it grows with the distance. Then design a machine whose scale cannot lie in line: guide it so that nothing tilts, or measure the tilt and correct, the two ways out that Bryan added in 1979.' },
+        { num: '3.3', kind: 'Method', name: 'Laser interferometer: the air is part of the ruler', deps: ['waves-6.8', 'waves-4.3', 'manuf-3.2'], refs: ['Leach ch. 5'],
+          pic: 'Move a mirror and count fringes to follow a machine slide along one metre. Then let the room warm by a degree or the pressure drop: the light itself changes length and the count lies by about a micrometre, until you enter the weather.' },
+        { num: '3.4', kind: 'Principle', name: 'Six contacts and no more: kinematic location', deps: ['robot-1.1', 'manuf-3.2'], refs: ['Leach ch. 3'],
+          pic: 'Place balls, grooves and flats under a plate, lift it and put it back a hundred times. Five contacts let it move, seven make it rock or bend, and six bring it home; heat the base and see why three grooves behave well.' },
+        { num: '3.5', kind: 'Invention', name: 'Gauge blocks: many lengths from a few', deps: ['manuf-2.11'], refs: ['Groover ch. 5', 'Leach ch. 4'],
+          pic: 'Build a given length from a set of blocks with the fewest joints, in the manner of C. E. Johansson’s sets from Eskilstuna. Each block adds its own error and each dirty joint a little more, so the shortest stack is also the best.' },
+        { num: '3.6', kind: 'Principle', name: 'Twenty degrees: length has a temperature', deps: ['mat-1.3', 'manuf-2.11'], refs: ['Leach ch. 4'],
+          pic: 'Warm a steel gauge, an aluminium part and your hands separately, then compare them. Find the cases in which two warm things agree and still give a wrong size at 20 °C, and wait long enough for the reading to be fair.' },
+        { num: '3.7', kind: 'Method', name: 'Three plates make a flat', deps: [], refs: ['Leach ch. 3'],
+          pic: 'Rub or scrape virtual plates against each other in pairs. Two plates can match perfectly as bowl and dome; add a third and use every pairing, and only flat surfaces survive. Then try twisted plates and find why you must also turn them.' },
+        { num: '3.8', kind: 'Method', name: 'Reversal: separating the tool’s error from the part’s', deps: ['manuf-3.7'], refs: ['Leach ch. 3'],
+          pic: 'Measure a crooked bar with a crooked straightedge, flip one of them and measure again. Half the sum gives one shape and half the difference the other. Try the same trick on a spirit level and a square, then find an error it cannot reveal.' },
+        { num: '3.9', kind: 'Method', name: 'Reading a surface with bands of light', deps: ['waves-6.5', 'manuf-3.7'], refs: ['Leach ch. 4'],
+          pic: 'Lay an optical flat on a part and tilt it: the light bands move, bend or close into rings. Turn the pattern into a height map in half-wavelengths, and press one edge to tell a hill from a hollow.' },
+        { num: '3.10', kind: 'Definition', name: 'Roughness: what Ra tells you and what it hides', deps: ['manuf-3.1'], refs: ['Leach ch. 8'],
+          pic: 'Draw surface profiles with spikes, valleys or gentle waves and try to give them all the same Ra. They would seal, slide and wear quite differently; change the filter length and even one surface gets a new number, while a blunt stylus never reaches the valley floor.' },
+        { num: '3.11', kind: 'Method', name: 'Coordinate measuring: a circle from a few touches', deps: ['nla-2.8', 'manuf-3.10'], refs: ['Leach ch. 9'],
+          pic: 'Touch a slightly out-of-round hole at points you choose and fit a circle. Take points on a short arc only, or let a speck of dust in, and compare least-squares, largest inscribed and smallest enclosing circles: each answers a different need.' },
+        { num: '3.12', kind: 'Method', name: 'Gauge study: is it the part, the person or the tool?', deps: ['stat-13.7', 'manuf-3.1'], refs: ['e-Handbook §2.4, §2.6'],
+          pic: 'Let three invented inspectors measure ten parts twice, then split the scatter into part, operator and repeat. Improve training or buy a better tool and see which helps; then look at the resistivity gauge study in the open NIST handbook.' },
+        { num: '3.13', kind: 'Method', name: 'The sine bar: an angle built from lengths', deps: ['manuf-3.5'], refs: ['Kalpakjian & Schmid ch. 35'],
+          pic: 'Set a tilt by putting a stack of gauge blocks under one roller of a bar of known length. Aim for 5°, 30° and 75° with the same small error in the stack, and see why the trick is excellent for shallow angles and poor for steep ones.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 4
+    {
+      n: 4,
+      title: 'Tolerances, fits and threads',
+      summary: String.raw`No two parts are the same size, so a drawing must say how different they may be. Tolerances turn that permission into numbers, and gauges check it quickly. Here you decide how tight a shaft should sit, how small errors pile up, and what must be agreed before a nut from one town fits a bolt from another.`,
+      items: [
+        { num: '4.1', kind: 'Definition', name: 'Limits, tolerance and the price of a grade', deps: ['tech-7.14'], refs: ['Groover ch. 5'],
+          pic: 'Set the upper and lower limit of a shaft and draw a batch from a process with its own spread. Tighten the limits and watch rejects and cost climb, then see why a 5 mm and a 500 mm part of one grade have different tolerances.' },
+        { num: '4.2', kind: 'Principle', name: 'Go and no-go: William Taylor’s rule for limit gauges', deps: ['manuf-4.1'], refs: ['Groover ch. 5'],
+          pic: 'Check bent, oval and tapered pins with a go ring and a no-go snap gauge. Then shorten the go gauge or make the no-go gauge full length, and find a bad pin that passes: the go side must test the whole form, the no-go side one size at a time.' },
+        { num: '4.3', kind: 'Method', name: 'Renard’s preferred numbers', deps: ['manuf-4.1'], refs: ['Groover ch. 5'],
+          pic: 'Choose a short list of sizes to serve random orders between 10 and 100. Equal steps serve large orders too finely and small ones badly; equal ratios share the misfit, which is why rope, resistors and screws come in such series.' },
+        { num: '4.4', kind: 'Definition', name: 'Clearance, transition and interference fits', deps: ['manuf-4.1'], refs: ['Groover ch. 5'],
+          pic: 'Slide the tolerance zones of a hole and a shaft past each other and assemble a thousand random pairs. Find a zone for a door hinge, a bearing seat and a train wheel, and see the uneasy middle where some pairs slip and others jam. Sort the parts into size classes first and the spread shrinks, but odd parts are left over.' },
+        { num: '4.5', kind: 'Model', name: 'Shrink fits: holding torque without a key', deps: ['manuf-4.4', 'solid-3.9', 'solid-1.11'], refs: ['Groover ch. 32'],
+          pic: 'Heat a ring, slip it over a shaft and let it cool. Choose the interference so that friction carries the torque but the ring does not yield, then spin it fast or warm it in service and watch the grip fade.' },
+        { num: '4.6', kind: 'Proposition', name: 'Stack-up: worst case against root sum of squares', deps: ['manuf-4.1', 'prob-2.2.1', 'prob-3.4.1'], refs: ['Groover ch. 5'],
+          pic: 'Stack ten plates into a housing and give each a tolerance. The worst case demands costly parts, the square-root rule lets a few stacks fail; shift the mean of every plate the same way and see the square-root rule break.' },
+        { num: '4.7', kind: 'Concept', name: 'Round tolerance zones and the bonus of a bigger hole', deps: ['manuf-4.1'], refs: ['Groover ch. 5'],
+          pic: 'Scatter hole centres and judge them with a square plus-or-minus box, then with a circle. The square rejects some plates that would bolt together; next let bigger holes stray further, and check each verdict with a virtual bolt.' },
+        { num: '4.8', kind: 'Concept', name: 'Datums: which face touches first?', deps: ['manuf-4.7', 'manuf-3.4'], refs: ['Groover ch. 5'],
+          pic: 'Push a slightly crooked block against three planes in the order A, B, C, then C, B, A. The same hole gets another position each time. Pick the order that matches how the part will be mounted.' },
+        { num: '4.9', kind: 'Phenomenon', name: 'Same width all round, and still not round', deps: ['manuf-3.1', 'manuf-3.11'], refs: ['Leach ch. 9'],
+          pic: 'Turn a three-lobed part between two flat jaws: the micrometer never moves, yet the part will not enter a round hole. Rest it in V-blocks of several angles, change the number of lobes, and see that every single set-up is blind to some shapes.' },
+        { num: '4.10', kind: 'Paper', name: 'On an Uniform System of Screw Threads',
+          paper: { authors: 'Joseph Whitworth', year: 1841, title: 'On an Uniform System of Screw Threads',
+                   venue: 'Minutes of the Proceedings of the Institution of Civil Engineers 1: 157–160', doi: '10.1680/imotp.1841.24994' },
+          introduces: [], deps: ['tech-7.13'], refs: [],
+          pic: 'Collect the bolts of several invented workshops, plot pitch against diameter and draw one compromise series through the cloud, as Whitworth did with bolts he had gathered. Then test how a small error in pitch or angle stops a long nut.' },
+        { num: '4.11', kind: 'Event', name: 'Baltimore, 1904: hoses that would not connect', deps: ['manuf-4.10'], refs: ['Seck & Evans 2004, doi:10.6028/NIST.IR.7158'], tags: ['history'],
+          pic: 'Bring fire crews from neighbouring towns to one fire and see whose couplings join. Then give towns the choice to convert, carry adapters or wait: each gains only if others move, and a century later only 18 of the 48 largest US cities fully met the standard.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 5
+    {
+      n: 5,
+      title: 'Casting and moulding',
+      summary: String.raw`Casting lets a liquid do the shaping. The trouble starts when it stops being a liquid: it shrinks, traps gas, freezes too early or in the wrong place. Bronze founders in Shang China, at Igbo-Ukwu in Nigeria and in Chola India solved these problems without equations. The same problems return in steel mills, turbine blades and plastic cups. The last lesson presses powder in a mould and joins it by heat, without melting it.`,
+      items: [
+        { num: '5.1', kind: 'Concept', name: 'Anatomy of a mould: sprue, runner, gate, riser', deps: ['fluid-2.9', 'fluid-6.5'], refs: ['Groover ch. 10'],
+          pic: 'Draw a pouring channel and let metal fall through it. A straight sprue sucks in air as the stream narrows, a tapered one runs full; widen the gate and watch speed, turbulence and trapped oxide change.' },
+        { num: '5.2', kind: 'Law', name: 'Chvorinov’s rule: volume over surface, squared', deps: ['thermo-7.4', 'manuf-5.1'], refs: ['Groover ch. 10'],
+          pic: 'Guess which freezes last: a ball, a plate or a rod of equal volume. Reshape each one, fit the freezing time to (V/A)², and then switch from a sand to a metal mould to see where the square rule stops fitting.' },
+        { num: '5.3', kind: 'Method', name: 'Risers: feeding a casting while it shrinks', deps: ['manuf-5.2'], refs: ['Groover ch. 10'],
+          pic: 'Place risers and chills on a casting with a heavy boss. Freezing must run from the far end towards the riser, or a cavity opens inside; make the riser smaller to save metal and find the limit.' },
+        { num: '5.4', kind: 'Phenomenon', name: 'Holes in a casting: gas or shrinkage?', deps: ['manuf-5.3'], refs: ['Groover ch. 11'],
+          pic: 'Look at cut sections with round or ragged holes, near the skin or in the last hot spot, and diagnose the cause. Then change one setting (vent, melt gas, riser or pouring heat) and see whether your repair makes it better or worse.' },
+        { num: '5.5', kind: 'Method', name: 'Break the mould, the model or neither?', deps: ['manuf-5.1', 'manuf-1.4', 'tech-3.2'], refs: ['Groover ch. 11'],
+          pic: 'Cast a bell, a pump body, a hollow statue and a million zinc zips. Choose sand (new mould, same pattern), wax and shell (both used up) or a steel die (both kept), then try to pull each one apart: undercuts, finish, melting point and batch rule routes out.' },
+        { num: '5.6', kind: 'Paper', name: 'Columnar Grain and Single Crystal Materials',
+          paper: { authors: 'Francis L. VerSnyder and M. E. Shank', year: 1970, title: 'The development of columnar grain and single crystal high temperature materials through directional solidification',
+                   venue: 'Materials Science and Engineering 6 (4): 213–247', doi: '10.1016/0025-5416(70)90050-9' },
+          introduces: [], deps: ['manuf-5.5', 'mat-5.10', 'mat-2.10'], refs: [],
+          pic: 'Freeze a turbine blade from the bottom up and let crystals race through a bent channel until one is left. Load the many-grained, the columnar and the single-crystal blade hot, and compare how long each creeps before it breaks.' },
+        { num: '5.7', kind: 'Invention', name: 'Continuous casting: a steel strand with a liquid heart', deps: ['manuf-5.2', 'tech-7.12'], refs: ['Kalpakjian & Schmid ch. 5'],
+          pic: 'Pull a glowing strand out of a cooled mould and set speed and water. The shell thickens with the square root of time; too fast and it bursts below the mould, too slow and the mill starves.' },
+        { num: '5.8', kind: 'Phenomenon', name: 'Shear thinning: why molten plastic likes to be pushed', deps: ['fluid-6.8', 'mat-8.6', 'cheme-3.4'], refs: ['Groover ch. 13'], pic: 'Push honey and molten polymer through the same narrow gate at rising speed. Double the flow and compare the pressure needed; then find the thinnest wall each can fill before it freezes.' },
+        { num: '5.9', kind: 'Model', name: 'Injection moulding: thickness sets the clock', deps: ['manuf-5.8', 'thermo-7.4', 'manuf-1.4'], refs: ['Groover ch. 13'],
+          pic: 'Set the wall of a plastic cup and watch the mould cycle: fill, pack, cool, eject. Cooling time grows with thickness squared, so replacing a thick wall with ribs saves seconds a million times over; eject too early and the cup warps.' },
+        { num: '5.10', kind: 'Phenomenon', name: 'Weld lines, sink marks and the place of the gate', deps: ['manuf-5.9'], refs: ['Groover ch. 13'],
+          pic: 'Move the gate on a phone case with two holes and watch the fronts meet. Put the weld line where the load is low, and thin the ribs until the sink marks vanish without losing stiffness.' },
+        { num: '5.11', kind: 'Model', name: 'Blowing a bottle: why the corners come out thin', deps: ['mat-8.4', 'manuf-5.8'], refs: ['Groover ch. 13'],
+          pic: 'Blow a warm plastic tube into a bottle mould, or suck a warm sheet into a tray. Plastic stops stretching where it first touches the cold wall, so the last corner to fill is the thinnest; reshape the tube, round the corner or push with a plug first.' },
+        { num: '5.12', kind: 'Method', name: 'Press and sinter: a solid part that was never melted', deps: ['mat-2.10', 'pchem-4.9', 'manuf-1.4'], refs: ['Groover ch. 16', 'Kalpakjian & Schmid ch. 17'],
+          pic: 'Press metal powder in a die and heat it below its melting point. Necks grow between grains, pores close and the part shrinks; set pressure, time and grain size, find why a tall part is dense only near the punches, and stop early to make an oil-holding bearing.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 6
+    {
+      n: 6,
+      title: 'Forming, joining and finishing',
+      summary: String.raw`Solid metal can be squeezed, bent and drawn, but it remembers: it springs back, hardens and keeps hidden stress. Joining adds its own troubles, because a weld heats what it holds and a glued edge carries more than its middle. Finishing works on the thin skin where many failures begin.`,
+      items: [
+        { num: '6.1', kind: 'Principle', name: 'Same volume, new shape: squeezing a billet', deps: ['mat-4.1', 'mat-4.5', 'mech-1.15'], refs: ['Groover ch. 18'],
+          pic: 'Squeeze a cylinder between flat dies while its volume stays fixed. Add friction and it bulges like a barrel and needs more force; flatten it further and the force rises steeply, which tells you when to forge in steps.' },
+        { num: '6.2', kind: 'Model', name: 'Rolling: how thick a bite will the rolls take?', deps: ['manuf-6.1'], refs: ['Groover ch. 19'],
+          pic: 'Feed a slab to a pair of rolls and set friction, roll radius and gap. Ask for too much and the rolls slip; find the largest bite, μ²R, then plan the fewest passes from slab to sheet without overloading the mill.' },
+        { num: '6.3', kind: 'Phenomenon', name: 'Springback: the bend that opens again', deps: ['solid-4.5', 'solid-6.4'], refs: ['Groover ch. 20'],
+          pic: 'Bend mild steel, spring steel and aluminium strips over the same die and let go. Overbend to hit 90°, then vary thickness and yield strength within normal tolerance and see how many finished parts still miss.' },
+        { num: '6.4', kind: 'Model', name: 'Drawing a cup from a disc', deps: ['manuf-6.1', 'mat-4.4'], refs: ['Groover ch. 20'],
+          pic: 'Press a flat disc into a can and set disc size and holding force. Too little force and the rim wrinkles, too much and the wall tears; enlarge the disc until no force works, which is the limiting draw ratio.' },
+        { num: '6.5', kind: 'Paper', name: 'Determination of Forming Limits in Stampings',
+          paper: { authors: 'Stuart P. Keeler', year: 1965, title: 'Determination of Forming Limits in Automotive Stampings',
+                   venue: 'SAE Technical Paper 650535', doi: '10.4271/650535' },
+          introduces: [], deps: ['manuf-6.4', 'solid-3.7'], refs: [],
+          pic: 'Print small circles on a sheet, press it and measure the ellipses. Plot long strain against short strain, mark which circles lie near a split, and draw the line between safe and torn; then move the design away from it.' },
+        { num: '6.6', kind: 'Model', name: 'The heat-affected zone beside a weld', deps: ['thermo-7.4', 'mat-7.6'], refs: ['Groover ch. 29'],
+          pic: 'Drive a heat source along two plates and read the temperature history at three distances. Set speed, power and preheat so that the weld fuses, yet the steel beside it does not cool fast enough to turn hard and brittle.' },
+        { num: '6.7', kind: 'Phenomenon', name: 'Welded plates pull themselves crooked', deps: ['manuf-6.6', 'solid-4.6'], refs: ['Groover ch. 29'],
+          pic: 'Lay down six short welds on a frame in any order. The same total heat leaves it nearly straight or badly bent; try alternate sides, backstepping and clamps, and see that clamps trade distortion for locked-in stress.' },
+        { num: '6.8', kind: 'Model', name: 'The bolt as a spring: why preload matters', deps: ['solid-1.9', 'solid-4.7', 'tech-2.4'], refs: ['Groover ch. 32'],
+          pic: 'Tighten a bolt, then pull on the joint. While the plates stay pressed, the bolt feels only part of the changing load; let the preload fade and it takes it all. Change thread friction and see how poorly a torque wrench controls the grip.' },
+        { num: '6.9', kind: 'Model', name: 'Glued joints carry the load at their ends', deps: ['solid-1.6', 'manuf-6.8'], refs: ['Groover ch. 31'],
+          pic: 'Pull a glued overlap and colour the shear along it. Make the overlap longer and the strength soon stops rising, because the middle hardly works; taper the plates or use a softer glue and spread the load.' },
+        { num: '6.10', kind: 'Method', name: 'Shot peening: stress that protects', deps: ['solid-4.6', 'solid-4.9', 'solid-11.11'], refs: ['Kalpakjian & Schmid ch. 34'],
+          pic: 'Hammer a surface with small balls and plot the stress left below it: squeezed at the skin, pulled inside. Load the part in bending and find when a crack still starts, then peen too hard and lose the gain.' },
+        { num: '6.11', kind: 'Model', name: 'Push or pull through a hole: extrusion and wire', deps: ['manuf-6.1', 'mat-4.5'], refs: ['Groover ch. 19', 'Kalpakjian & Schmid ch. 15'],
+          pic: 'Push a billet through a die to make a window frame, or pull a rod through to make wire. Raise the reduction: the push only needs more force, but the pulled wire snaps at a limit, so plan the smallest number of dies and see where it must be softened again.' },
+        { num: '6.12', kind: 'Method', name: 'Welding without melting: friction and stirring', deps: ['manuf-6.6', 'mat-4.10'], refs: ['Kalpakjian & Schmid ch. 31'],
+          pic: 'Join two aluminium plates with an arc and with a spinning pin that only softens and stirs them. Set spin and travel: too cold leaves a tunnel, too hot squeezes metal out; then compare the hardness across both seams.' },
+        { num: '6.13', kind: 'Phenomenon', name: 'Electroplating puts most metal on the corners', deps: ['pchem-8.10', 'mat-10.1'], refs: ['Groover ch. 28', 'Kalpakjian & Schmid ch. 34'],
+          pic: 'Hang a bracket in a plating bath and predict the average coat from current and time. The corners get too much and the recess too little; move the anodes, turn the part or add a shield, then scratch a zinc and a nickel coat and see which still protects steel.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 7
+    {
+      n: 7,
+      title: 'Machining',
+      summary: String.raw`Cutting removes metal chip by chip, and most of the work ends up as heat. Tools wear, machines hum and shake, and a small change in speed can turn a good surface into a bad one. The chapter goes from a single chip to a full tool path, to processes that cut without a blade, and to the grinding wheel with its thousands of tiny edges.`,
+      items: [
+        { num: '7.1', kind: 'Concept', name: 'Turn, mill, drill: two motions make a surface', deps: ['manuf-1.1'], refs: ['Groover ch. 22'],
+          pic: 'Choose which part spins and which part feeds, and watch the surface that appears: a cylinder, a thread, a plane or a slot. Given a finished shape, find a pair of motions that makes it, and one shape that no simple pair can reach.' },
+        { num: '7.2', kind: 'Model', name: 'The orthogonal chip: a shear plane at work', deps: ['solid-3.1', 'mat-4.1', 'mech-1.15'], refs: ['Groover ch. 21'],
+          pic: 'Push a wedge into metal and measure the thickness of the chip to get the shear angle. Change rake and friction and follow the force circle; a thin chip and a low force go together.' },
+        { num: '7.3', kind: 'Paper', name: 'Mechanics of the Metal Cutting Process. I',
+          paper: { authors: 'M. Eugene Merchant', year: 1945, title: 'Mechanics of the Metal Cutting Process. I. Orthogonal Cutting and a Type 2 Chip',
+                   venue: 'Journal of Applied Physics 16 (5): 267–275', doi: '10.1063/1.1707586' },
+          introduces: [], deps: ['manuf-7.2'], refs: [],
+          pic: 'Measure two cutting forces and one chip thickness, then draw the force circle to recover friction and shear stress. Let the chip choose the angle of least force, and compare that prediction with invented measurements that stray from it.' },
+        { num: '7.4', kind: 'Phenomenon', name: 'Where the heat of cutting goes', deps: ['manuf-7.2', 'thermo-7.4'], refs: ['Groover ch. 21'],
+          pic: 'Raise the cutting speed and split the heat between chip, tool and part. At high speed the chip carries most of it away, yet the tool tip gets hotter; swap steel for titanium and find why that metal eats tools.' },
+        { num: '7.5', kind: 'Law', name: 'Taylor’s tool-life equation', deps: ['manuf-7.4'], refs: ['Groover ch. 23'],
+          pic: 'Run cutting tests at five speeds until the wear mark reaches its limit, then plot life against speed on log axes. Read off the slope, predict a sixth test, and find the speeds at which the straight line should not be trusted.' },
+        { num: '7.6', kind: 'Paper', name: 'On the Art of Cutting Metals',
+          paper: { authors: 'Frederick W. Taylor', year: 1907, title: 'On the Art of Cutting Metals',
+                   venue: 'Transactions of the American Society of Mechanical Engineers 28: 31–279', doi: '10.1115/1.4060388' },
+          introduces: ['manuf-7.5'], deps: [], refs: [],
+          pic: 'Hold ten of twelve variables steady and vary two, then hand your result to a worker as a slide rule. The lesson compares what the rule keeps of the experiments, what it leaves out, and who gets to decide the speed.' },
+        { num: '7.7', kind: 'Model', name: 'The cheapest speed is not the fastest', deps: ['manuf-7.5', 'manuf-1.4'], refs: ['Groover ch. 24'],
+          pic: 'Add machine time, tool changes and tool cost into one curve and slide the speed. Find the speed of least cost and the speed of most parts per hour; double the wage or halve the tool price and see both move.' },
+        { num: '7.8', kind: 'Proposition', name: 'Feed marks: the finest surface a tool can leave', deps: ['manuf-7.1', 'manuf-3.10'], refs: ['Groover ch. 24'],
+          pic: 'Set the nose radius and the feed and compute the height of the ridges left by turning, about f²/8r. Halve the feed for a surface four times smoother and twice as slow, then see the vibration that adds to it.' },
+        { num: '7.9', kind: 'Phenomenon', name: 'Chatter: a tool that listens to its last cut', deps: ['mech-4.7', 'ctrl-7.11', 'manuf-7.8'], refs: ['Kalpakjian & Schmid ch. 25'],
+          pic: 'Each pass cuts the waves left by the pass before. Slide spindle speed and depth of cut on a stability map and listen: a deeper cut can be quiet at one speed and scream at a slightly lower one.' },
+        { num: '7.10', kind: 'Method', name: 'Numerical control: writing a path for the cutter', deps: ['num-5.2', 'manuf-7.1'], refs: ['Groover ch. 38'],
+          pic: 'Write a few lines of motion code and watch the cutter follow them. Forget the tool radius and the pocket comes out wrong; add an offset, find the corner it cannot reach, and catch a crash in simulation first.' },
+        { num: '7.11', kind: 'Method', name: 'The 3–2–1 rule: holding a part still', deps: ['manuf-4.8', 'robot-9.2'], refs: ['Kalpakjian & Schmid ch. 37'],
+          pic: 'Place six locating pins and two clamps around a block, then cut it from different sides. Wrong pins let it turn, clamps in the wrong place bend it; set the pins far apart and a speck of dirt matters less.' },
+        { num: '7.12', kind: 'Method', name: 'Cutting without a blade: spark, jet and beam', deps: ['manuf-7.4', 'tech-12.1'], refs: ['Groover ch. 26'],
+          pic: 'Send six jobs (glass tile, hardened die, steel plate, foam, fine nozzle, stacked cloth) to sparks, water jet, laser or saw. Conductivity, thickness, heat and edge quality decide, and a wrong choice shows its damage.' },
+        { num: '7.13', kind: 'Concept', name: 'Hard enough, tough enough: what a tool is made of', deps: ['manuf-7.5', 'mat-4.11', 'mat-5.4'], refs: ['Groover ch. 23', 'Kalpakjian & Schmid ch. 22'],
+          pic: 'Cut the same bar with carbon steel, high-speed steel, carbide, ceramic and diamond tools while the speed rises. Watch which edge softens, which chips when the cut is interrupted and which reacts with iron, then choose one tool for each of four jobs.' },
+        { num: '7.14', kind: 'Phenomenon', name: 'Grinding: thousands of blunt edges and a hot skin', deps: ['manuf-7.4', 'mat-7.8'], refs: ['Groover ch. 25', 'Kalpakjian & Schmid ch. 26'],
+          pic: 'Zoom in on a wheel whose random grains cut, plough or only rub, and compare the energy per volume with turning. Raise the depth and burn the surface, then keep the wheel sharp by choosing a bond that lets worn grains fall out.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 8
+    {
+      n: 8,
+      title: 'Building in layers: prints and chips',
+      summary: String.raw`Some things grow layer by layer. A 3D printer and a chip factory look unlike each other, but both repeat a simple step many times, and both live with small defects. Layers allow shapes that no mould can give. They also bring steps, weak directions, long hours and a yield that falls as parts grow.`,
+      items: [
+        { num: '8.1', kind: 'Algorithm', name: 'From solid to slices: stair steps and layer height', deps: ['cg-3.1', 'manuf-7.8'], refs: ['Groover ch. 33'],
+          pic: 'Slice a ball, a wedge and a vase and set the layer height. Gentle slopes show steps while walls look smooth; turn the part or vary the layers, and trade hours of printing for a better surface. A mesh with a hole confuses the slicer.' },
+        { num: '8.2', kind: 'Method', name: 'Overhangs, supports and the way up', deps: ['manuf-8.1'], refs: ['Groover ch. 33'],
+          pic: 'Rotate a bracket on the print bed and watch supports appear under every steep overhang. Look for the pose with the least waste, then check where scars will be left and whether the weak direction now faces the load.' },
+        { num: '8.3', kind: 'Invention', name: 'Stereolithography: light that turns resin solid', deps: ['waves-4.15', 'manuf-8.1'], refs: ['Groover ch. 33'],
+          pic: 'Give a resin a dose of light and read how deep it hardens. Plot depth against the logarithm of dose, find the threshold, then choose an exposure that binds each layer to the last without closing a small hole.' },
+        { num: '8.4', kind: 'Paper', name: 'Automatic Method for Fabricating a Plastic Model',
+          paper: { authors: 'Hideo Kodama', year: 1981, title: 'Automatic method for fabricating a three-dimensional plastic model with photo-hardening polymer',
+                   venue: 'Review of Scientific Instruments 52 (11): 1770–1773', doi: '10.1063/1.1136492' },
+          introduces: ['manuf-8.3'], deps: ['waves-4.15'], refs: [],
+          pic: 'Build a small house from layers of hardened resin, exposing through masks or with a moving fibre, from above or from below. Compare time, detail and stuck layers for the arrangements Kodama tried in Nagoya years before printers were sold.' },
+        { num: '8.5', kind: 'Phenomenon', name: 'Printed parts are weak between layers', deps: ['manuf-8.2', 'solid-3.1'], refs: ['Groover ch. 33'],
+          pic: 'Pull test bars printed flat, on edge and upright, and set nozzle heat and speed. The upright bar splits between layers; reorient a hook so that the load runs along the strands, and compare that with simply adding more plastic.' },
+        { num: '8.6', kind: 'Model', name: 'Printing metal: between unmelted powder and keyholes', deps: ['manuf-6.6', 'manuf-8.1'], refs: ['Kalpakjian & Schmid ch. 20'],
+          pic: 'Move laser power and speed over a map and look at cut sections. Too little energy leaves gaps, too much drills vapour holes, too much speed breaks the track into balls; find the window and see it shrink with a thicker powder layer.' },
+        { num: '8.7', kind: 'Concept', name: 'Material only where the load goes', deps: ['solid-8.1', 'manuf-8.2'], refs: ['Kalpakjian & Schmid ch. 20'],
+          pic: 'Remove little-stressed cells from a loaded beam, step by step, until a bone-like frame is left. Then add a second load or a rule that a mill must reach every face, and watch the elegant answer change.' },
+        { num: '8.8', kind: 'Paper', name: 'Thermodynamic Analysis of Resources in Manufacturing',
+          paper: { authors: 'Timothy G. Gutowski, Matthew S. Branham, Jeffrey B. Dahmus, Alissa J. Jones, Alexandre Thiriez and Dusan P. Sekulic', year: 2009, title: 'Thermodynamic Analysis of Resources Used in Manufacturing Processes',
+                   venue: 'Environmental Science & Technology 43 (5): 1584–1590', doi: '10.1021/es8016655' },
+          introduces: [], deps: ['energy-2.9', 'manuf-1.8'], refs: [],
+          pic: 'Place casting, moulding, machining, sparks and chip-making on log axes of energy per kilogram against speed. Processes that work slowly, often in vacuum or in tiny amounts, need far more; test what saves more: working faster, or switching machines off when they idle.' },
+        { num: '8.9', kind: 'Method', name: 'Photolithography: drawing with light and resist', deps: ['waves-7.7', 'circ-4.7'], refs: ['Groover ch. 34'],
+          pic: 'Put the steps coat, expose, develop, etch, strip in order to build a small transistor in cross-section. Then set wavelength and lens to see how fine a line can print, and shift one mask until the device fails.' },
+        { num: '8.10', kind: 'Phenomenon', name: 'Etching: why a trench grows sideways', deps: ['manuf-8.9'], refs: ['Groover ch. 34'],
+          pic: 'Etch a film through a gap with a liquid and with aimed ions. The liquid eats under the mask as far as it eats down, so fine lines vanish; set the ratio of sideways to downward speed and the mask you would need.' },
+        { num: '8.11', kind: 'Model', name: 'Yield: big chips catch more dust', deps: ['stoch-9.10', 'manuf-8.9'], refs: ['Groover ch. 34'],
+          pic: 'Scatter defects on a round wafer and cut it into large or small chips. Compare the good share with e^(−AD), then let the defects cluster and find more good chips than the simple formula promised.' },
+        { num: '8.12', kind: 'Paper', name: 'Cost-Size Optima of Monolithic Integrated Circuits',
+          paper: { authors: 'B. T. Murphy', year: 1964, title: 'Cost-size optima of monolithic integrated circuits',
+                   venue: 'Proceedings of the IEEE 52 (12): 1537–1545', doi: '10.1109/PROC.1964.3442' },
+          introduces: [], deps: ['manuf-8.11'], refs: [],
+          pic: 'Put more circuits on one chip and share the packaging cost, while yield drops. Find the chip size of least cost, change the way defect density varies from wafer to wafer, and see the best size move.' },
+        { num: '8.13', kind: 'Method', name: 'Soldering a circuit board: the ride through the oven', deps: ['pchem-11.9', 'mat-1.3', 'manuf-8.9'], refs: ['Groover ch. 35'],
+          pic: 'Print solder paste, place tiny parts and shape the oven’s temperature curve. Molten solder pulls a crooked part straight, but if one end melts first the part stands up like a tombstone; heat a large chip too fast and its joints crack as board and chip shrink apart.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 9
+    {
+      n: 9,
+      title: 'Lines, flow and supply',
+      summary: String.raw`A factory is a stream of parts, and its worst step sets the pace. Small irregularities pile up into long waits, above all when everyone is kept busy. This chapter lets you balance a line, limit the work in progress and trace a part back to its makers. It also asks what line work does to people, a question on which studies still disagree, and how to remove dangers from the work itself.`,
+      items: [
+        { num: '9.1', kind: 'Algorithm', name: 'Balancing a line to the beat of demand', deps: ['tech-10.3', 'cplx-2.3', 'manuf-1.7'], refs: ['Groover ch. 39'],
+          pic: 'Work out the beat from the orders of the day, then share twenty tasks among stations without breaking the order of work. Beat a greedy rule if you can, and see how one long task spoils every plan.' },
+        { num: '9.2', kind: 'Paper', name: 'The Assembly Line Balancing Problem',
+          paper: { authors: 'M. E. Salveson', year: 1955, title: 'The Assembly-Line Balancing Problem',
+                   venue: 'Transactions of the ASME 77 (6): 939–947', doi: '10.1115/1.4014559' },
+          introduces: ['manuf-9.1'], deps: [], refs: [],
+          pic: 'Turn a pile of task cards into a precedence graph and a choice of station loads. Add one task at a time and count the possible assignments, to see why Salveson turned a foreman’s skill into a mathematical problem.' },
+        { num: '9.3', kind: 'Hypothesis', name: 'Taylor and the pig iron of Bethlehem (contested)', deps: ['manuf-7.6'], refs: ['Hopp & Spearman, “Manufacturing in America”'], tags: ['history'],
+          pic: 'Set Taylor’s published story of the worker he called Schmidt (Henry Noll) beside the findings of Wrege and Perroni (1974), who went back to the records. Mark each claim as supported, changed or missing, and decide what the tale can still teach.' },
+        { num: '9.4', kind: 'Principle', name: 'The slowest step sets the pace', deps: ['stoch-11.6'], refs: ['Hopp & Spearman ch. 7'],
+          pic: 'Run four machines in a row and give extra speed to any one of them. Only the bottleneck helps, and then the bottleneck moves; add work to the line and find the least stock that still gives full output.' },
+        { num: '9.5', kind: 'Phenomenon', name: 'Why a fully busy factory is a slow one', deps: ['stoch-11.13', 'manuf-9.4'], refs: ['Hopp & Spearman ch. 8–9'],
+          pic: 'Push the use of one machine from 70 % to 99 % while arrivals and work times vary. Waiting explodes near full use; compare buying speed, cutting variation and leaving some time free, using Kingman’s approximation beside the simulation.' },
+        { num: '9.6', kind: 'Method', name: 'Kanban: let the next step ask', deps: ['manuf-9.4', 'stoch-11.6'], refs: ['Hopp & Spearman ch. 10'],
+          pic: 'Run the same line twice: once pushed by a plan, once with a fixed number of cards. Remove cards one by one until hidden troubles stop the line, then send in wildly changing orders and find where the card system suffers.' },
+        { num: '9.7', kind: 'Paper', name: 'Toyota Production System and Kanban System',
+          paper: { authors: 'Y. Sugimori, K. Kusunoki, F. Cho and S. Uchikawa', year: 1977, title: 'Toyota production system and Kanban system: Materialization of just-in-time and respect-for-human system',
+                   venue: 'International Journal of Production Research 15 (6): 553–564', doi: '10.1080/00207547708943149' },
+          introduces: [], deps: ['manuf-9.6'], refs: [],
+          pic: 'Compute the number of cards from demand, waiting time and a safety share, as the four Toyota authors do, and test it in a small simulation. Then compare the paper’s second promise, respect for people, with what your line asks of a worker.' },
+        { num: '9.8', kind: 'Method', name: 'Changing a die in minutes', deps: ['manuf-9.6', 'manuf-1.7', 'ops-5.2'], refs: ['Hopp & Spearman ch. 9'], pic: 'Sort the steps of a press change-over into those that need the press to stop and those that do not, in the spirit of Shigeo Shingo. Shorten the stop, then cut the batch size and watch stock and waiting fall together.' },
+        { num: '9.9', kind: 'Algorithm', name: 'Exploding a bill of materials', deps: ['algo-8.14', 'manuf-1.7'], refs: ['Hopp & Spearman ch. 3'],
+          pic: 'Order fifty bicycles for a date and let the parts tree work backwards to every spoke and screw. Change one lead time or one stock count that is wrong, and see which shortage appears and on which day.' },
+        { num: '9.10', kind: 'Event', name: 'One small valve stops Toyota: the Aisin fire of 1997', deps: ['manuf-9.6'], refs: ['Nishiguchi & Beaudet 2000, doi:10.1007/978-1-349-62753-0_8'], tags: ['history'],
+          pic: 'A brake valve comes almost only from one plant, and the plant burns on 1 February 1997. Give out drawings, tools and tasks to other firms day by day and compare your restart with the published accounts, which do not agree on its length.' },
+        { num: '9.11', kind: 'Method', name: 'Who made this? Tracing a supply chain', deps: ['manuf-9.9', 'ops-10.1'], refs: ['Groover ch. 41'], pic: 'Start from a shirt label and use open factory lists such as Open Supply Hub to go back step by step. Join records that spell one address in three ways, mark where the trail ends, and ask why clothing labels had to be searched for in the ruins to learn who had bought there after Rana Plaza fell in 2013.' },
+        { num: '9.12', kind: 'Hypothesis', name: 'Short cycles or whole cars? NUMMI and Uddevalla (contested)', deps: ['manuf-9.1', 'manuf-9.7'], refs: ['Hopp & Spearman, “The human element”'],
+          pic: 'Compare a one-minute task with building a large part of a car in a team. Place the case of Adler and Cole beside Berggren’s reply, sort their evidence on hours, learning and strain, and see how the winner depends on what you count.' },
+        { num: '9.13', kind: 'Method', name: 'Layout: by machine type, by line or by cell', deps: ['manuf-1.5', 'manuf-1.7', 'manuf-9.4'], refs: ['Groover ch. 39', 'Kalpakjian & Schmid ch. 39'],
+          pic: 'Draw the paths of six products across a shop floor and measure the tangle. Regroup the machines into cells for similar parts and the walking falls; then change the product mix or break one machine, and see what the tidy plan gave up.' },
+        { num: '9.14', alias: 'civil-11.4', name: 'Remove the danger first: the ladder of controls' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 10
+    {
+      n: 10,
+      title: 'Quality control',
+      summary: String.raw`Every process wobbles. The art is to know which wobble is a message and which is only noise, because reacting to noise makes things worse. Control charts, sampling plans and mistake-proof designs are tools for that. Each has blind spots, and the lessons let you find them.`,
+      items: [
+        { num: '10.1', kind: 'Concept', name: 'Common causes and special causes', deps: ['prob-3.4.1'], refs: ['e-Handbook ch. 6'],
+          pic: 'Watch a stream of invented part sizes and press a button whenever you think something has changed. Your hits and false alarms are counted; then the hidden truth appears, and with it the limits of a trained eye.' },
+        { num: '10.2', kind: 'Phenomenon', name: 'The funnel: how over-correcting adds error', deps: ['manuf-10.1', 'ctrl-1.9'], refs: ['e-Handbook ch. 6'],
+          pic: 'Drop marbles through a funnel at a target. Leave it alone, or move it after every miss by one of three rules. Leaving it wins; one rule doubles the variance and two run away. Then add a real drift and see when adjusting pays.' },
+        { num: '10.3', kind: 'Method', name: 'Shewhart’s control chart', deps: ['manuf-10.1', 'stat-1.20'], refs: ['e-Handbook ch. 6'],
+          pic: 'Take small samples each hour, plot mean and range, and set the limits from the scatter inside the samples. Mix two machines in one sample and the limits become so wide that the chart sees nothing.' },
+        { num: '10.4', kind: 'Paper', name: 'Statistics as an Aid in Maintaining Quality',
+          paper: { authors: 'W. A. Shewhart', year: 1925, title: 'The Application of Statistics as an Aid in Maintaining Quality of a Manufactured Product',
+                   venue: 'Journal of the American Statistical Association 20 (152): 546–548', doi: '10.1080/01621459.1925.10502930' },
+          introduces: [], deps: ['manuf-10.1'], refs: [],
+          pic: 'Compare monthly shares of defective parts from an invented factory and ask, as Shewhart did, whether chance alone could give such changes. Decide which months deserve a search, and add up the cost of searching for nothing.' },
+        { num: '10.5', kind: 'Proposition', name: 'Alarm rules: more ears, more false alarms', deps: ['manuf-10.3', 'stat-6.5'], refs: ['e-Handbook ch. 6'],
+          pic: 'Switch run rules on and off: one point beyond three sigma, two of three beyond two, eight on one side. Measure how long the chart waits before a true and before a false alarm, and choose rules for a cheap and for a costly stop.' },
+        { num: '10.6', kind: 'Method', name: 'CUSUM and EWMA: charts with a memory', deps: ['manuf-10.5'], refs: ['e-Handbook ch. 6'],
+          pic: 'Hide a small shift of half a sigma in a data stream. The ordinary chart sleeps, while a running sum or a fading average soon turns; set the memory, then try one big jump and compare again.' },
+        { num: '10.7', kind: 'Paper', name: 'Continuous Inspection Schemes',
+          paper: { authors: 'E. S. Page', year: 1954, title: 'Continuous Inspection Schemes',
+                   venue: 'Biometrika 41 (1–2): 100–115', doi: '10.1093/biomet/41.1-2.100' },
+          introduces: ['manuf-10.6'], deps: ['manuf-10.3'], refs: [],
+          pic: 'Give each inspected item a score, plus for good news and minus for bad, and act when the sum falls far enough from its peak. Tune score and distance and draw Page’s measure of a rule: how long it runs before it acts.' },
+        { num: '10.8', kind: 'Definition', name: 'Process capability: Cp and Cpk', deps: ['manuf-10.3', 'manuf-4.1'], refs: ['e-Handbook ch. 6'],
+          pic: 'Fit a bell curve between two limits and move its centre and width. Cp ignores the centre, Cpk does not; take only thirty parts and see how uncertain the index is, then feed it a skewed process and watch the predicted reject rate fail.' },
+        { num: '10.9', kind: 'Hypothesis', name: 'Six sigma and the 1.5-sigma shift (contested)', deps: ['manuf-10.8'], refs: ['e-Handbook ch. 6'],
+          pic: 'Compute defects per million for six sigma: about 0.002 if centred, 3.4 with the famous shift. Look for the shift in simulated and handbook data, and argue whether 1.5 is a law, a habit or a safety margin.' },
+        { num: '10.10', kind: 'Method', name: 'Acceptance sampling: judging a lot by a few', deps: ['stat-6.4', 'manuf-4.2'], refs: ['e-Handbook ch. 6'],
+          pic: 'Accept or refuse a lot after testing n pieces and allowing c bad ones. Draw the chance of acceptance for every quality, share the risk between buyer and maker, and find why “ten per cent of the lot” is a poor rule.' },
+        { num: '10.11', kind: 'Paper', name: 'A Method of Sampling Inspection',
+          paper: { authors: 'H. F. Dodge and H. G. Romig', year: 1929, title: 'A Method of Sampling Inspection',
+                   venue: 'Bell System Technical Journal 8 (4): 613–631', doi: '10.1002/j.1538-7305.1929.tb01240.x' },
+          introduces: [], deps: ['manuf-10.10'], refs: [],
+          pic: 'Sample each lot and check a refused lot piece by piece. Hold the buyer’s risk fixed and look for the plan with the least total inspection; then follow the quality that gets through, worst at a middling level of defects.' },
+        { num: '10.12', kind: 'Method', name: 'From tally to cause: Pareto and Ishikawa', deps: ['manuf-10.1'], refs: ['e-Handbook ch. 6'],
+          pic: 'Sort 200 invented defects by type, machine, shift and place on the part. One cut shows nothing and another shows it all; draw a cause tree in the style of Ishikawa Kaoru and choose the test that would prove you wrong.' },
+        { num: '10.13', kind: 'Method', name: 'Mistake-proofing: poka-yoke', deps: ['manuf-10.12'], refs: ['Groover ch. 42'],
+          pic: 'Redesign a plug, a tray of screws and a drug order form so that the wrong action is impossible, or at least shows at once. Then let tired virtual workers use them, and compare with a warning sign and a second inspector.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 11
+    {
+      n: 11,
+      title: 'Reliability',
+      summary: String.raw`Quality asks whether a thing works today; reliability asks whether it will still work next year. The answer is always a probability, learned from failures, from survivors and from tests that hurry time. Spare parts in parallel help a great deal, until one cause strikes them all. The chapter shows both the power of the sums and the ways they mislead.`,
+      items: [
+        { num: '11.1', kind: 'Definition', name: 'Reliability, failure rate and what MTBF does not say', deps: ['epi-9.1', 'stoch-9.1'], refs: ['Rausand et al. ch. 5'], pic: 'A small fan is sold with a mean time between failures of 100,000 hours, over eleven years. Run ten thousand of them for two years and see what the number does mean, then add wear-out and watch it mislead.' },
+        { num: '11.2', kind: 'Hypothesis', name: 'The bathtub curve (contested)', deps: ['manuf-11.1'], refs: ['Rausand et al. ch. 5', 'e-Handbook §8.1'],
+          pic: 'Mix weak parts, chance failures and wear-out and try to draw a bathtub. Then fit it to other failure records and ask whether they show a tub, a slope or the roller coaster that Wong and Lindstrom proposed for electronics in 1988; test whether burn-in would help each one.' },
+        { num: '11.3', kind: 'Method', name: 'The Weibull plot: what kind of failure is this?', deps: ['epi-9.6', 'manuf-11.1'], refs: ['e-Handbook §8.2', 'Rausand et al. ch. 14'],
+          pic: 'Plot failure times on Weibull axes and read the slope: early faults, chance or wear. Move one point, forget the parts that still work, or mix two failure types, and see the line bend or lie.' },
+        { num: '11.4', kind: 'Paper', name: 'A Statistical Distribution Function',
+          paper: { authors: 'Waloddi Weibull', year: 1951, title: 'A Statistical Distribution Function of Wide Applicability',
+                   venue: 'Journal of Applied Mechanics 18 (3): 293–297', doi: '10.1115/1.4010337' },
+          introduces: [], deps: ['mat-5.6'], refs: [],
+          pic: 'Break a chain of many links: the weakest one decides. Fit the curve to steel strength, bean sizes and human heights as Weibull’s paper does, judge which fits convince you, and note that he claims usefulness and not a law.' },
+        { num: '11.5', kind: 'Proposition', name: 'No failures in the test: what has been shown?', deps: ['manuf-11.1', 'stat-8.1'], refs: ['e-Handbook §8.3'],
+          pic: 'Test n parts for one lifetime and see none fail. Find how poor they could still be: 59 survivors show only a reliability of 95 %, at 95 % confidence. Trade more parts for longer tests, and see what assumption lets you.' },
+        { num: '11.6', kind: 'Model', name: 'Hidden failures: how often to test the alarm', deps: ['manuf-11.1', 'stoch-9.1'], refs: ['Rausand et al. ch. 13'],
+          pic: 'A smoke alarm or a relief valve can be dead for months without a sign. Set its failure rate and the time between tests and read the share of time it would not answer, about half of rate times interval; then let the test itself break or disable it now and then.' },
+        { num: '11.7', kind: 'Model', name: 'Series and parallel: chains and spare paths', deps: ['manuf-11.1'], refs: ['Rausand et al. ch. 6'],
+          pic: 'Wire blocks into a system and set the reliability of each. A long series is worse than its worst part; compare doubling the whole system with doubling each part, and find the weak block that deserves the money.' },
+        { num: '11.8', kind: 'Phenomenon', name: 'Common-cause failure: spares that fail together', deps: ['manuf-11.7'], refs: ['Rausand et al. ch. 8'],
+          pic: 'Add pumps in parallel and enjoy the falling risk. Then let one flood, one bad batch or one wrong setting hit them all: beyond two or three pumps nothing improves, but a pump of another make on another floor does.' },
+        { num: '11.9', kind: 'Paper', name: 'Reliable Circuits Using Less Reliable Relays',
+          paper: { authors: 'E. F. Moore and C. E. Shannon', year: 1956, title: 'Reliable circuits using less reliable relays',
+                   venue: 'Journal of the Franklin Institute 262 (3): 191–208', doi: '10.1016/0016-0032(56)90559-2' },
+          introduces: [], deps: ['manuf-11.7', 'tech-11.13'], refs: [],
+          pic: 'Replace one poor relay with a small net of poor relays, which may fail open or fail closed. The S-shaped curve of the net shows when copies improve on the single relay; build bigger nets and make bad parts act like a good one.' },
+        { num: '11.10', kind: 'Method', name: 'Fault trees and minimal cut sets', deps: ['manuf-11.7'], refs: ['Rausand et al. ch. 4, 6'],
+          pic: 'Start from “the lift door opens with no lift” and work down through and-gates and or-gates. Find the smallest sets of faults that bring it about; then let one power supply feed two branches and see the tree’s easy sum go wrong.' },
+        { num: '11.11', kind: 'Method', name: 'Failure modes and the trap of the risk number', deps: ['manuf-11.10'], refs: ['Rausand et al. ch. 4'],
+          pic: 'List how each part of a kettle can fail and rate severity, chance and detection from 1 to 10. Multiply, rank, then compare with your own judgement: very different troubles get the same number, and a small change of score flips the list.' },
+        { num: '11.12', kind: 'Method', name: 'Accelerated life tests: hurrying time with heat', deps: ['kin-2.1', 'manuf-11.3'], refs: ['e-Handbook §8.1, §8.4'],
+          pic: 'Age invented parts in three hot ovens, fit the Arrhenius line and predict life at room temperature. Change the activation energy a little and the answer moves by years; make the oven too hot and a new failure appears that would never occur in use.' },
+        { num: '11.13', alias: 'civil-1.5', name: 'Stress meets strength: beyond the safety factor' },
+        { num: '11.14', kind: 'Paper', name: 'Risk Analysis of the Space Shuttle: Pre-Challenger', paper: { authors: 'Siddhartha R. Dalal, Edward B. Fowlkes and Bruce Hoadley', year: 1989, title: 'Risk Analysis of the Space Shuttle: Pre-Challenger Prediction of Failure', venue: 'Journal of the American Statistical Association 84 (408): 945–957', doi: '10.1080/01621459.1989.10478858' }, introduces: [], deps: ['stat-13.10'], refs: [], pic: 'Turn the damage record of the 23 earlier flights into the chance that a joint fails outright at 31 °F, step by step as the authors do. Compare it with waiting for 60 °F, move each uncertain step, and see how far the paper’s figure of at least 13% can shift.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 12
+    {
+      n: 12,
+      title: 'Maintenance, repair and long life',
+      summary: String.raw`Most engineering work is keeping old things going. When should a part be replaced: on a date, on a sign, or only after it breaks? The answer depends on how it fails, and sometimes the best service is none. The last lessons look at the mistakes that maintenance itself can add, at the repair quarters that keep much of the world moving, and at what happens after the last repair.`,
+      items: [
+        { num: '12.1', kind: 'Definition', name: 'Availability: up time and down time', deps: ['stoch-11.4', 'manuf-11.1'], refs: ['Rausand et al. ch. 6'],
+          pic: 'Compare a pump that fails twice a year for a week with one that fails weekly for an hour. Set time to failure and time to repair, wait for spare parts from abroad, and find which change gives a clinic the most hours of water.' },
+        { num: '12.2', kind: 'Model', name: 'As good as new, or as bad as old?', deps: ['stoch-11.1', 'stoch-9.9', 'manuf-11.3'], refs: ['Rausand et al. ch. 10'],
+          pic: 'Repair a van again and again, either with a new engine or with the smallest fix that makes it run. Plot total failures against time: one curve settles to a line, the other bends upwards. Use it to say when to sell.' },
+        { num: '12.3', kind: 'Model', name: 'Replace it before it breaks?', deps: ['manuf-11.3', 'stoch-11.4'], refs: ['Rausand et al. ch. 12'],
+          pic: 'Slide the planned age for changing a belt and add the cost of planned and of sudden stops. With wear there is a best age; with chance failures there is none, and early changing only throws good parts away.' },
+        { num: '12.4', kind: 'Paper', name: 'Optimum Preventive Maintenance Policies',
+          paper: { authors: 'Richard Barlow and Larry Hunter', year: 1960, title: 'Optimum Preventive Maintenance Policies',
+                   venue: 'Operations Research 8 (1): 90–100', doi: '10.1287/opre.8.1.90' },
+          introduces: ['manuf-12.2'], deps: ['manuf-12.3'], refs: [],
+          pic: 'Compare the authors’ two plans: overhaul at a set running age, or overhaul on fixed dates with small repairs between. Find the best interval for each and see which suits a simple part and which a complex machine.' },
+        { num: '12.5', kind: 'Method', name: 'Listening to a bearing: a defect has a rhythm', deps: ['sig-5.1', 'solid-11.11'], refs: ['Rausand et al. ch. 12'],
+          pic: 'Compute how often a ball passes a crack from the size of the bearing, then look for that beat in open NASA/IMS run-to-failure records. Set an alarm level that warns early enough to plan the repair and does not cry wolf.' },
+        { num: '12.6', kind: 'Law', name: 'Archard’s law of wear', deps: ['mat-4.11', 'mech-1.15'], refs: ['Kalpakjian & Schmid ch. 33'],
+          pic: 'Rub a pin on a disc and set load, distance and hardness. Volume lost follows load times distance over hardness, and the visible area does not matter; pass a critical load and the wear jumps, so the law has an edge.' },
+        { num: '12.7', kind: 'Paper', name: 'Contact and Rubbing of Flat Surfaces',
+          paper: { authors: 'J. F. Archard', year: 1953, title: 'Contact and Rubbing of Flat Surfaces',
+                   venue: 'Journal of Applied Physics 24 (8): 981–988', doi: '10.1063/1.1721448' },
+          introduces: ['manuf-12.6'], deps: ['manuf-3.10', 'solid-11.11'], refs: [],
+          pic: 'Press two rough surfaces together and watch tiny contacts appear, grow and break. Double the load by adding contacts or by enlarging them, let one meeting in many tear off a grain, and see which picture gives simple proportional wear.' },
+        { num: '12.8', kind: 'Phenomenon', name: 'The Stribeck curve: dry, mixed and floating', deps: ['fluid-7.8', 'manuf-3.10'], refs: ['Kalpakjian & Schmid ch. 33'],
+          pic: 'Speed up an oiled shaft from rest and watch friction fall and then rise as the oil film lifts it. Change oil, load and roughness, and explain why most wear happens at start and stop.' },
+        { num: '12.9', kind: 'Paper', name: 'Reliability-Centered Maintenance',
+          paper: { authors: 'F. Stanley Nowlan and Howard F. Heap', year: 1978, title: 'Reliability-Centered Maintenance',
+                   venue: 'United Airlines report for the US Department of Defense, AD-A066579', doi: '10.21236/ADA066579' },
+          introduces: [], deps: ['manuf-11.2', 'manuf-12.3'], refs: [],
+          pic: 'Sort aircraft parts into the report’s six shapes of failure with age. Only a minority showed clear wear-out, so an age limit helps few of them; choose for each part whether to watch, replace, redesign or let fail.' },
+        { num: '12.10', kind: 'Method', name: 'Seeing inside without cutting: what a test can miss', deps: ['epi-2.1', 'imaging-5.3', 'solid-11.8'], refs: ['Kalpakjian & Schmid ch. 36'],
+          pic: 'Search a plate for hidden cracks with dye, ultrasound, eddy currents or X-rays. Compare which method sees which crack and plot the chance of finding a crack against its size, then set an inspection interval from the largest one you could miss, not the smallest one you found.' },
+        { num: '12.11', kind: 'Event', name: 'Flight 5390: eighty-four bolts, a hair too thin (1990)', deps: ['manuf-4.4', 'manuf-10.13'], refs: ['Rausand et al. ch. 3'], tags: ['history'],
+          pic: 'Pick windscreen bolts at night by matching an old one, as was done before this flight: 0.026 inch of difference is hard to see. Follow each barrier that failed, and add one change that would have caught it without asking for perfect people.' },
+        { num: '12.12', kind: 'Concept', name: 'Made to be mended: from Kumasi to the right to repair', deps: ['manuf-1.6', 'manuf-12.1'], refs: ['Groover ch. 32'],
+          pic: 'Score three phones for screws, glue, spare parts and manuals, and compare your weights with the repairability index France introduced in 2021. Then plan a gearbox repair in the workshops of Suame Magazine in Kumasi, where parts are also remade and shared between trades.' },
+        { num: '12.13', kind: 'Model', name: 'Reuse, remake or recycle?', deps: ['energy-1.7', 'manuf-1.8', 'manuf-12.12'], refs: ['Kalpakjian & Schmid ch. 40'],
+          pic: 'Send worn starter motors into three loops and count energy, labour and metal kept. Change how many come back, how worn they are and how much better new models have become, and find the case in which remaking an old one is the wrong choice.' },
+        { num: '12.14', kind: 'Paper', name: 'Learning Curve Approach to Reliability Monitoring',
+          paper: { authors: 'J. T. Duane', year: 1964, title: 'Learning Curve Approach to Reliability Monitoring',
+                   venue: 'IEEE Transactions on Aerospace 2 (2): 563–566', doi: '10.1109/TA.1964.4319640' },
+          introduces: [], deps: ['energy-1.11', 'stoch-9.9', 'manuf-12.2'], refs: [],
+          pic: 'Test a new machine, repair the design after each failure and plot total failures per hour against test time on log axes. A straight line appears; stop fixing causes and only swap parts, and it goes flat. Then predict how much testing a target needs, and doubt the forecast.' },
+      ],
+    },
+  ],
+};

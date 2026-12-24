@@ -1,0 +1,481 @@
+// Syllabus — Clinical Reasoning and Disease (curated course; see collection.js for references)
+//
+// Explanation, not medical advice. Every lesson that shows a patient uses an invented or synthetic case and says so.
+//
+// Sources consulted (research pass, December 2026):
+//   Textbooks and handbooks
+//   - Hunink, Weinstein et al., Decision Making in Health and Medicine, 2e (2014), chapter list (1 Elements … 5 Interpreting
+//     diagnostic information, 6 Deciding when to test, 7 Multiple test results, 9 Constrained resources, 10 Recurring events,
+//     11 Estimation, calibration and validation, 13 Psychology of judgment): https://repository.chds.hsph.harvard.edu/repository/2617/
+//   - Schwartz & Bergus, Medical Decision Making: A Physician’s Guide (2008), full contents (goals, valuing health, uncertainty,
+//     visualizing decisions, screening and testing, family, social values):
+//     https://assets.cambridge.org/97805216/97699/frontmatter/9780521697699_frontmatter.pdf
+//   - McGee, Evidence-Based Physical Diagnosis, 5e (2021), publisher page (parts: understanding the evidence, vital signs,
+//     head and neck, lungs, heart, abdomen, extremities, neurology):
+//     https://www.elsevier.com/books/evidence-based-physical-diagnosis/mcgee/978-0-323-75483-5
+//   - Robbins Basic Pathology (Kumar, Abbas & Aster): the opening general-pathology topics only (cell injury, inflammation and
+//     repair, haemodynamic disorders, neoplasia), seen in search results, not in the book; cited by topic, not by chapter.
+//   - Pathologia, University of Edinburgh, topic list: https://pathologia.ed.ac.uk/
+//   - OpenStax, Medical-Surgical Nursing: list of chapters, used only to compare topics:
+//     https://openstax.org/books/medical-surgical-nursing/pages/index
+//   - WHO Patient Safety Curriculum Guide: Multi-professional Edition (2011), publication page and overview sheet:
+//     https://www.who.int/publications/i/item/9789241501958
+//   Courses
+//   - MIT HST.035 Principle and Practice of Human Pathology, full session calendar:
+//     https://ocw.mit.edu/courses/hst-035-principle-and-practice-of-human-pathology-spring-2003/pages/calendar/
+//   - Columbia VP&S, Medical Decision-Making thread (reasoning, decision trees, sensitivity analysis, cognitive bias):
+//     https://www.vagelos.columbia.edu/education/academic-programs/md-program/curriculum/curricular-threads/medical-decision-making
+//   - Pittsburgh online course on diagnostic error (dual process, illness scripts, premature closure, overconfidence): topics
+//     from the search summary only, the site refused access: https://clinicalreasoning.pitt.edu/
+//   Item sources: the articles named in refs as “Author year” (Bowen 2006, Inker 2021, Samavat & Modell
+//     2004, Murray 2005, Kotov 2017, Dazzi 2014, Scull 2023 …) were looked up in Crossref or PubMed; they were
+//     read at record or abstract level only and must be read in full before a lesson is written. al-Rāzī in Greenhill’s
+//     translation: https://archive.org/details/b29341073 ; Nightingale 1858: https://archive.org/details/b20387118
+//   Second pass (editor, December 2026): compared with contents lists the first pass had not used:
+//   - Harrison’s Principles of Internal Medicine, 17e, full contents:
+//     https://highered.mheducation.com/sites/0071466339/information_center_view0/table_of_contents.html
+//     (gave: back pain, jaundice, thyroid tests, immune deficiency, dependence, schizophrenia)
+//   - Cooper et al. 2021, consensus statement on clinical reasoning curricula (UK CReME), Table 1, accepted manuscript:
+//     https://doi.org/10.1080/0142159X.2020.1842343 (gave: choosing the test, teams)
+//   - WHO Patient Safety Curriculum Guide, the 11 topic titles in the overview sheet (gave: topic 4 teams, topic 9 infection
+//     prevention, topic 11 medication); refs now carry the topic number.
+//   - The GMC’s MLA content map and the contents of McPhee, Pathophysiology of Disease could not be opened.
+//   Encyclopedia: https://en.wikipedia.org/wiki/Medical_diagnosis (section list).
+//   Not reachable, so not used as evidence for contents: National Academies, Improving Diagnosis in Health Care (2015, access
+//   denied); Tufts Introduction to Clinical Reasoning syllabus (empty reply); PDX Critical Disability (error page).
+// Landmark papers: DOI, authors, volume and pages checked against api.crossref.org in December 2026. Fagan’s name is missing in
+//   Crossref and comes from PubMed 1143310; the Barthel index has no DOI (PubMed 14258950); Wilson & Jungner from WHO IRIS;
+//   Laennec from archive.org. The other data sets named in the pics (SUPPORT2 at UCI, PTB-XL at
+//   PhysioNet, NHANES) had live pages on the same day; DDXPlus on figshare
+//   answered but was not opened. Check each licence before use.
+// Already owned elsewhere, so cited in deps and not repeated: sensitivity, specificity, predictive values, likelihood ratios,
+//   base rates, lead time, length time, overdiagnosis, spectrum bias, kappa, NNT, blinding, survival analysis (epi); ROC (psych,
+//   imaging); heuristics, framing, overconfidence (behav); organ mechanics and acid–base (physio); dosing and side effects (pharm).
+// Left out, and why: treatment protocols and doses (would read as advice); microbes and the working of immunity (→ mbio);
+//   molecular genetics (→ cell, devo); diets and vitamins (→ nutr); surface anatomy and gait (→ anat); training load (→ sport);
+//   hospital finance and scheduling (→ acct, ops); rights, consent law and abortion or assisted-dying debates (→ law, ethics);
+//   veterinary disease (→ agri). Cut to keep the plan near 130 items: percussion and murmurs, red flags, spoiled samples,
+//   imperfect reference standards (penetrance → devo; polygenic scores), transplant matching, tumour
+//   grading schemes, Helicobacter, PSA, cascade testing, frailty and coma scales, falls, bed rest, PHQ-9, behavioural activation.
+//   Cancer as many steps, two hits and Knudson 1971 (→ cell, devo) and Pauling 1949 (→ biochem) were removed here in the second pass.
+//   Self-harm appears only as evidence on how to listen and help; methods are never named.
+// Contested points are marked: definition of disease, Hickam against Occam, race in lab formulas, QALYs, mammography,
+//   size of antidepressant effects, categories in psychiatry, the Rosenhan study, neurodiversity.
+export default {
+  collection: 'clin',
+  chapters: [
+    // ───────────────────────────────────────────────────────────── 1
+    {
+      n: 1,
+      title: 'Illness, disease and the bedside',
+      summary: String.raw`A person feels ill; a clinician looks for a disease; a society decides who counts as sick. These three do not always agree. This chapter sets out the words, the signs a trained eye, ear or hand can pick up, and the lists by which diseases are named. Healers in Baghdad, Beijing, Paris and elsewhere met the same task with different tools.`,
+      items: [
+        { num: '1.1', kind: 'Concept', name: 'Illness, disease and sickness', deps: [], refs: ['Kleinman et al. 1978'],
+          pic: 'Place twelve invented people (silent high blood pressure, grief, a cold, a gene carrier, chronic pain with normal scans) in three overlapping circles: feels ill, has a disease, is treated as sick. Compare your map with those of a patient, a doctor and an employer, and find who falls between the circles.' },
+        { num: '1.2', kind: 'Hypothesis', name: 'What makes a condition a disease? (contested)', deps: ['clin-1.1'], refs: ['Boorse 1977'],
+          pic: 'Apply three rival rules (below normal function, harmful to the person, labelled by society) to test cases such as short stature, lactase loss, old age and left-handedness. Change a rule until it fits your judgement, then see which new case it gets wrong.' },
+        { num: '1.3', kind: 'Concept', name: 'Symptoms, signs and measurements', deps: ['clin-1.1'], refs: ['McGee, part 1'],
+          pic: 'Sort the findings of a synthetic case into told, seen and measured. Then hide one column at a time and see how the list of possible explanations grows or shrinks.' },
+        { num: '1.4', kind: 'Method', name: 'Taking a history: open and closed questions', deps: ['clin-1.3'], refs: ['Beckman & Frankel 1984'],
+          pic: 'Interview an invented patient with a limited number of turns. Early closed questions give quick answers but hide the worry that an open question brings out; replay the interview in another order and compare what you learned.' },
+        { num: '1.5', kind: 'Method', name: 'Vital signs and the body’s reserve', deps: ['clin-1.3', 'physio-1.1', 'physio-8.7'], refs: ['McGee, vital signs'],
+          pic: 'Bleed, heat or exhaust a simulated body and watch pulse, breathing, temperature and blood pressure respond in turn. Guess the cause from the pattern, and see why blood pressure alone gives a late warning in the healthy young.' },
+        { num: '1.6', kind: 'Hypothesis', name: 'Is 37 °C normal?', deps: ['clin-1.5', 'physio-9.14'], refs: ['Mackowiak et al. 1992'],
+          pic: 'Take readings from invented people at different hours, ages and body sites and draw your own cut-off for fever. Compare it with Wunderlich’s nineteenth-century 37 °C and the lower mean of Mackowiak’s 1992 volunteers, and count who changes from ill to well.' },
+        { num: '1.7', kind: 'Method', name: 'Skin signs on every skin tone', deps: ['clin-1.3'], refs: ['McGee, vital signs'],
+          pic: 'Drag a slider for melanin under a simulated patch with redness, jaundice or low oxygen. Find where colour alone stops helping and which other cues (warmth, swelling, eyes, palms) still work; then audit an invented picture atlas for missing tones.' },
+        { num: '1.8', kind: 'Method', name: 'Telling look-alikes apart: al-Rāzī on two rashes', deps: ['clin-1.3'], refs: ['al-Rāzī, tr. Greenhill (1848)'],
+          pic: 'Pull out the signs al-Rāzī gives for smallpox and for measles in the public-domain English translation of his Baghdad treatise. Build a two-column table, test it on invented cases, and see which of his signs separate the two and which are shared.' },
+        { num: '1.9', kind: 'Method', name: 'Reading the pulse in three traditions', deps: ['clin-1.5', 'epi-2.9'], refs: ['McGee, vital signs'],
+          pic: 'Describe the same simulated pulse waves with word lists from Galenic, Chinese (mài) and Āyurvedic (nāḍī) writing and from a modern chart. Compare how often two readers agree on rate, on rhythm and on finer qualities, and see that agreement and usefulness are separate questions.' },
+        { num: '1.10', kind: 'Method', name: 'Classifying disease: which cause gets the code?', deps: ['clin-1.1', 'epi-1.6'], refs: ['WHO, ICD-11'],
+          pic: 'Code a set of invented death certificates by writing the chain of causes. Swap “underlying cause” for “last event” and watch the table of leading causes change, though nobody’s death did.' },
+        { num: '1.11', kind: 'Paper', name: 'De l’auscultation médiate',
+          paper: { authors: 'R. T. H. Laennec', year: 1819, title: 'De l’auscultation médiate, ou Traité du diagnostic des maladies des poumons et du cœur, fondé principalement sur ce nouveau moyen d’exploration', venue: 'Brosson et Chaudé, Paris (2 volumes)', url: 'https://archive.org/details/delauscultationm01laen' },
+          introduces: [], deps: ['clin-1.3'], refs: [],
+          pic: 'Change the length and bore of a wooden tube on a model chest and compare it with an ear on the skin. Then match Laennec’s words for breath sounds to simulated lungs, and check each guess against the “autopsy”, which is how he tested his own.' },
+        { num: '1.12', kind: 'Paper', name: 'Culture, Illness, and Care',
+          paper: { authors: 'Arthur Kleinman, Leon Eisenberg and Byron Good', year: 1978, title: 'Culture, Illness, and Care: Clinical Lessons from Anthropologic and Cross-Cultural Research', venue: 'Annals of Internal Medicine 88 (2): 251–258', doi: '10.7326/0003-4819-88-2-251' },
+          introduces: [], deps: ['clin-1.1', 'clin-1.4'], refs: [],
+          pic: 'Use questions about cause, timing, fear and hoped-for help to draw two explanations of one invented illness, the patient’s and the clinician’s. Mark where they clash and negotiate a plan both can accept; skipping the questions leaves the plan unused.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 2
+    {
+      n: 2,
+      title: 'How a diagnosis is made',
+      summary: String.raw`Clinicians rarely collect all the facts and then think. They form a few guesses early, look for what would tell them apart, and revise. This chapter takes that process to pieces: summaries, scripts, lists of rivals, and the moment to stop. It also shows how good reasoning goes wrong, and what early computers added.`,
+      items: [
+        { num: '2.1', kind: 'Method', name: 'The one-sentence summary of a case', deps: ['clin-1.3', 'clin-1.4'], refs: ['Bowen 2006'],
+          pic: 'Cut a long invented history down to one sentence with who, how long and what pattern. The possible causes re-rank with every word you keep; find the detail whose loss changes the ranking most.' },
+        { num: '2.2', kind: 'Model', name: 'Hypothesis first: guess, predict, test', deps: ['clin-2.1', 'phil-6.2'], refs: ['Hunink ch. 1'],
+          pic: 'Reveal facts one by one about a synthetic patient from the open DDXPlus set and note your guesses after each. Your own trace shows how early the first guess came and which question split the rivals best.' },
+        { num: '2.3', kind: 'Concept', name: 'Illness scripts', deps: ['clin-2.1'], refs: ['Bowen 2006'],
+          pic: 'Build cards for three look-alike illnesses with who gets it, what goes wrong and how it unfolds. Match new cases to them; add an untypical case and decide whether to stretch the script or write another.' },
+        { num: '2.4', kind: 'Method', name: 'The differential: likely, and too serious to miss', deps: ['clin-2.2'], refs: ['Hunink ch. 1'],
+          pic: 'Place eight causes of an invented chest pain on a map of probability against harm if missed. Set how many you can check at once and see which rare cause still earns its place.' },
+        { num: '2.5', kind: 'Method', name: 'Working by structure: where, then what', deps: ['clin-2.4'], refs: ['McGee, neurology'],
+          pic: 'A numb and weak patient has lost different senses on the two sides. Click cuts through a simple map of nerve, spinal cord and brain until one cut explains all findings; only then choose the kind of damage from its speed.' },
+        { num: '2.6', kind: 'Model', name: 'Pattern recognition against slow analysis', deps: ['clin-2.3', 'behav-3.2'], refs: ['Hunink ch. 13'],
+          pic: 'Learn two invented rashes from examples, then sort new ones quickly, then with a checklist. Compare speed and errors on typical and odd cases, and find when each way of thinking wins.' },
+        { num: '2.7', kind: 'Principle', name: 'Occam against Hickam: one disease or several? (contested)', deps: ['clin-2.4', 'epi-1.3'], refs: ['Hilliard et al. 2004'],
+          pic: 'Set how rare a single unifying disease is and how common two separate ones are, and age the patient from 20 to 85. The balance tips from one explanation to two; find the crossing point.' },
+        { num: '2.8', kind: 'Method', name: 'Using time as a test', deps: ['clin-2.4'], refs: ['Hunink ch. 6'],
+          pic: 'Three illnesses look alike on day one but follow different curves. Choose when to look again and what would make you act sooner; waiting too long and never waiting both cost something in the tally.' },
+        { num: '2.9', kind: 'Phenomenon', name: 'Premature closure and the anchored case', deps: ['clin-2.2', 'behav-3.4'], refs: ['Croskerry 2003'],
+          pic: 'Two readers get the same invented file, but one sees a confident referral label first. Play both and compare how much later evidence was needed to change course; try “what else could it be?” at different steps.' },
+        { num: '2.10', kind: 'Paper', name: 'Reasoning Foundations of Medical Diagnosis',
+          paper: { authors: 'Robert S. Ledley and Lee B. Lusted', year: 1959, title: 'Reasoning Foundations of Medical Diagnosis', venue: 'Science 130 (3366): 9–21', doi: '10.1126/science.130.3366.9' },
+          introduces: [], deps: ['clin-2.2', 'phil-6.2'], refs: [],
+          pic: 'Rebuild the authors’ idea with punched-edge cards: each card is a combination of diseases and symptoms. Push the needle through for each finding and let impossible cards drop; then weight the cards that remain by probability and choose.' },
+        { num: '2.11', kind: 'Paper', name: 'Computer-aided Diagnosis of Acute Abdominal Pain',
+          paper: { authors: 'F. T. de Dombal, D. J. Leaper, J. R. Staniland, A. P. McCann and Jane C. Horrocks', year: 1972, title: 'Computer-aided Diagnosis of Acute Abdominal Pain', venue: 'BMJ 2 (5804): 9–13', doi: '10.1136/bmj.2.5804.9' },
+          introduces: [], deps: ['clin-2.10', 'ml-24.1e'], refs: [],
+          pic: 'Train a small Bayesian table on invented abdominal cases modelled on the Leeds study and race it against your own first guess. Then move it to a hospital with other patients and watch it slip until the table is counted anew.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 3
+    {
+      n: 3,
+      title: 'Tests and what they can tell',
+      summary: String.raw`A test result is a clue with a history: a sample, a machine, a comparison group and a reason for asking. This chapter follows a number from the vein to the decision. It shows why healthy people get abnormal results, when a test cannot change anything, and why a device or formula can serve some people worse than others.`,
+      items: [
+        { num: '3.1', kind: 'Definition', name: 'Reference intervals', deps: ['clin-1.3'], refs: ['Hunink ch. 5'],
+          pic: 'Pick your own “healthy” people from an NHANES table of blood values and mark the middle 95%. Change who counts as healthy, by age, sex or pregnancy, and see the same result move from normal to abnormal.' },
+        { num: '3.2', kind: 'Phenomenon', name: 'Test enough and something will be abnormal', deps: ['clin-3.1'], refs: ['Hunink ch. 7'],
+          pic: 'Order from one to forty blood tests for a perfectly healthy simulated person. With twenty independent tests about 64% have at least one flag; make the tests correlated and see how the figure falls.' },
+        { num: '3.3', kind: 'Method', name: 'Has the result really changed?', deps: ['clin-3.1', 'stat-12.9'], refs: ['Harris & Yasaka 1983'],
+          pic: 'Two results differ by 8%. Set the machine’s scatter and the body’s own day-to-day scatter to get the smallest change worth believing, then judge a run of invented results for signal or noise.' },
+        { num: '3.4', kind: 'Method', name: 'Reading a marker’s rise and fall', deps: ['clin-3.3', 'pharm-2.7'], refs: ['Thygesen et al. 2018'],
+          pic: 'A heart marker leaks out after injury and clears slowly. Choose two sampling times: one early sample misses the event, a raised but flat pair points to long-standing trouble, and a rising pair to a new one.' },
+        { num: '3.5', kind: 'Method', name: 'Which scan answers the question?', deps: ['clin-2.4', 'imaging-2.3', 'imaging-2.10', 'imaging-5.2'], refs: ['Hunink ch. 6'],
+          pic: 'Choose X-ray, CT, ultrasound, MRI or no scan for six invented questions, from a cracked bone to a lump in pregnancy. Each choice spends time, money and perhaps radiation; find a question where the cheapest machine wins and one where no picture changes the plan.' },
+        { num: '3.6', kind: 'Model', name: 'Chaining tests that are not independent', deps: ['epi-2.8', 'epi-2.4', 'stat-2.1'], refs: ['Hunink ch. 7'],
+          pic: 'Multiply the likelihood ratios of two tests, then compare with a crowd of simulated patients. Raise the overlap between the tests until the second adds nothing; the simple product stays falsely sure.' },
+        { num: '3.7', kind: 'Method', name: 'Clinical prediction rules', deps: ['clin-2.4', 'epi-7.4'], refs: ['Stiell et al. 1992'],
+          pic: 'Tick bedside findings for invented people with twisted ankles and let a rule decide who needs an X-ray. Drop one item from the rule and count X-rays saved against breaks missed; then try it on children, for whom it was not built.' },
+        { num: '3.8', kind: 'Phenomenon', name: 'Accidental findings and the cascade', deps: ['clin-3.2', 'epi-2.12'], refs: ['Schwartz & Bergus'],
+          pic: 'Scan 1,000 healthy simulated people and follow each small shadow through repeat scan, needle and operation. Set the size that triggers follow-up and weigh the few helped against the many worried or harmed.' },
+        { num: '3.9', kind: 'Hypothesis', name: 'Race in a lab formula: the eGFR debate (contested)', deps: ['physio-7.5', 'clin-3.1'], refs: ['Inker et al. 2021'],
+          pic: 'Run the published 2009 and 2021 creatinine equations on NHANES records and see who changes kidney-disease stage. Add cystatin C, compare the arguments for removing race, and find who gains and who loses at each cut-off.' },
+        { num: '3.10', kind: 'Paper', name: 'Nomogram for Bayes’s Theorem',
+          paper: { authors: 'T. J. Fagan', year: 1975, title: 'Nomogram for Bayes’s Theorem', venue: 'New England Journal of Medicine 293 (5): 257', doi: '10.1056/NEJM197507312930513' },
+          introduces: [], deps: ['epi-2.4', 'epi-2.2'], refs: [],
+          pic: 'Lay a straight edge across Fagan’s three scales from the chance before the test, through the likelihood ratio, to the chance after it. Then discover from the log-odds scales why a straight line can do this at all.' },
+        { num: '3.11', kind: 'Paper', name: 'The Threshold Approach to Clinical Decision Making',
+          paper: { authors: 'Stephen G. Pauker and Jerome P. Kassirer', year: 1980, title: 'The Threshold Approach to Clinical Decision Making', venue: 'New England Journal of Medicine 302 (20): 1109–1117', doi: '10.1056/NEJM198005153022003' },
+          introduces: [], deps: ['clin-3.10', 'epi-2.2', 'phil-5.6'], refs: [],
+          pic: 'Draw the expected value of leaving alone, testing and treating against the chance of disease. The crossings give two thresholds; make the test riskier and watch the testing zone shrink until no result could justify it.' },
+        { num: '3.12', kind: 'Paper', name: 'Racial Bias in Pulse Oximetry Measurement',
+          paper: { authors: 'Michael W. Sjoding, Robert P. Dickson, Theodore J. Iwashyna, Steven E. Gay and Thomas S. Valley', year: 2020, title: 'Racial Bias in Pulse Oximetry Measurement', venue: 'New England Journal of Medicine 383 (25): 2477–2478', doi: '10.1056/NEJMc2029240' },
+          introduces: [], deps: ['imaging-2.11', 'physio-6.2', 'clin-1.7'], refs: [],
+          pic: 'Compare finger-clip readings with arterial oxygen in two simulated groups with the paper’s error rates. Set one alarm level for all and count hidden low oxygen in each group; then test whether moving the alarm or fixing the device repairs it.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 4
+    {
+      n: 4,
+      title: 'Injury, inflammation and blocked flow',
+      summary: String.raw`Many diseases are ordinary defences and repairs that act too late, too long or in the wrong place. This chapter begins with one injured cell and follows damage through inflammation, scarring and clotting to the failure of the whole circulation. The recurring lesson is that timing decides what can still be saved.`,
+      items: [
+        { num: '4.1', kind: 'Phenomenon', name: 'Reversible and irreversible cell injury', deps: ['physio-1.7', 'physio-1.11'], refs: ['Robbins, cell injury'],
+          pic: 'Cut the oxygen to a model cell: pumps slow, salt and water enter, the cell swells. Restore the supply at different moments and find the point after which recovery fails.' },
+        { num: '4.2', alias: 'mbio-9.9', name: 'Inflammation: redness, heat, swelling, pain' },
+        { num: '4.3', kind: 'Model', name: 'When inflammation does not stop', deps: ['clin-4.2', 'ode-6.3'], refs: ['Robbins, inflammation'],
+          pic: 'Set how fast the trigger is cleared and how strongly inflammation feeds itself. The model settles, smoulders or runs away; find a short intervention that moves it back and one that comes too late.' },
+        { num: '4.4', kind: 'Phenomenon', name: 'Healing and scarring', deps: ['clin-4.2'], refs: ['Robbins, repair'],
+          pic: 'Heal a wound with adjustable gap, blood flow and infection. Watch strength return over weeks but never quite to the original, and compare liver, skin and heart muscle, which differ in what they can regrow.' },
+        { num: '4.5', kind: 'Model', name: 'Virchow’s triad: why clots form', deps: ['physio-4.10', 'clin-4.2'], refs: ['Robbins, haemodynamics'],
+          pic: 'Raise three sliders (slow flow, damaged wall, clot-prone blood) in a vein and an artery. Give a long flight, surgery or an inherited tendency to an invented person and see how causes multiply; note that the name “triad” came after Virchow.' },
+        { num: '4.6', kind: 'Phenomenon', name: 'Embolism: where will the clot lodge?', deps: ['clin-4.5', 'physio-4.4'], refs: ['Robbins, haemodynamics'],
+          pic: 'Release a clot from a leg vein, the left heart or a neck artery and predict its landing place before it runs along the vessel map. Open a small hole between the atria and explain the surprising result.' },
+        { num: '4.7', kind: 'Model', name: 'Atherosclerosis: slow plaque, sudden blockage', deps: ['clin-4.2', 'clin-4.5', 'physio-4.18'], refs: ['Robbins, vessels'],
+          pic: 'Feed a vessel wall with cholesterol, pressure and smoke across simulated decades. Compare a thick stable cap with a thin one: the narrower artery gives warning pain, but the less narrow one may burst first.' },
+        { num: '4.8', kind: 'Phenomenon', name: 'Infarction and the price of delay', deps: ['clin-4.1', 'clin-4.6'], refs: ['MIT HST.035, ischaemia'],
+          pic: 'Block a branch of a model organ’s supply and reopen it after a chosen time. Dead tissue spreads from the most vulnerable zone; compare brain, heart and leg clocks, and add a side branch that buys time.' },
+        { num: '4.9', kind: 'Model', name: 'Four kinds of shock', deps: ['physio-4.17', 'physio-6.11', 'clin-1.5'], refs: ['Robbins, shock'],
+          pic: 'Break the circulation in one of four places: too little blood, a weak pump, a block, or slack vessels. Read filling, output and skin warmth to name the kind, then see why giving fluid helps one and burdens another.' },
+        { num: '4.10', kind: 'Definition', name: 'Sepsis: a definition that keeps moving', deps: ['clin-4.3', 'clin-4.9'], refs: ['Singer et al. 2016'],
+          pic: 'Apply the older criteria and the 2016 organ-dysfunction criteria to the same invented ward. Count who is included, how early and how many die in each group; choose a rule for quick alarm and another for a trial.' },
+        { num: '4.11', kind: 'Phenomenon', name: 'Vicious circles in failing organs', deps: ['clin-4.9', 'physio-3.5', 'physio-8.10'], refs: ['MIT HST.035, heart'],
+          pic: 'Weaken a simulated heart and let the body’s rescue responses hold more salt and squeeze the vessels. Pressure is saved for days but the pump wears out over months; cut the loop at different points and compare.' },
+        { num: '4.12', kind: 'Paper', name: 'Thresholds in cerebral ischemia: the ischemic penumbra',
+          paper: { authors: 'J. Astrup, B. K. Siesjö and L. Symon', year: 1981, title: 'Thresholds in cerebral ischemia – the ischemic penumbra', venue: 'Stroke 12 (6): 723–725', doi: '10.1161/01.str.12.6.723' },
+          introduces: [], deps: ['clin-4.8', 'physio-1.8'], refs: [],
+          pic: 'Lower blood flow over a strip of model brain. One threshold silences the cells and a lower one kills them; the band between is silent but alive, and shrinks as you wait to restore flow.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 5
+    {
+      n: 5,
+      title: 'Genes, cancer and misdirected defences',
+      summary: String.raw`Some diseases start in one altered molecule, some in cells that escape control, some in an immune system aimed at the wrong target. A single gene rarely tells the whole story, because other genes, chance and the way people live shape the result. This chapter links tiny changes to bedside patterns and marks where the link is loose.`,
+      items: [
+        { num: '5.1', alias: 'devo-1.8', name: 'Reading a family tree for disease' },
+        { num: '5.2', kind: 'Method', name: 'A gene variant nobody can read yet', deps: ['clin-5.1', 'phil-6.2'], refs: ['Richards et al. 2015'],
+          pic: 'Weigh clues about an invented DNA variant: how common it is, whether it runs with illness in the family, what it does to the protein. It moves between harmless, uncertain and harmful; use a reference set lacking one ancestry and see who is left with “uncertain”.' },
+        { num: '5.3', kind: 'Model', name: 'Sickle cell disease: from one letter to a crisis', deps: ['clin-5.1', 'popgen-4.8', 'physio-6.2', 'clin-4.6', 'biochem-2.12'], refs: ['MIT HST.035, sickle cell'], pic: 'Lower the oxygen, slow the flow or add fetal haemoglobin in a narrow vessel full of model red cells. Cells sickle only after a delay, so passing quickly saves them; find which change prevents the jam.' },
+        { num: '5.4', kind: 'Concept', name: 'Allergy, autoimmunity and four roads to harm', deps: ['clin-4.2', 'mbio-11.9', 'mbio-11.10'], refs: ['Robbins, immune disorders'], pic: 'Match four invented cases (hives, a wrong transfusion, joint pain after serum, a delayed rash from nickel) to the clocks and actors behind them. Move the onset time and see which mechanism still fits.' },
+        { num: '5.5', alias: 'mbio-11.14', name: 'Which defence is missing? Clues from infections' },
+        { num: '5.6', kind: 'Concept', name: 'Benign, malignant and in between', deps: ['clin-4.4', 'epi-2.9'], refs: ['Robbins, neoplasia'],
+          pic: 'Grade drawn tissue patches by cell shape, disorder and whether the border is breached. Compare your calls with another reader’s; agreement is high at the ends and low in the middle, where labels change treatment.' },
+        { num: '5.7', kind: 'Method', name: 'Staging a cancer: how far has it spread?', deps: ['clin-5.6', 'clin-4.6', 'epi-9.9'], refs: ['Robbins, neoplasia'],
+          pic: 'Set size, lymph nodes and distant spread for an invented tumour and predict which change shifts the outlook most. Then give the clinic a sharper scanner: people move up a stage, and survival improves in every stage though nobody lives a day longer.' },
+        { num: '5.8', kind: 'Model', name: 'Clumping proteins and brain decline', deps: ['clin-4.1'], refs: ['MIT HST.035, neurodegeneration'],
+          pic: 'Seed misfolded protein in a map of linked brain areas and see decline spread along the links. Clear clumps early and late: removing them may no longer bring function back, which is why the target itself is debated.' },
+        { num: '5.9', alias: 'devo-1.11', name: 'The Incidence of Alkaptonuria' },
+        { num: '5.10', kind: 'Paper', name: 'The Clonal Evolution of Tumor Cell Populations', paper: { authors: 'Peter C. Nowell', year: 1976, title: 'The Clonal Evolution of Tumor Cell Populations', venue: 'Science 194 (4260): 23–28', doi: '10.1126/science.959840' }, introduces: [], deps: ['clin-5.6', 'popgen-6.10', 'pharm-7.8', 'cell-12.2'], refs: [], pic: 'Follow Nowell’s argument that a tumour starts from one cell and changes by mutation and selection, and mark what chromosomes could show in 1976. Then treat the tumour with one strong drug, two together or drugs in turn, and see when a rare resistant branch takes over.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 6
+    {
+      n: 6,
+      title: 'Common conditions as mechanisms',
+      summary: String.raw`Here the general ideas meet conditions that fill clinics around the world. Each lesson lets you break one part of a working system and read the traces it leaves. The aim is to understand the reasoning behind a pattern, not to diagnose a real person.`,
+      items: [
+        { num: '6.1', kind: 'Method', name: 'Reading an ECG: rate, rhythm and blocked muscle', deps: ['physio-3.9', 'clin-4.8'], refs: ['MIT HST.035, heart'],
+          pic: 'Step through real recordings from the open PTB-XL collection with a fixed order of questions. Then block an artery in a model heart, see which leads change, and work back from leads to region.' },
+        { num: '6.2', kind: 'Concept', name: 'High blood pressure: a line across a slope', deps: ['epi-3.12', 'physio-4.1', 'clin-3.3'], refs: ['Robbins, vessels'],
+          pic: 'Take one, three or many readings in clinic and at home from NHANES-like people and move the cut-off. The labelled share jumps although risk rises smoothly; test how a wrong cuff size or a tense visit changes the label.' },
+        { num: '6.3', kind: 'Method', name: 'Blocked or stiff lungs: the flow–volume loop', deps: ['physio-5.4', 'physio-5.2'], refs: ['MIT HST.035, lung'],
+          pic: 'Narrow the airways or stiffen the lung and blow into a simulated spirometer. Use the shape and the ratio to name the pattern, give a reliever to separate asthma-like from fixed narrowing, and spot a half-hearted blow.' },
+        { num: '6.4', kind: 'Method', name: 'Anaemia: follow cell size and new cells', deps: ['physio-6.14', 'clin-3.1'], refs: ['Robbins, blood'],
+          pic: 'Cause a shortage of red cells by bleeding, missing iron, missing B12, inherited thalassaemia or early destruction. Read size, spread and young cells to work back to the cause, then find the pair that needs one more test.' },
+        { num: '6.5', kind: 'Concept', name: 'Diabetes: one name, several routes', deps: ['physio-9.9', 'physio-9.6', 'physio-7.8'], refs: ['Robbins, endocrine'],
+          pic: 'Remove insulin suddenly, or raise resistance while the pancreas slowly tires. Follow sugar, thirst and weight, and set the diagnostic cut-off on glucose or on HbA1c; some simulated people pass one and fail the other.' },
+        { num: '6.6', kind: 'Method', name: 'Which gland is at fault? Reading a hormone pair', deps: ['physio-9.11', 'clin-3.1'], refs: ['Robbins, endocrine'],
+          pic: 'Break the thyroid loop at the gland, at the pituitary or with an outside supply of hormone. Plot the hormone against its controller and name the fault from the quarter of the map; one point sits in the grey zone, so decide whether to act or to test again.' },
+        { num: '6.7', kind: 'Method', name: 'Kidney injury: before, inside or after?', deps: ['physio-7.2', 'physio-7.12', 'physio-7.5'], refs: ['MIT HST.035, kidney'],
+          pic: 'Lower the inflow, damage the filter or tubes, or block the outflow. Creatinine rises late in all three; use urine and a scan to tell them apart, and see how much function was gone before the number moved.' },
+        { num: '6.8', kind: 'Method', name: 'Jaundice: too much made, stuck or blocked?', deps: ['clin-2.5', 'clin-3.1', 'clin-1.7'], refs: ['Robbins, liver'],
+          pic: 'Break the path of the yellow pigment before, in or after a model liver: burst red cells, injured liver cells or a stone in the duct. Read blood, urine and stool to find the place, then see why most newborns turn slightly yellow and why some still need prompt care.' },
+        { num: '6.9', kind: 'Method', name: 'Stroke: map the loss to the artery', deps: ['clin-2.5', 'clin-4.12', 'ling-10.10'], refs: ['MIT HST.035, nervous system'],
+          pic: 'Block an artery on a brain map and see which speech, face, arm or sight tasks fail; then get the losses and find the artery. Blood and blockage can look the same at the bedside, so decide what a scan must answer first.' },
+        { num: '6.10', kind: 'Phenomenon', name: 'Delirium: a brain with too little reserve', deps: ['clin-1.4', 'clin-2.8'], refs: ['Inouye et al. 2014'],
+          pic: 'Load an invented older patient with infection, a new medicine, no glasses and a noisy night. Set her reserve and watch attention fluctuate; remove burdens one by one and separate it from dementia by its course.' },
+        { num: '6.11', kind: 'Phenomenon', name: 'Back pain: when the picture misleads', deps: ['clin-3.8', 'clin-2.8'], refs: ['Brinjikji et al. 2015', 'Hartvigsen et al. 2018'],
+          pic: 'Guess which of twenty invented spine scans belong to people in pain; worn discs are common in people without any. Set age and see how often a “finding” turns up by chance, then pick the few warning signs that would make a scan worthwhile.' },
+        { num: '6.12', kind: 'Model', name: 'Tooth decay: the acid curve after a snack', deps: ['physio-8.2'], refs: ['Stephan 1944'],
+          pic: 'Eat the same sugar at once or in ten sips and watch plaque acidity cross the level where enamel dissolves. Add saliva and fluoride, and see why frequency can matter more than amount.' },
+        { num: '6.13', kind: 'Model', name: 'Mothers in danger: three delays', deps: ['clin-4.9', 'epi-1.6'], refs: ['Thaddeus & Maine 1994'],
+          pic: 'Give a simulated district adjustable time to seek help, time to reach care and time to be treated. Use World Bank and WHO country figures to compare settings, and find which hour is cheapest to save where roads or blood are lacking.' },
+        { num: '6.14', kind: 'Paper', name: 'Oral Maintenance Therapy for Cholera in Adults', paper: { authors: 'David R. Nalin, Richard A. Cash, Rafiqul Islam, Majid Molla and Robert A. Phillips', year: 1968, title: 'Oral Maintenance Therapy for Cholera in Adults', venue: 'The Lancet 292 (7564): 370–372', doi: '10.1016/s0140-6736(68)90591-6' }, introduces: [], deps: ['physio-1.6', 'physio-1.4', 'clin-4.9', 'cell-7.6'], refs: [], pic: 'Give adults recovering from cholera shock a drip alone, or a drink of salts and glucose matched to what they lose hour by hour. Count how much intravenous fluid each group still needs, and decide what a small trial had to show before doctors could trust a drink.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 7
+    {
+      n: 7,
+      title: 'Screening and early detection',
+      summary: String.raw`Screening offers a test to people who feel well. That turns the usual bargain round: most cannot gain, and some will be harmed. This chapter builds programmes step by step, looks at the ones that worked, and gives the disputed ones a fair hearing with absolute numbers.`,
+      items: [
+        { num: '7.1', kind: 'Principle', name: 'Screening is a programme, not a test', deps: ['epi-2.2', 'clin-3.2'], refs: ['Wilson & Jungner 1968'],
+          pic: 'Build the chain from invitation to test, recall, diagnosis and treatment, with a loss at each link. An excellent test in a leaky chain saves fewer people than a modest one in a tight chain; spend a fixed budget on one link.' },
+        { num: '7.2', kind: 'Method', name: 'One thousand people: icons instead of percentages', deps: ['epi-3.4', 'epi-2.2', 'behav-3.7'], refs: ['Schwartz & Bergus'],
+          pic: 'Turn an advert’s “cuts deaths by a fifth” into 1,000 small figures with and without screening. Fill in deaths avoided, false alarms and needless treatments, and see how your choice changes when the base risk does.' },
+        { num: '7.3', kind: 'Method', name: 'Cervical cancer: test, vaccinate or both?', deps: ['clin-7.1', 'epi-10.7'], refs: ['MIT HST.035, cervical neoplasia'],
+          pic: 'Run a simulated cohort with smears, HPV tests or vaccination and set how many women each reaches. Compare settings with few laboratories, self-taken samples and one visit; explore when a cancer could become rare.' },
+        { num: '7.4', kind: 'Hypothesis', name: 'Breast screening: weighing the evidence (contested)', deps: ['clin-7.2', 'epi-2.12', 'epi-8.8'], refs: ['Marmot et al. 2013'],
+          pic: 'Pool the published trials with and without those that critics doubt, and change the share counted as overdiagnosed. See how careful groups reach different advice from the same table, and which age moves the balance.' },
+        { num: '7.5', kind: 'Method', name: 'Carrier screening: Cyprus, Iran and beyond', deps: ['popgen-1.5', 'clin-5.1'], refs: ['Samavat & Modell 2004'],
+          pic: 'Compare dated programmes for thalassaemia carriers, before marriage or in pregnancy, voluntary or required. Change uptake and choices in a simulation of births, and list what the count of births alone leaves out about pressure and stigma.' },
+        { num: '7.6', kind: 'Phenomenon', name: 'Who comes to screening?', deps: ['epi-6.2', 'epi-6.3', 'causal-2.1'], refs: ['Schwartz & Bergus'],
+          pic: 'Let healthier people accept the invitation more often. Attenders outlive non-attenders even when the test does nothing; compare groups as invited instead and recover the true effect.' },
+        { num: '7.7', kind: 'Method', name: 'An algorithm reads the scans', deps: ['psych-2.14', 'psych-2.12', 'imaging-1.10'], refs: ['Lång et al. 2023'],
+          pic: 'Set how much you trust a program that marks images, and let it be first reader, second reader or filter. Test the pair, not the program alone: over-trust copies its misses, distrust wastes its finds, and a new scanner shifts both.' },
+        { num: '7.8', kind: 'Paper', name: 'Principles and Practice of Screening for Disease',
+          paper: { authors: 'J. M. G. Wilson and G. Jungner', year: 1968, title: 'Principles and Practice of Screening for Disease', venue: 'WHO Public Health Papers 34, Geneva', url: 'https://iris.who.int/handle/10665/37650' },
+          introduces: [], deps: ['clin-7.1'], refs: [],
+          pic: 'Score five real proposals, from high blood pressure to whole-genome tests for babies, against the ten principles. Weight them as you see fit and discover which one you quietly dropped to let your favourite pass.' },
+        { num: '7.9', kind: 'Paper', name: 'A Simple Phenylalanine Method for Newborns', paper: { authors: 'Robert Guthrie and Ada Susi', year: 1963, title: 'A Simple Phenylalanine Method for Detecting Phenylketonuria in Large Populations of Newborn Infants', venue: 'Pediatrics 32 (3): 338–343', doi: '10.1542/peds.32.3.338' }, introduces: [], deps: ['clin-7.1', 'epi-2.7', 'nutr-11.8'], refs: [], pic: 'Lay dried blood spots on a plate where bacteria grow only if the amino acid is high. Read the ring sizes, set the cut-off, choose the day of the test, and compare one late diagnosis with many worried parents.' },
+        { num: '7.10', kind: 'Paper', name: 'Korea’s Thyroid-Cancer “Epidemic”',
+          paper: { authors: 'Hyeong Sik Ahn, Hyun Jung Kim and H. Gilbert Welch', year: 2014, title: 'Korea’s Thyroid-Cancer “Epidemic” — Screening and Overdiagnosis', venue: 'New England Journal of Medicine 371 (19): 1765–1767', doi: '10.1056/NEJMp1409841' },
+          introduces: [], deps: ['epi-2.12', 'clin-3.8'], refs: [],
+          pic: 'Redraw diagnoses and deaths on one time axis: one climbs steeply, the other lies flat. Test three stories (more disease, better treatment, more looking) against both curves and regional screening rates.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 8
+    {
+      n: 8,
+      title: 'Prognosis: what happens next',
+      summary: String.raw`People often ask not “what is it?” but “what will happen to me?”. Answers come from following many others, and must then be turned back into words for one person. This chapter treats scores, curves, charts and trajectories, and asks how to be honest about a range.`,
+      items: [
+        { num: '8.1', kind: 'Concept', name: 'Natural history of a disease', deps: ['epi-1.4', 'epi-5.1'], refs: ['Hunink ch. 10'],
+          pic: 'Follow a crowd of simulated untreated people through silent, felt and late phases. Start the clock at infection, first symptom or first clinic visit and compare the “usual course” each clinic would describe.' },
+        { num: '8.2', kind: 'Concept', name: 'Why the average is not your future', deps: ['epi-9.8', 'epi-9.3'], refs: ['Hunink ch. 10'],
+          pic: 'Shape a survival curve with a fixed median of eight months and stretch its tail. Read off best, typical and worst cases for ten people, as in Stephen Jay Gould’s essay on his own diagnosis, and choose honest words.' },
+        { num: '8.3', kind: 'Method', name: 'Good ranking, wrong numbers: calibration', deps: ['epi-7.4', 'imaging-1.10', 'behav-3.13'], refs: ['Hunink ch. 11'],
+          pic: 'Fit a risk score on part of the open SUPPORT2 hospital data and test it on the rest. It may rank people well yet predict double the true risk; move it to a healthier group and repair only the intercept.' },
+        { num: '8.4', kind: 'Phenomenon', name: 'Self-fulfilling prognosis', deps: ['clin-8.3', 'epi-4.6'], refs: ['Becker et al. 2001'],
+          pic: 'Let a team withdraw care when a score predicts death. The score then looks perfect whatever its first accuracy; add a waiting period or hide the score and see how much of its success was made by its use.' },
+        { num: '8.5', kind: 'Method', name: 'Early-warning scores on the ward', deps: ['clin-1.5', 'epi-2.7'], refs: ['WHO Patient Safety Guide, topic 6'],
+          pic: 'Give points to small changes in pulse, breath and alertness on simulated charts and set the level that calls help. Compare cut-offs by crises caught, hours gained and needless calls at night.' },
+        { num: '8.6', kind: 'Concept', name: 'Living with several conditions at once', deps: ['clin-2.7', 'epi-9.7'], refs: ['Schwartz & Bergus'],
+          pic: 'Apply five separate single-disease plans to one invented woman of 78. The daily list grows to many hours and some advice conflicts; pick what matters to her, cut the rest and see how little is lost in expected months.' },
+        { num: '8.7', kind: 'Concept', name: 'Three paths near the end of life', deps: ['clin-8.1'], refs: ['Murray et al. 2005'],
+          pic: 'Compare ability over the last years in cancer, organ failure and frailty: steady then a fall, dips with rescues, or a long slope. Decide for each path when to talk about wishes, and see how a fixed rule fails two of them.' },
+        { num: '8.8', kind: 'Method', name: 'Words for risk: “rare”, “likely”, “soon”', deps: ['behav-3.3', 'clin-7.2'], refs: ['Schwartz & Bergus'],
+          pic: 'Put a number on ten risk words and compare the spread with other readers’ answers. Rewrite one invented letter with words, percentages and counts, in two languages if you can, and test which version is remembered rightly.' },
+        { num: '8.9', kind: 'Paper', name: 'A New Method of Evaluation of the Newborn Infant',
+          paper: { authors: 'Virginia Apgar', year: 1953, title: 'A Proposal for a New Method of Evaluation of the Newborn Infant', venue: 'Current Researches in Anesthesia & Analgesia 32 (1): 260–267', doi: '10.1213/00000539-195301000-00041' },
+          introduces: [], deps: ['clin-1.5', 'epi-2.9'], refs: [],
+          pic: 'Score simulated newborns on five signs at one minute and again at five. Compare raters, find which sign changes last, and see why a low score calls for help now but says little about a single child’s school years.' },
+        { num: '8.10', kind: 'Paper', name: 'Cervicographs in the Management of Labour',
+          paper: { authors: 'R. H. Philpott and W. M. Castle', year: 1972, title: 'Cervicographs in the Management of Labour in Primigravidae', venue: 'Journal of Obstetrics and Gynaecology of the British Commonwealth 79 (7): 592–598', doi: '10.1111/j.1471-0528.1972.tb14207.x' },
+          introduces: [], deps: ['clin-8.5', 'clin-6.13'], refs: [],
+          pic: 'Plot labour on the sheet designed in what is now Zimbabwe so that midwives could send women on in time. Place alert and action lines, change the distance to hospital, and test a personal curve against the fixed one-centimetre-an-hour rule now questioned.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 9
+    {
+      n: 9,
+      title: 'Choosing a treatment',
+      summary: String.raw`Knowing the disease does not yet say what to do. A treatment must help more than it harms, in this person, by a measure this person cares about. This chapter joins evidence with values: decision trees, trade-offs, surprises from trials, and the choice to stop.`,
+      items: [
+        { num: '9.1', kind: 'Principle', name: 'How sure must we be to treat?', deps: ['epi-2.2', 'phil-5.6'], refs: ['Pauker & Kassirer 1975', 'Hunink ch. 6'],
+          pic: 'Weigh the harm of treating the healthy against the harm of leaving the ill. The balance alone fixes the probability at which to act; compare a cheap antibiotic, an operation and a toxic drug on the same scale.' },
+        { num: '9.2', kind: 'Principle', name: 'The same drug helps some far more', deps: ['epi-3.5', 'epi-3.11'], refs: ['Hunink ch. 12'],
+          pic: 'Hold the relative effect fixed and move a person’s starting risk. Benefit grows with risk while harm stays level; find the point below which the drug costs more than it gives.' },
+        { num: '9.3', alias: 'ops-1.5', name: 'Drawing a decision tree' },
+        { num: '9.4', kind: 'Method', name: 'Putting a value on a state of health', deps: ['micro-13.2', 'behav-2.2'], refs: ['Hunink ch. 4'],
+          pic: 'Value the same invented condition in three ways: point on a line, give up years, or take a gamble. The three answers differ; compare them with those of people who live with the condition, who often rate it higher.' },
+        { num: '9.5', kind: 'Hypothesis', name: 'QALYs: fair measure or unfair ruler? (contested)', deps: ['clin-9.4', 'micro-11.9'], refs: ['Hunink ch. 9', 'Schwartz & Bergus'],
+          pic: 'Share a fixed budget among five treatments by cost per quality-adjusted year. Then see what happens to disabled people, the old and those with rare diseases, and try other rules; no ruler is free of values.' },
+        { num: '9.6', kind: 'Model', name: 'Markov models of a long illness', deps: ['stoch-2.5', 'clin-8.1', 'clin-9.3'], refs: ['Hunink ch. 10'],
+          pic: 'Move 1,000 people each year between well, ill and dead with probabilities you set. Add a treatment that slows one arrow and read off gained years; remove the time limit and the ranking of options may flip.' },
+        { num: '9.7', kind: 'Phenomenon', name: 'Got better, but because of the treatment?', deps: ['epi-8.2', 'stat-12.9', 'clin-8.1'], refs: ['Hróbjartsson & Gøtzsche 2001'],
+          pic: 'Enter simulated patients on their worst day and give nothing, a dummy or a drug. Split the improvement into natural course, swing back to average, expectation and drug, and hide the untreated group to see what one is tempted to claim.' },
+        { num: '9.8', kind: 'Method', name: 'Sharing the decision', deps: ['clin-9.4', 'clin-8.8'], refs: ['Schwartz & Bergus'],
+          pic: 'Play an invented talk about knee pain with a simple aid: options, chances, what matters. Swap the person’s goals from walking the grandchildren to avoiding hospital, and the best choice changes while the evidence stays put.' },
+        { num: '9.9', kind: 'Method', name: 'How strong is this advice? Grading evidence', deps: ['epi-8.9', 'clin-9.2'], refs: ['Hunink ch. 8'],
+          pic: 'Rate a small body of studies for bias, scatter, indirectness and missing trials, and watch confidence fall step by step. Then separate two questions: how sure are we, and how strongly should we recommend?' },
+        { num: '9.10', kind: 'Phenomenon', name: 'The prescribing cascade, and stopping', deps: ['pharm-7.7', 'pharm-5.5', 'clin-8.6'], refs: ['Rochon & Gurwitz 1997'],
+          pic: 'A side effect is taken for a new disease and earns a second medicine, then a third. Trace an invented list back to its start and plan which to review first with the patient; pairs of possible interactions grow as n(n − 1)/2.' },
+        { num: '9.11', kind: 'Paper', name: 'Randomized Trials in Individual Patients',
+          paper: { authors: 'Gordon Guyatt, David Sackett, D. Wayne Taylor, John Ghong, Robin Roberts and Stewart Pugsley', year: 1986, title: 'Determining Optimal Therapy — Randomized Trials in Individual Patients', venue: 'New England Journal of Medicine 314 (14): 889–892', doi: '10.1056/NEJM198604033141406' },
+          introduces: [], deps: ['epi-8.6', 'epi-8.2'], refs: [],
+          pic: 'Run a blinded trial on one simulated person with pairs of drug and dummy weeks in random order. Choose the number of pairs and the wash-out; try it with a stable ache and with a cold, and find where the method breaks.' },
+        { num: '9.12', kind: 'Paper', name: 'Encainide, Flecainide, or Placebo (CAST)',
+          paper: { authors: 'Debra S. Echt, Philip R. Liebson, L. Brent Mitchell et al.', year: 1991, title: 'Mortality and Morbidity in Patients Receiving Encainide, Flecainide, or Placebo: The Cardiac Arrhythmia Suppression Trial', venue: 'New England Journal of Medicine 324 (12): 781–788', doi: '10.1056/NEJM199103213241201' },
+          introduces: [], deps: ['physio-3.10', 'epi-8.7', 'causal-7.6'], refs: [],
+          pic: 'The drugs calm extra heartbeats on the trace. Now add the deaths in each arm as the trial goes on and decide when to stop; draw the hidden arrow that makes a better trace and a worse outcome go together.' },
+        { num: '9.13', kind: 'Paper', name: 'Early Palliative Care in Lung Cancer',
+          paper: { authors: 'Jennifer S. Temel, Joseph A. Greer, Alona Muzikansky et al.', year: 2010, title: 'Early Palliative Care for Patients with Metastatic Non–Small-Cell Lung Cancer', venue: 'New England Journal of Medicine 363 (8): 733–742', doi: '10.1056/NEJMoa1000678' },
+          introduces: [], deps: ['clin-8.7', 'epi-9.4'], refs: [],
+          pic: 'Compare quality of life, mood, late chemotherapy and survival in the two arms. Predict each before it is shown; then ask which results the trial was planned to test and which need another trial.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 10
+    {
+      n: 10,
+      title: 'Safe care',
+      summary: String.raw`Care itself can injure. Most harm comes less from careless people than from ordinary people in systems that make slips easy and hard to catch. This chapter lets you redesign labels, handovers, alarms and wards, and shows how to tell real improvement from luck.`,
+      items: [
+        { num: '10.1', alias: 'hci-5.1', name: 'Slips, lapses, mistakes and shortcuts' },
+        { num: '10.2', kind: 'Method', name: 'Look-alike names, decimal points and connectors', deps: ['clin-10.1', 'psych-8.9'], refs: ['WHO Patient Safety Guide, topics 2 and 11'],
+          pic: 'Fill invented orders from a shelf under time pressure: twin names, and a “1.0” read as “10”. Change letter case, drop the needless zero, move the boxes apart or make the wrong plug impossible to fit, and rank the fixes by errors left.' },
+        { num: '10.3', kind: 'Method', name: 'Clean hands at the right moment', deps: ['epi-4.5', 'clin-10.1'], refs: ['Sax et al. 2007', 'Pittet et al. 2000'],
+          pic: 'Steer a nurse through a simulated ward round where unseen microbes ride on hands, bed rails and phones. You can afford only some washes: place them, reveal the trail, and compare with the five moments; then move the hand rub to the bedside and count again.' },
+        { num: '10.4', kind: 'Method', name: 'Handover: what gets lost between shifts', deps: ['clin-2.1', 'info-2.10'], refs: ['WHO Patient Safety Guide, topic 4'],
+          pic: 'Pass an invented patient’s story through four shifts by free speech, then with a fixed frame and read-back. Count facts lost, facts added and the worry that vanished; test what an interruption costs.' },
+        { num: '10.5', kind: 'Phenomenon', name: 'Speaking up to someone senior', deps: ['clin-10.4', 'psych-11.8'], refs: ['WHO Patient Safety Guide, topic 4'],
+          pic: 'In an invented operating room a student notices the wrong side is marked. Pick hints, questions or plain words and set how the surgeon met earlier warnings; find the wording and the climate in which the concern is heard in time.' },
+        { num: '10.6', kind: 'Phenomenon', name: 'Alarm fatigue', deps: ['psych-2.12', 'clin-8.5'], refs: ['Drew et al. 2014'],
+          pic: 'Sit at a simulated monitor desk where most alarms are false. Lower the limits and hear the noise grow while replies slow; tune limits per patient until the true crisis is answered first.' },
+        { num: '10.7', kind: 'Method', name: 'Root causes: one chain or a web?', deps: ['clin-10.1', 'clin-2.9', 'causal-3.4', 'se-12.2'], refs: ['WHO Patient Safety Guide, topic 5'], pic: 'Ask “why?” five times about one invented drug error and you get a single neat chain. Ask the nurse, the pharmacist and the porter as well and it becomes a web. Choose remedies, run a hundred more shifts, and see which ones also prevent errors that have not happened yet.' },
+        { num: '10.8', kind: 'Principle', name: 'Blame, trust and a just response', deps: ['clin-10.7'], refs: ['WHO Patient Safety Guide, topic 5'],
+          pic: 'Judge the same act with a good, a poor and a terrible outcome. Set how harshly a simulated hospital punishes and watch reports dry up while harm goes on; find where to draw the line for real recklessness.' },
+        { num: '10.9', kind: 'Method', name: 'Run charts: is the ward improving?', deps: ['stat-12.9', 'clin-3.3', 'manuf-10.1'], refs: ['Perla et al. 2011'], pic: 'Mark on a monthly chart of falls where you think a new policy worked, then see where it truly began. Add limits from chance alone and rules for runs, and stop praising or scolding noise.' },
+        { num: '10.10', kind: 'Paper', name: 'Incidence of Adverse Events and Negligence',
+          paper: { authors: 'Troyen A. Brennan, Lucian L. Leape, Nan M. Laird et al.', year: 1991, title: 'Incidence of Adverse Events and Negligence in Hospitalized Patients: Results of the Harvard Medical Practice Study I', venue: 'New England Journal of Medicine 324 (6): 370–376', doi: '10.1056/NEJM199102073240604' },
+          introduces: [], deps: ['epi-2.9', 'clin-10.1'], refs: [],
+          pic: 'Review a sample of invented records in the study’s two steps, nurse screen then doctor judgement. Scale your count up to a whole state with its margin of error, and see how one rater’s habit moves the headline.' },
+        { num: '10.11', kind: 'Paper', name: 'Human Error: Models and Management',
+          paper: { authors: 'James Reason', year: 2000, title: 'Human error: models and management', venue: 'BMJ 320 (7237): 768–770', doi: '10.1136/bmj.320.7237.768' },
+          introduces: [], deps: ['clin-10.1', 'clin-10.8'], refs: [],
+          pic: 'Slide slices of cheese with moving holes and see how rarely all line up. Then link the holes, so that one tired night opens them together, and discover why five weak checks may protect less than they promise.' },
+        { num: '10.12', kind: 'Paper', name: 'A Surgical Safety Checklist in a Global Population',
+          paper: { authors: 'Alex B. Haynes, Thomas G. Weiser, William R. Berry et al.', year: 2009, title: 'A Surgical Safety Checklist to Reduce Morbidity and Mortality in a Global Population', venue: 'New England Journal of Medicine 360 (5): 491–499', doi: '10.1056/NEJMsa0810119' },
+          introduces: [], deps: ['clin-10.4', 'clin-10.11', 'causal-2.1'], refs: [],
+          pic: 'Compare complications before and after in eight hospitals from Ifakara and New Delhi to Toronto and Manila. Run the pauses in a simulated theatre, ticked or truly spoken, and see why later roll-outs found smaller effects.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 11
+    {
+      n: 11,
+      title: 'Nursing, recovery and rehabilitation',
+      summary: String.raw`Much of getting better happens between the doctor’s visits. Nurses watch, prevent and teach; therapists and patients rebuild skills; families and community workers carry on at home. This chapter looks at what they notice, how function is measured, and how the setting can disable or enable.`,
+      items: [
+        { num: '11.1', kind: 'Method', name: 'The nursing cycle: assess, plan, act, look again', deps: ['clin-2.2', 'clin-1.4'], refs: ['Toney-Butler & Thayer 2023'],
+          pic: 'Care for an invented patient through one night with limited minutes. Choose what to check, do and leave; skipping the second look hides that a sensible plan is failing.' },
+        { num: '11.2', kind: 'Model', name: 'Pressure injuries: load, time and turning', deps: ['clin-4.1', 'clin-4.8'], refs: ['Bergstrom et al. 1987'],
+          pic: 'Lay a model body on a bed and set surface, posture, moisture and nourishment. Tissue over the heel and tail bone runs short of blood first; choose a turning plan that protects both skin and sleep.' },
+        { num: '11.3', kind: 'Method', name: 'Measuring pain that nobody else can feel', deps: ['psych-3.1', 'epi-2.9'], refs: ['Breivik et al. 2008'],
+          pic: 'Rate simulated pains with numbers, faces, words and behaviour. Compare people, days and languages, include someone who cannot speak, and decide which change is large enough to matter to the person.' },
+        { num: '11.4', kind: 'Model', name: 'The ICF: the same body, another setting', deps: ['clin-1.1'], refs: ['WHO ICF'],
+          pic: 'Fix an impairment and change the setting: stairs, ramp, captions, assistant, attitude. Activity and participation bars move though the body does not; code three first-person accounts (openly licensed or written for the lesson with disabled advisers) and compare your codes with another reader’s.' },
+        { num: '11.5', kind: 'Model', name: 'The social model of disability', deps: ['clin-11.4'], refs: ['WHO ICF'],
+          pic: 'Send different travellers through a street and mark each barrier as body, building or attitude. Remove one and count all who gain, prams and suitcases too; then listen to disabled writers who say that pain and fatigue remain.' },
+        { num: '11.6', kind: 'Method', name: 'Rebuild it or work around it?', deps: ['clin-11.4', 'neuro-8.5'], refs: ['Wolf et al. 2006'],
+          pic: 'Train a weak simulated arm or let the other do the work. Compensation wins this week, practice may win this season; find the starting strength and hours at which each plan pays, and when to combine them.' },
+        { num: '11.7', kind: 'Invention', name: 'Artificial limbs: Jaipur foot to powered hand', deps: ['clin-11.4'], refs: ['Bhargava 2019'],
+          pic: 'Fit an invented farmer who squats, walks barefoot and works in wet fields, and an office cyclist. Choose sockets, feet and grips by weight, cost and repair near home; the cleverest device can end in a cupboard.' },
+        { num: '11.8', kind: 'Method', name: 'Community health workers: care that comes home', deps: ['clin-7.1', 'clin-6.13', 'epi-8.6'], refs: ['Sallnow et al. 2010'],
+          pic: 'Send a fixed number of workers into a simulated district with short or long lists of tasks. Compare designs inspired by Brazil’s agentes de saúde, Ethiopia’s health extension and neighbourhood palliative care in Kerala; find when overload undoes the gain.' },
+        { num: '11.9', kind: 'Paper', name: 'Functional Evaluation: The Barthel Index',
+          paper: { authors: 'Florence I. Mahoney and Dorothea W. Barthel', year: 1965, title: 'Functional Evaluation: The Barthel Index', venue: 'Maryland State Medical Journal 14: 61–65', url: 'https://pubmed.ncbi.nlm.nih.gov/14258950/' },
+          introduces: [], deps: ['clin-11.4', 'psych-12.1'], refs: [],
+          pic: 'Score daily tasks for invented patients and follow the total at admission, discharge and home. Find two people with the same score but opposite needs, and one who reaches the ceiling and still cannot cook or work.' },
+        { num: '11.10', kind: 'Paper', name: 'Pain Mechanisms: A New Theory',
+          paper: { authors: 'Ronald Melzack and Patrick D. Wall', year: 1965, title: 'Pain Mechanisms: A New Theory', venue: 'Science 150 (3699): 971–979', doi: '10.1126/science.150.3699.971' },
+          introduces: [], deps: ['clin-11.3'], refs: [],
+          pic: 'Send signals from thin and thick fibres to a gate cell and add commands from the brain. Rubbing a knock or being absorbed in a game closes the gate; then mark which details of the wiring later work rejected.' },
+        { num: '11.11', kind: 'Paper', name: 'Hospital Nurse Staffing and Patient Mortality',
+          paper: { authors: 'Linda H. Aiken, Sean P. Clarke, Douglas M. Sloane, Julie Sochalski and Jeffrey H. Silber', year: 2002, title: 'Hospital Nurse Staffing and Patient Mortality, Nurse Burnout, and Job Dissatisfaction', venue: 'JAMA 288 (16): 1987–1993', doi: '10.1001/jama.288.16.1987' },
+          introduces: [], deps: ['epi-7.4', 'clin-11.1', 'epi-4.6'], refs: [],
+          pic: 'Add one patient per nurse and use the paper’s odds ratio to work out extra deaths per 1,000. Then let richer hospitals have both more nurses and better equipment, and see what a cross-section cannot settle.' },
+      ],
+    },
+    // ───────────────────────────────────────────────────────────── 12
+    {
+      n: 12,
+      title: 'Mental health, disability and difference',
+      summary: String.raw`Mental distress and disability test every idea in this collection, because lab values help little and labels carry weight. This chapter studies how conditions are described, what helps, and who decides what counts as a problem. Evidence stands beside the voices of people who live with the labels. Some lessons touch on distress; none describes methods of self-harm.`,
+      items: [
+        { num: '12.1', kind: 'Method', name: 'One label, many combinations of symptoms', deps: ['clin-1.2', 'clin-1.10'], refs: ['Zimmerman et al. 2015'],
+          pic: 'Tick five or more of nine symptoms, with at least one of two core ones, and count: 227 different sets earn the same label. Find two that share a single symptom, and discuss what the name still tells us.' },
+        { num: '12.2', kind: 'Hypothesis', name: 'Boxes or scales? (contested)', deps: ['clin-12.1', 'clin-6.2', 'psych-12.4'], refs: ['Kotov et al. 2017'],
+          pic: 'Look for a natural gap between low and high distress in 5,000 invented questionnaire totals, smooth or two-humped as you choose. Draw a line where you like, count who is in, and weigh what services, insurers and researchers each need from it.' },
+        { num: '12.3', kind: 'Method', name: 'Facing a fear step by step', deps: ['psych-10.2', 'clin-9.8'], refs: ['Craske et al. 2014'],
+          pic: 'Help an invented person afraid of dogs to build a ladder of steps they choose. Escape brings relief but keeps the fear; staying teaches that nothing happened, and practice in only one place fades elsewhere.' },
+        { num: '12.4', kind: 'Hypothesis', name: 'How well do antidepressants work? (contested)', deps: ['epi-8.2', 'psych-12.8', 'psych-12.6', 'clin-9.2'], refs: ['Cipriani et al. 2018'],
+          pic: 'Overlay the score changes of simulated drug and placebo groups with the small average gap that meta-analyses report. Add hidden trials and unequal response, and see how one result supports both “hardly works” and “helps some a lot”. Stopping a medicine is a talk with a clinician.' },
+        { num: '12.5', kind: 'Hypothesis', name: 'Psychosis: when everything seems to matter (debated)', deps: ['neuro-8.11', 'clin-12.1'], refs: ['Kapur 2003'],
+          pic: 'Turn up a “this is important” signal on neutral events in an invented person’s day and let a story grow that ties them together. Turning it down stops new links but the story fades slowly; then test what the model leaves out: voices, trauma, culture, and the many who recover or live well.' },
+        { num: '12.6', kind: 'Hypothesis', name: 'Addiction: disease, habit or circumstance? (contested)', deps: ['clin-1.2', 'pharm-6.13', 'psych-10.10', 'neuro-8.11'], refs: ['McLellan et al. 2000'],
+          pic: 'Give an invented person tolerance, strong cues, stress and few other rewards, one at a time, and follow use over two years. Compare return to use with missed treatment in asthma or high blood pressure, then change housing, support or medicine and judge which account explains most.' },
+        { num: '12.7', kind: 'Hypothesis', name: 'Does asking about suicide do harm?', deps: ['epi-8.8', 'clin-1.4'], refs: ['Dazzi et al. 2014'],
+          pic: 'Compare the review’s studies of people who were asked and not asked: none found a significant rise in thoughts of suicide. Then choose replies in an invented talk that keep a friend speaking and bring in support, with local help lines shown.' },
+        { num: '12.8', kind: 'Concept', name: 'Distress in different languages', deps: ['clin-1.12', 'clin-12.1', 'psych-12.1'], refs: ['Kleinman et al. 1978'],
+          pic: 'Match descriptions of kufungisisa (Shona), khyâl attacks (Khmer), hwa-byung (Korean) and nervios (Spanish) with a standard symptom list. Mark what fits, what is lost and what outsiders wrongly add; the Western list is itself one idiom.' },
+        { num: '12.9', kind: 'Phenomenon', name: 'Stigma: labels, distance and contact', deps: ['clin-1.1', 'clin-12.1'], refs: ['Corrigan et al. 2012'],
+          pic: 'Rewrite public-domain or invented headlines about mental illness and rate the distance readers want to keep. In a simulated town compare a fact poster, a “brain disease” message and real contact, and watch who stops asking for help.' },
+        { num: '12.10', kind: 'Event', name: 'Closing the asylum: Trieste and Law 180 (1978)', deps: ['clin-12.9'], refs: ['Foot 2014'],
+          pic: 'Compare dated bed counts and accounts from Franco Basaglia’s Italy with a place that shut wards without building local care. Move money and people between beds, homes and centres, and find what happens when one step comes before the other.' },
+        { num: '12.11', kind: 'Hypothesis', name: 'Neurodiversity: disorder or difference? (contested)', deps: ['clin-1.2', 'clin-11.5', 'clin-12.2'], refs: ['Crompton et al. 2020', 'Crompton et al. 2025'],
+          pic: 'Pass a story along simulated chains of autistic, non-autistic and mixed people. A small 2020 study lost most in mixed chains, a later larger one did not; set the group size and see how both can happen. Then weigh views from autistic people with high and low support needs and their families.' },
+        { num: '12.12', kind: 'Paper', name: 'The Need for a New Medical Model',
+          paper: { authors: 'George L. Engel', year: 1977, title: 'The Need for a New Medical Model: A Challenge for Biomedicine', venue: 'Science 196 (4286): 129–136', doi: '10.1126/science.847460' },
+          introduces: [], deps: ['clin-1.1'], refs: [],
+          pic: 'Explain one invented patient’s diabetes crisis at the level of cells, person, family and wages, and choose one act at each. Then ask the critics’ question: does the model predict anything, or only remind us to look wider?' },
+        { num: '12.13', kind: 'Paper', name: 'The Friendship Bench Trial in Zimbabwe',
+          paper: { authors: 'Dixon Chibanda, Helen A. Weiss, Ruth Verhey et al.', year: 2016, title: 'Effect of a Primary Care–Based Psychological Intervention on Symptoms of Common Mental Disorders in Zimbabwe: A Randomized Clinical Trial', venue: 'JAMA 316 (24): 2618–2626', doi: '10.1001/jama.2016.19102' },
+          introduces: [], deps: ['epi-8.6', 'clin-11.8', 'clin-12.8'], refs: [],
+          pic: 'Compare symptom scores after six months in clinics randomised to trained lay health workers on a bench or to usual care. Work through one problem with an invented visitor, then test how far results travel with other staff and other languages.' },
+        { num: '12.14', kind: 'Paper', name: 'On Being Sane in Insane Places (contested)',
+          paper: { authors: 'D. L. Rosenhan', year: 1973, title: 'On Being Sane in Insane Places', venue: 'Science 179 (4070): 250–258', doi: '10.1126/science.179.4070.250' },
+          introduces: [], deps: ['clin-2.9', 'clin-12.9', 'epi-2.3'], refs: ['Scull 2023'],
+          pic: 'Set out what the paper claims, then lay beside it the later findings of Cahalan and Scull that records do not match. Decide which conclusions rest only on this study, and which on other evidence about labels and wards.' },
+      ],
+    },
+  ],
+};

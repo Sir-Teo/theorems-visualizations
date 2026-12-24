@@ -842,7 +842,7 @@ export function renderTreemap(host, G, { field = null, onField, onCollection, on
         const mx = Math.floor((w - 10) / (big ? 6.4 : 6));
         const t = svg('text', { x: x + 5, y: y + 13, 'font-size': big ? 12 : 10.5, 'font-weight': 600, class: 'tm-label', fill: 'var(--ink)', 'pointer-events': 'none' }, cg);
         t.textContent = lab.length > mx ? (big && C.short.length <= mx ? C.short : lab.slice(0, Math.max(1, mx - 1)) + '…') : lab;
-        if (h > 34 && w > 60 && !field) { const n = svg('text', { x: x + 5, y: y + 27, 'font-size': 10, 'font-family': 'var(--font-mono)', class: 'tm-label', fill: 'var(--ink-2)', 'pointer-events': 'none' }, cg); n.textContent = C.count ? `${C.count}${C.planned ? ` +${C.planned}` : ''}` : C.planned ? `${C.planned} planned` : 'planned'; }
+        if (h > 34 && w > 60 && !field) { const label = C.count ? `${C.count}${C.planned ? ` +${C.planned}` : ''}` : C.planned ? `${C.planned} planned` : 'planned'; if (label.length * 6.1 + 9 <= w) { const n = svg('text', { x: x + 5, y: y + 27, 'font-size': 10, 'font-family': 'var(--font-mono)', class: 'tm-label', fill: 'var(--ink-2)', 'pointer-events': 'none' }, cg); n.textContent = label; } }
       }
       svg('title', {}, cg).textContent = `${C.title} — ${C.count} written${C.planned ? `, ${C.planned} planned` : ''}`;
       cg.addEventListener('click', (e) => { e.stopPropagation(); onCollection?.(C.id); });

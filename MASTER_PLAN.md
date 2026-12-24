@@ -13,6 +13,8 @@
 
 > **Wave integration · 2026-10-24:** The user explicitly requested pushing `codex/wave-six-expansion` and merging its committed work into `main`. This integration combines that branch through `84d784cb` with the existing universal-atlas delivery. Uncommitted GEO 6 drafts and other worktree changes remain local. This specific authorization supersedes earlier local-only instructions for this merge; it does not authorize deployment. See [integration verification](docs/verification/wave6-main-merge.md).
 
+> **Plan expansion · 2026-12-24:** At the user’s request the plan now holds 51 further collections with 612 chapters and 7,188 planned lessons: geometry to category theory, computing practice, the missing sciences, care, engineering, business, law, culture, performance, design, crafts, history, literature, religion and ethics. See [the new inventories](docs/plan-expansion-2026-12.md) and section 9.4. The atlas has 136 collections, 85 of them with written lessons. Older passages of this plan that say “85 collections” describe the state before this date.
+
 ## 0. The mission
 
 Build a living, explorable atlas of human knowledge: **what people know, how they know it, how they use it, how ideas connect, and where uncertainty and disagreement remain—across disciplines, cultures, places, and time.**
@@ -140,6 +142,8 @@ Use small adapters and reusable components. Heavy media loads only when needed. 
 The atlas has substantial formal and quantitative coverage. General history and archaeology, literature, religion, law, anthropology, education, business/accounting, agriculture/food, care professions, many biological and chemical disciplines, computing practice, performance, crafts, and everyday skills need explicit scope.
 
 The [30-domain map](docs/universal-coverage.md) maps **all 85 current collection IDs** and specifies additions and reader actions. A collection is a foothold, not proof that its whole domain is covered.
+
+**Since 2026-12-24** each of these subjects has a planned collection with a researched inventory ([list](docs/plan-expansion-2026-12.md)). They are plans; the gaps close only when lessons are written.
 
 Track subject, method, depth, place, period, language/tradition, and accessibility. A world-history overview with only European examples and a history page without source analysis have different gaps; expose both.
 
@@ -292,6 +296,17 @@ There is no defensible calendar forecast yet. U2 measures sourcing, authoring, e
 | Sustainability | Effort per accepted exploration, bottlenecks, broken references, update workload, media/storage budgets |
 
 Set learning outcome targets after pilot baselines. Production targets are commitments, not proof of educational quality.
+
+### 9.4 Growing the 51 new collections (from 2026-12-24)
+
+| Stage | Work | Done when |
+| --- | --- | --- |
+| **E1 · Open every shelf** | Chapter 1 of each new collection, in waves of about 14 chapters from different fields | All 136 collections have written lessons |
+| **E2 · Strengthen the empty domains** | Three more chapters each in law, education, business, agriculture, religion, literature, performance, media, crafts and sport, which had no collection before | Each of the 30 planning domains has at least 40 written lessons |
+| **E3 · Deepen together** | Next chapters of old and new collections in the same waves; first those whose prerequisites are all written | No chapter waits only because its prerequisites are missing |
+| **E4 · Repair the map** | A yearly comparison of the inventories with new courses, open questions and corrections from readers | Every change is dated and numbers stay stable |
+
+Each wave keeps the production line of section 7.2 and adds one step per chapter to the reading roster. The order inside a wave follows the reader: subjects without any lesson come first.
 
 ## 10. Risks and controls
 
