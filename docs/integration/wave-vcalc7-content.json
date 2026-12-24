@@ -1,0 +1,25 @@
+{
+  "checkedOn": "2026-12-24",
+  "sourceCommit": "bacd4f039c52a472e4624446b1e713dcf041dcd2",
+  "baseManifestSha256": "ff34159d6472c46b6307bf46929fb942bb4beda091390139e566e695caa20c53",
+  "retainedIdeas": 9468,
+  "addedIdeas": 10,
+  "mergedIdeas": 9478,
+  "addedIds": [
+    "vcalc-7.1",
+    "vcalc-7.2",
+    "vcalc-7.3",
+    "vcalc-7.4",
+    "vcalc-7.5",
+    "vcalc-7.6",
+    "vcalc-7.7",
+    "vcalc-7.9",
+    "vcalc-7.10",
+    "vcalc-7.11"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "3cde8964f7d2c43b004e7701e6b7b8aa3ad4f6d330c674b8b5de94bd523cb1bb",
+  "dataDigest": "ae8476d21ec402a852ad13cc544447597861d41903025867d650882fe9d8d0a9",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}
