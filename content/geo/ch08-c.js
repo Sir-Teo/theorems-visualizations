@@ -1,0 +1,55 @@
+import { monsoonViz, walkerViz } from './ch08c.viz.js';
+
+const NCEP = 'https://psl.noaa.gov/data/gridded/data.ncep.reanalysis.html', GPCP = 'https://psl.noaa.gov/data/gridded/data.gpcp.html';
+
+export default {
+  collection: 'geo', chapter: 8,
+  items: [
+    {
+      num: '8.7', kind: 'Phenomenon', name: 'Monsoons',
+      deps: ['geo-8.5'], see: ['geo-3.6', 'climate-1.6'], tags: ['monsoon', 'rain belt', 'land and sea', 'Somali jet'],
+      credit: 'Halley, 1686 (land and sea); Bordoni & Schneider, 2008 (a planet without land)',
+      refs: ['Pierrehumbert (syllabus guide; not read for this page)', 'Vallis (syllabus guide; not read for this page)', 'Geen, Bordoni, Battisti & Hui 2020, Reviews of Geophysics 58 (pp. 1–6, 12–17, 20–23, in part)', 'Bordoni & Schneider 2008, Nature Geoscience 1, 515–519 (abstract)', 'Boos & Emanuel 2009, Q. J. R. Meteorol. Soc. 135, 319–335 (abstract; passages of pp. 319–321)', 'Halley 1686, Phil. Trans. 16, 153–168 (the part on causes)', 'Simpson 1921, Kothawale & Kumar 2002, Findlater 1969 (not read; known from the two articles of 2020 and 2009)'],
+      links: { review: 'https://atmos.washington.edu/~david/Geen_etal_2020.pdf', aquaplanet: 'https://authors.library.caltech.edu/11753', jet: 'https://boos.berkeley.edu/pdf/BoosEmanuel2009.pdf', Halley: 'https://jimclifford.ca/philosophical-transactions-ocr-1665-1869/articles/jstor-101857/', winds: NCEP, rain: GPCP },
+      statement: String.raw`A **monsoon** climate has a wet summer, a drier winter and a prevailing wind that turns with the season. One rule in use asks for two things. Summer must bring over 2 mm of rain a day more than winter, and at least 55% of the year’s rain.
+Over India (10–25°N, 70–90°E) June to September bring 71% of 1,368 mm. South-east winds cross the equator, turn, and reach Asia as a strong westerly.
+**The old cause:** land heats faster than sea and draws in moist air, like a giant sea breeze. If the size of that contrast set the rain, both would peak together. They do not.
+**The newer view:** a monsoon is the tropical rain belt moving far from the equator. It needs a surface that warms quickly. Land is such a surface, but a planet covered by **shallow** water will do.`,
+      idea: String.raw`A thin layer warms fast. A sea $h$ metres deep, under the air, stores $C=C_{\text{air}}+\rho c\,h$ joules per square metre and degree. The deeper it is, the less the warmest place can follow the sun, and the later it comes. Land stores heat only in a thin skin, so there the warmest place can move far.
+Why the wind turns west: north of the equator, moving air is pushed to its right, so a northward stream bends eastward. That is not the whole story of the strong wind off Somalia. A free ring of air that starts at rest at 10°S arrives at 10°N with no eastward wind at all (8.3). Pressure, friction and the mountains of East Africa shape the stream.
+Why the start is sudden: Boos and Emanuel find that the wind over the open Arabian Sea, about 1,000 km east of the African highlands, strengthens within less than two weeks, much faster than the sun moves. The stream beside the mountains does not start so suddenly. Bordoni and Schneider explain sudden starts by a feedback. The growing flow draws in cool, dry air, and that pushes the belt farther out.`,
+      caption: String.raw`**The real year.** Go through the months from May to August. The contrast between land and sea falls from 8.9 to 3.0 °C while the rain rises from 2.7 to about 8 mm a day. The orange loop shows why no single line fits. Now take the rain two months later: the loop closes up. So early heating may help to *start* the rains, but its size does not set them. Put the shift back to 0 and try the other three. The warmth high up and the wind off Somalia keep step with the rain. That is no proof of cause: rain warms the air aloft, and the wind is part of the monsoon.
+**A planet to build.** This is our small model. Without land, make the sea shallower, from 20 m to 1 m: the warmest belt (blue) goes from 7°N to 27°N. Go back to 20 m and add land from 10°N: the belt jumps to the land in spring. Then move the coast north to 40°: the belt stays over the sea.`,
+      scope: String.raw`**Data.** Means of 1991–2020. Winds and air temperatures come from the NCEP–NCAR reanalysis, a *model product* steered by measurements, not measurements. Rain is GPCP 2.3, gauges and satellites merged; the box includes sea. Contrast: air at 925 hPa in the two orange boxes. We also tried eight single pairs of points; the contrast peaks in May or June in all of them, before the rain. Twelve months of one mean year cannot separate causes.
+**Dispute.** The review of 2020 is by authors who favour the rain-belt view. It notes that the contrast over India was long known to be greatest before the rains, and that drought years have hotter land. It also says that much remains to be learned, for example about mountains. Heating of land still matters in both views. Halley already stressed soils and high mountains.
+**Our model** has no wind, rain, clouds or ocean currents. Heat spreads by a simple rule; infrared loss is 203.3 + 2.09 *T* W/m², spreading 0.6 W/m² per degree, and land is 0.2 m of water. Sea and land alike take up 78% of the sunlight at the equator, falling to 48% at the poles. All these are our choices, and the last one matters: with one share everywhere, the warmest place over 1 m of water would go all the way to the pole. It shows how far the *warmest* belt goes, and only suggests where rain goes. Without land it misses the sudden start. In fuller models the rain stops near 25° even where the energy peaks at the pole, and land helps only if it reaches south of 20°. Our model lets land pull the belt even when its coast lies near 30°.`,
+      viz: monsoonViz,
+    },
+    {
+      num: '8.8', kind: 'Phenomenon', name: 'Walker circulation',
+      deps: ['geo-8.5', 'geo-4.6'], see: ['climate-6.7', 'mathbio-1.11'], tags: ['Walker circulation', 'Pacific', 'feedback', 'Southern Oscillation'],
+      credit: 'Bjerknes, 1969; named after Gilbert Walker',
+      refs: ['Vallis (syllabus guide; not read for this page)', 'Bjerknes 1969, Atmospheric teleconnections from the equatorial Pacific, Mon. Weather Rev. 97, 163–172 (sections 4 and 5)', 'IPCC AR6 WG I, chapter 2, section 2.3.1.4.1', 'Walker’s own papers; Power & Kociuba 2011 (not read; known from the works above)'],
+      links: { Bjerknes: 'https://courses.seas.harvard.edu/climate/eli/Courses/EPS281r/Sources/ENSO/Bjerknes-1969.pdf', trends: 'https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter02.pdf', winds: NCEP, sea: 'https://psl.noaa.gov/data/gridded/data.noaa.ersst.v5.html', rain: GPCP, indices: 'https://www.cpc.ncep.noaa.gov/data/indices/' },
+      statement: String.raw`Along the equator the western Pacific is warm (29.7 °C) and the east cool (25.3 °C at 100°W). Air rises over the warm water and sinks over the cool. Below, the wind blows from the east; high up it blows back. Bjerknes named this the **Walker circulation**.
+The wind also makes the contrast: it draws up cold water in the east (4.6). Let $D$ be the contrast, $D_0$ what it would be without this wind, and $G$ the gain of the loop. The smallest model is
+$$\tau\,\frac{dD}{dt}=D_0-D+G\,D.$$
+For $0\le G<1$ and $D_0\ge0$ it settles at
+$$D=\frac{D_0}{1-G}.$$
+For $G\ge1$ and $D_0>0$ it has no steady state. A limit is needed: the east cannot get colder than the water below. With $S$ the contrast at that limit,
+$$\begin{aligned}\tau\,\frac{dD}{dt}&=D_0-D\\&\quad+G\,D\left(1-\frac DS\right).\end{aligned}$$
+These hold for $D\ge0$. If $D<0$ the wind blows from the west and we drop the last term.`,
+      idea: String.raw`Follow a small extra contrast once round the loop. It strengthens the wind, the wind draws up more cold water, and the contrast grows by $G$ times the first amount. That adds $G^2$ more, and so on: $1+G+G^2+\dots=1/(1-G)$. With $G=0.6$ the wind multiplies the contrast by 2.5; the limit makes it less.
+With the limit and $G>1$ the cell can keep itself going. At $D_0=0$ the steady contrast is $S(1-1/G)$. It even survives an outside push the wrong way, as long as $D_0>-S(G-1)^2/(4G)$; past that it collapses.
+Bjerknes described the loop both ways. A stronger wind cools the east and strengthens itself. A weaker wind lets the east warm and weakens further. So the loop explains why either state grows. It does not by itself explain the turn from one to the other, and Bjerknes left that open.`,
+      caption: String.raw`**The air above.** Move along the equator: the air rises near 150°E and sinks near 110°W. Then test the rule “air rises where the sea is warmer than …”. Raise the value to 27.7 °C and it is right for 32 of 33 Pacific columns. Choose all oceans and it misses four of 61. Over Africa and South America air rises with no sea below.
+**The feedback.** Start with gain 0.6 and switch the cooling by wind off and on again. Raise the gain to 1, then switch the limit off: the contrast grows without end. Switch the limit on and set $D_0$ to 0: at gain 0.6 the cell dies, at gain 2 it keeps itself going. Now set $D_0$ to −1 and start at 1, then at 4: two different ends.
+**75 years.** Move through the months: when the sea at Niño 3.4 is warm, the pressure index is low. Average over 12 months and the link gets tighter. Shift the pressure by a month either way: the link hardly changes, so the record does not show which side leads. Now set the average back to 1 and the shift to 0, and keep only months with the sea less than 0.5 °C from normal: the link weakens from −0.71 to −0.39.`,
+      scope: String.raw`**The section** shows means of 1991–2020 for 5°S–5°N. Winds and vertical motion are from the NCEP–NCAR reanalysis, a *model product*, not measurements. Sea temperature is NOAA’s ERSST 5, an analysis of ships and buoys; rain is GPCP 2.3. The picture is not a closed loop: at 500 hPa rising outweighs sinking almost four to one in this strip, so much of the air must sink farther north and south. We found the 27.7 °C by trying values on the same columns; it is no law. Neighbouring columns are not independent.
+**The model** is ours. The time $\tau$ is half a year, the west stays at 29.7 °C, the water below is 20 °C, and the wind is 1.25 m/s per degree, chosen so that 4.4 °C gives 5.5 m/s, the strongest east wind over the Pacific at 1,000 hPa, near the surface, in the reanalysis. We chose gain 0.6 and $D_0=3$ °C so that the result equals the real 4.4 °C; many other pairs do so too. The gain of the real Pacific is not known from this page. Slow waves in the ocean, which matter for El Niño (CLIMATE 6.7), are left out.
+**The record.** The index is Tahiti minus Darwin pressure in standard units, only a stand-in for the strength of the cell. For 1951–2025 the correlation is −0.71 for months and −0.90 for the 75 calendar years.
+**Trend.** The IPCC (2021) has low confidence in long-term trends of the strength, and finds a very likely strengthening since 1980.`,
+      viz: walkerViz,
+    },
+  ],
+};
