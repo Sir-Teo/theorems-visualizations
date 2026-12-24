@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "a17c0ad10a2e768df1b2f8866cc9e02830ef9d1d",
-  "snapshotDigest": "9e4f1c7855f5846b80c6f70976f592a2b059d7f1bbbe65a132eb731bb6864143",
+  "acceptedCommit": "8f103f2a2e02d229d44c795bd777da1b9b6382e4",
+  "snapshotDigest": "8227203bf80c94e29a1189e786d8d69d9529e694b26526de9f93996a84098522",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -2277,6 +2277,15 @@
     "energy-6.7",
     "energy-6.8",
     "energy-6.9",
+    "energy-7.1",
+    "energy-7.2",
+    "energy-7.3",
+    "energy-7.4",
+    "energy-7.5",
+    "energy-7.6",
+    "energy-7.7",
+    "energy-7.8",
+    "energy-7.9",
     "epi-1.1",
     "epi-1.10",
     "epi-1.11",
@@ -9731,12 +9740,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "a02bf33ee187d8b177ac01892b4c801c705736cc87abcb0f9dae78e4e4105ee3",
+  "dataDigest": "a00f7f713d354f1994b17e57cf95791a46fda2b9218586516e5934036409d8f2",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of bioinf-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-bioinf7-content.json",
-    "evidenceSha256": "9cc243e3755a5840d41a079180c18ef599cf1f9ff377700d7df0787ac4ea7660",
-    "verificationPath": "docs/verification/wave-bioinf7.md"
+    "basis": "Source-backed author verification of energy-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-energy7-content.json",
+    "evidenceSha256": "226e92f644ac76b33a075172596cfb6ffeea261a2b18ef489016c2b955c655ea",
+    "verificationPath": "docs/verification/wave-energy7.md"
   }
 }
