@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "2b68d4256b9e216273b4b68f71f6c0ef6ed2cb97",
-  "snapshotDigest": "ac7d9816654826751864acdf5814099437f296fec0fbb014eddcdd7a253725de",
+  "acceptedCommit": "f6c4df81be3e675415b6819d9e74bdc6c5e9066d",
+  "snapshotDigest": "e4cdd3b0b1992b91399702a87f6c138cf7ada6dd9a65ee2db79dc52d7e7b8a15",
   "ids": [
     "acct-1.1",
     "acct-1.2",
@@ -80,6 +80,16 @@
     "aero-8.7",
     "aero-8.8",
     "aero-8.9",
+    "agri-1.1",
+    "agri-1.10",
+    "agri-1.2",
+    "agri-1.3",
+    "agri-1.4",
+    "agri-1.5",
+    "agri-1.6",
+    "agri-1.7",
+    "agri-1.8",
+    "agri-1.9",
     "alg-1.14a",
     "alg-1.15",
     "alg-1.15a",
@@ -9929,12 +9939,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "d0ed0e3a0057c04ed30b12b757bd63d0bb443160c68e9dedbfb7ec90f6b1fce5",
+  "dataDigest": "9b1c80df23e39e9446d2ba929f7ce830bd6ff57b7acbdbb5ae5fb915aa173eb9",
   "sourceReconciliation": {
     "checkedOn": "2026-12-25",
-    "basis": "Source-backed author verification of acct-1; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-acct1-content.json",
-    "evidenceSha256": "ba6ad4168b664f1e66df54eed3ced4a2351a0acf601ee74a3688e11dc7d6f5e9",
-    "verificationPath": "docs/verification/wave-acct1.md"
+    "basis": "Source-backed author verification of agri-1; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-agri1-content.json",
+    "evidenceSha256": "0f8753f0fa072af745501e99b1eb1405daf8158ff6ef3dfcd36bda18f8bedc05",
+    "verificationPath": "docs/verification/wave-agri1.md"
   }
 }

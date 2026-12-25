@@ -1,0 +1,25 @@
+{
+  "checkedOn": "2026-12-25",
+  "sourceCommit": "f6c4df81be3e675415b6819d9e74bdc6c5e9066d",
+  "baseManifestSha256": "4b039bde00f210f817f6c1454dc4593e92e0dbeda55677b13410268022edc853",
+  "retainedIdeas": 9619,
+  "addedIdeas": 10,
+  "mergedIdeas": 9629,
+  "addedIds": [
+    "agri-1.1",
+    "agri-1.2",
+    "agri-1.3",
+    "agri-1.4",
+    "agri-1.5",
+    "agri-1.6",
+    "agri-1.7",
+    "agri-1.8",
+    "agri-1.9",
+    "agri-1.10"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "e4cdd3b0b1992b91399702a87f6c138cf7ada6dd9a65ee2db79dc52d7e7b8a15",
+  "dataDigest": "9b1c80df23e39e9446d2ba929f7ce830bd6ff57b7acbdbb5ae5fb915aa173eb9",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}
