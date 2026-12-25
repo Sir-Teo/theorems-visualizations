@@ -1,0 +1,1132 @@
+{
+ "sourceCommit": "5cb9e65a1b99dcb48bf2e24fcfa37bf2bba0ba59",
+ "addedIds": [
+  "dist-7.1",
+  "dist-7.2",
+  "dist-7.3",
+  "dist-7.4",
+  "dist-7.5",
+  "dist-7.6",
+  "dist-7.7",
+  "dist-7.8",
+  "dist-7.9",
+  "dist-7.10"
+ ],
+ "bindings": {
+  "static-pages/accepted.json": {
+   "before": "c402c62168b2a6484bad3ec96651f16486ded92d738498a2b322a62264b3a18c",
+   "after": "207163ba85e31b1d7e6829387b9e3776045f282ae5a723b51482382e04103e8e",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "23fc1986e2f96a91db787a623168a21d39830c06",
+     "after": "8f4b16bff44c18fb57baaefc43adae031e1d20ee98534a56bfaf49f798563ed8"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "6cf9b05386a43848b7193cf335758e66275cf3a0b997aad06ac0a189ffe3f949",
+     "after": "ecaca962cd9f0ec0afd2787cfe8e41db7cb6bc38180700d956221f0713270e01"
+    },
+    {
+     "path": [
+      "ids"
+     ],
+     "kind": "array",
+     "start": 2039,
+     "count": 10,
+     "before": [],
+     "after": "372d974d42aae6b8a0fc96f27dd3547fb75ca35d14d8cd30021b3b87d3f5ff41"
+    },
+    {
+     "path": [
+      "dataDigest"
+     ],
+     "kind": "value",
+     "before": "1e34900b8fc4ed69415ddf29e330f5b5f164a608da000ce988627e9cdd4bf677",
+     "after": "63448463d8450c148586a29a5cfd4324c781ff87f08bb2065637eb4a4078f1e1"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "basis"
+     ],
+     "kind": "value",
+     "before": "Source-backed author verification of deep-8; no additional independent review claimed",
+     "after": "6e7b74ca96dcc8a5bb9563b139f5cc6f884d15176dee0a460c9c8b26baa60064"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/integration/wave-deep8-content.json",
+     "after": "cdce34fad6ce9e1d0d54d9e5b1b44e0fcbd381cc24d91bd456b758e43b0430e8"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidenceSha256"
+     ],
+     "kind": "value",
+     "before": "a2ead4af852ab9b30e96d182fc40d201c06d1c8da8b70269646dc030a8b882b0",
+     "after": "c2ca321d6957b7afde0ca2e37ba5870a7f26dc45efb8d6a789fc5ef458809b24"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "verificationPath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-deep8.md",
+     "after": "988099db27c25591d7912a8b951374979be3153b49676e92f247e7a245092fc4"
+    }
+   ]
+  },
+  "docs/journeys/targets.json": {
+   "before": "440cd72779999a88ca260bbe9d5c5aa0b65fbaa58683b44a547288a8ef157ce5",
+   "after": "898b32e767889d05f0ef2d951faec9ef7cd5fb36829d5fb4082b56780d1d5bde",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "23fc1986e2f96a91db787a623168a21d39830c06",
+     "after": "8f4b16bff44c18fb57baaefc43adae031e1d20ee98534a56bfaf49f798563ed8"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "6cf9b05386a43848b7193cf335758e66275cf3a0b997aad06ac0a189ffe3f949",
+     "after": "ecaca962cd9f0ec0afd2787cfe8e41db7cb6bc38180700d956221f0713270e01"
+    }
+   ]
+  },
+  "docs/journeys/plans.json": {
+   "before": "8770346b5568cd87efa7f3aea7110b27c9228c81e0434a1d05a50fb9433c5533",
+   "after": "741058989f0bc7763e9b9ca680053664eb950df532e037bbe7bacf7bbe419b3c",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "authorVerification",
+      "contentDigest"
+     ],
+     "kind": "value",
+     "before": "0f1b9797cd3edc6944bb70731cfdcbfe85c9a9bd1bfa8dcb9a84a1de39cfb0f6",
+     "after": "c3f6aca695d15b43dd8144466aac9f5e51176e2aa77b04280b355392d57982a9"
+    },
+    {
+     "path": [
+      "authorVerification",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-deep8.md",
+     "after": "988099db27c25591d7912a8b951374979be3153b49676e92f247e7a245092fc4"
+    }
+   ]
+  },
+  "curriculum/introductory.json": {
+   "before": "5a4996a85e3e516262311887ed72b44494c34afd3f1d1f9fb6466b00340b145b",
+   "after": "c6062a8877fed3ec0f99199d34262c9828146549321a9630f37dd08868a16f9a",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "6cf9b05386a43848b7193cf335758e66275cf3a0b997aad06ac0a189ffe3f949",
+     "after": "ecaca962cd9f0ec0afd2787cfe8e41db7cb6bc38180700d956221f0713270e01"
+    }
+   ]
+  },
+  "program/deeper-routes.json": {
+   "before": "799ff20f494e353791e159fc980635fff1fd5098c9311882c2388ddfcc16c1c7",
+   "after": "8518e63eb26a5462588c21c984cf4788ea7ce0f2194b9355808277480eb9019e",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "6cf9b05386a43848b7193cf335758e66275cf3a0b997aad06ac0a189ffe3f949",
+     "after": "ecaca962cd9f0ec0afd2787cfe8e41db7cb6bc38180700d956221f0713270e01"
+    },
+    {
+     "path": [
+      "introductorySha256"
+     ],
+     "kind": "value",
+     "before": "5a4996a85e3e516262311887ed72b44494c34afd3f1d1f9fb6466b00340b145b",
+     "after": "aedac7f0a622d1403a9c9f3614f0062a69fb1ba0f83b87e7ed8f459057a81653"
+    }
+   ]
+  }
+ },
+ "data": {
+  "before": "1e34900b8fc4ed69415ddf29e330f5b5f164a608da000ce988627e9cdd4bf677",
+  "after": "706844cef49ab8f26e4914a7c2d92e58c31ddbd144d6a75357c5115bf03f59b0",
+  "files": {
+   "col/dist.json": {
+    "before": "b2f59e3fb338e302c6eb030756c683bc63667c7674ab2f67333861e42ee240f2",
+    "after": "10a1daaf08a5fc842e6f5dc38fc87b0df959e643034f15b9d0cbc375241e6500",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "dist-7.1"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Replicas of a key-value store apply the same command log; feed one replica a different order and their states diverge, shown in a side-by-side table."
+       ]
+      ],
+      "after": "d6954922397dc798ded7036683f6ed039cb217ae581f4034a3e879839c6113a3"
+     },
+     {
+      "path": [
+       "dist-7.1"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "aee1eb0a426a4a5cb44b05e9f30f03eb4c1a248f57e03707f563adb49889893f"
+     },
+     {
+      "path": [
+       "dist-7.1",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Lynch §18.3.3"
+      ],
+      "after": "9fef6dcbeb784f10b01e0e602887748d1ef2138222a9e9ae2a71d80d75431d6f"
+     },
+     {
+      "path": [
+       "dist-7.2"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Consensus is built from total-order broadcast by taking the first delivered proposal, and total-order broadcast from repeated consensus on batches; both reductions run in message diagrams."
+       ]
+      ],
+      "after": "cb108d32db32076158bed4aa28c20d764c011d0722e2081f0fd98a1f80192b79"
+     },
+     {
+      "path": [
+       "dist-7.2"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "cc85d473e0e5d82218fb154ebb1d7923ef113a2646fee0d4b43d27892fb4e8ca"
+     },
+     {
+      "path": [
+       "dist-7.2",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 3,
+      "before": [
+       "Attiya–Welch ch. 8"
+      ],
+      "after": "f09f08bd76d1ed7bb8b06d9f9e27a346bd970b73f5be39f0dd748f30b697a2da"
+     },
+     {
+      "path": [
+       "dist-7.3"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "A primary forwards updates to backups before replying; crash the primary and a backup takes over, while two simultaneous primaries after a false suspicion show why agreement is needed."
+       ]
+      ],
+      "after": "a251a158cc05b174b8cd2a8f4525b392b7565af5e2cdc74d3b1da396d948fb92"
+     },
+     {
+      "path": [
+       "dist-7.3"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "760050f96d1b13b576d8f31da53acee2a5562e2e268e1ca5cfef82ceea50a939"
+     },
+     {
+      "path": [
+       "dist-7.3",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Attiya–Welch ch. 8"
+      ],
+      "after": "0fafd9432eae12b7152e9312dbdc49b756678cfb703547dc581e740b8f044f46"
+     },
+     {
+      "path": [
+       "dist-7.4"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Majorities, grids and weighted voting are drawn over a set of servers; every pair of quorums the reader selects is checked to intersect, and load and fault tolerance are read out."
+       ]
+      ],
+      "after": "4963470c31be6f32523a170168c108764ada78387ffc2a153b94862a8b9c4e0c"
+     },
+     {
+      "path": [
+       "dist-7.4"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "fcb4d6482fb66a0ad133882edce96e739e71aa8c03fa8fde623b60fff415b527"
+     },
+     {
+      "path": [
+       "dist-7.4",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Attiya–Welch ch. 10"
+      ],
+      "after": "414fd53f8cc39fb766a50241e6b204746ded2fc168891fc5a9a1bf2978a3a966"
+     },
+     {
+      "path": [
+       "dist-7.5"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Proposers run prepare and accept phases with ballot numbers against acceptors; the reader injects duelling proposers and crashes, and the chosen value never changes once a majority accepts it."
+       ]
+      ],
+      "after": "6ea8cb7b16889d487f462ef6630998d6152e86f1cbe2152b02e8d3aa38877423"
+     },
+     {
+      "path": [
+       "dist-7.5"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "20b506d5906d88b5091bd28d63070737c2a032bc57a5ae8be1304cdb6e31f7c2"
+     },
+     {
+      "path": [
+       "dist-7.5",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Attiya–Welch ch. 17"
+      ],
+      "after": "5d41061d593d25138070898b0ae102c37254e0ebbd39c5d9eef2a5ff927f3797"
+     },
+     {
+      "path": [
+       "dist-7.6"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "A stable leader skips the prepare phase for successive log slots; the log fills slot by slot, and a leader change fills holes with no-ops."
+       ]
+      ],
+      "after": "2435c72c3635071d81c4b449805d7e6f9a0dd65e453fee2910c7cbcc83fdc025"
+     },
+     {
+      "path": [
+       "dist-7.6"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "55692744cba9469ffb2a89014418611461e0b2886280131463a999cd77a8e303"
+     },
+     {
+      "path": [
+       "dist-7.6",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Attiya–Welch ch. 17"
+      ],
+      "after": "d1c12a4372ad1efcb2182202411ad00d32df06c102334eb05b15965d5fe3c65d"
+     },
+     {
+      "path": [
+       "dist-7.7"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Followers time out at random and request votes in a new term; split votes are retried, and the histogram of election durations shrinks as the timeout spread grows."
+       ]
+      ],
+      "after": "4a4d02a077bb7fa3049789055a64cba6b191c88eee14236c6178a676578ac2f5"
+     },
+     {
+      "path": [
+       "dist-7.7"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "8da77f31c92b7a80696b9398c2b63fc4904ab633aba78b2449434fcf17c9c7e7"
+     },
+     {
+      "path": [
+       "dist-7.7",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Attiya–Welch ch. 17"
+      ],
+      "after": "3d87e03aabc5ac7210c48fb8af51bd85fd405f83197049dd1a3479a994b8e59a"
+     },
+     {
+      "path": [
+       "dist-7.8"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "The leader appends entries and commits once a majority stores them; crash and partition servers at will and the log-matching and leader-completeness invariants are checked after every step."
+       ]
+      ],
+      "after": "a49f872d34427b7f62f3455849067fab414cb22a2e5b5a3f465779c21acb494b"
+     },
+     {
+      "path": [
+       "dist-7.8"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "331dfc482d7b0a0a72897340f55ea2801b2f94574db576aa468338eceb365bc0"
+     },
+     {
+      "path": [
+       "dist-7.8",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Attiya–Welch ch. 17"
+      ],
+      "after": "fd6e290894f6a9e16c6e812db1be2e9d53f6520d48f30cbb819c93731601d42a"
+     },
+     {
+      "path": [
+       "dist-7.9"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Writes enter at the head and flow down a chain of servers, reads are served by the tail; removing a middle server splices the chain, with throughput and latency read out."
+       ]
+      ],
+      "after": "82f917819df49caf29a4fc78f8ca8f84ea1f83977a306a4d4eeb883e9fb5bccd"
+     },
+     {
+      "path": [
+       "dist-7.9"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "a35250efc08a95b5d411e2143f74967fdd2160fa09e01aefeccfeaac44784d54"
+     },
+     {
+      "path": [
+       "dist-7.9",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 3,
+      "before": [
+       "Attiya–Welch ch. 10"
+      ],
+      "after": "3fa7ee57b3430eda52047afe7b6f01282184c40c8b84bfdd7abdeb50f6724af3"
+     },
+     {
+      "path": [
+       "dist-7.10"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 5,
+      "before": [
+       [
+        "pic",
+        "The priests of Paxos pass decrees by numbered ballots: the reader runs proposers and acceptors, drops messages and lets rival proposers duel with higher ballots, and checks that the ledgers never record two different decrees."
+       ]
+      ],
+      "after": "78f51953fb679c6bdc44aa3638d5dbd046c100d651ee0f6c1e7b3c7138029243"
+     },
+     {
+      "path": [
+       "_ch",
+       "7"
+      ],
+      "kind": "value",
+      "before": "Fault-tolerant services replicate a deterministic state machine and feed every replica the same sequence of commands, so they need total-order broadcast — which is equivalent to consensus. Quorums that pairwise intersect let progress continue with a majority. Paxos chooses each log entry safely despite competing proposers, Raft packages the same ideas around a strong leader with randomized elections, and chain replication trades latency for simplicity.",
+      "after": "4c12bc6a8ecc4e1f3def832d7b06777a95c5ffa33a525bf2a95b236992c8885c"
+     }
+    ]
+   },
+   "home.json": {
+    "before": "911d6b8ca401f9623403d6509161e97ecbae8c6ffcc998647a244606061cd027",
+    "after": "5431194d63f57deba5b40613d1b899e90f30925c5482dfba519a3c2b2084bcd2",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       37,
+       "count"
+      ],
+      "kind": "value",
+      "before": 72,
+      "after": "a46e37632fa6ca51a13fe39a567b3c23b28c2f47d8af6be9bd63e030e214ba38"
+     },
+     {
+      "path": [
+       "collections",
+       37,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 72,
+      "after": "a46e37632fa6ca51a13fe39a567b3c23b28c2f47d8af6be9bd63e030e214ba38"
+     },
+     {
+      "path": [
+       "collections",
+       37,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 26,
+      "after": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9"
+     },
+     {
+      "path": [
+       "collections",
+       37,
+       "chapters",
+       6
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "8b25dc2d0c06a987d6fa0dbcbf5f455b9ed87b174ceaefe6a54ff971d0fded34"
+     },
+     {
+      "path": [
+       "collections",
+       37,
+       "chapters",
+       6
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        10
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       37,
+       "chapters",
+       6,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "collections",
+       37,
+       "chapters",
+       6,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11184,
+      "after": "0e8a6eedd28d2f1c776f0d48f7451b46e959470fb0c500f0d232d0b0ebac3a50"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 210,
+      "count": 1,
+      "before": [],
+      "after": "f7413c212bb068926d2943d543c2ee11c9f75fe123e5476ae2d444288b3b44a4"
+     },
+     {
+      "path": [
+       "items",
+       84,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 158,
+      "after": "bc52dd634277c4a34a2d6210994a9a5e2ab6d33bb4a3a8963410e00ca6c15a02"
+     },
+     {
+      "path": [
+       "planned"
+      ],
+      "kind": "array",
+      "start": 203,
+      "count": 0,
+      "before": [
+       {
+        "id": "dist-7.10",
+        "col": "dist",
+        "c": 7,
+        "num": "7.10",
+        "kind": "Paper",
+        "name": "The Part-Time Parliament",
+        "deps": [
+         "dist-7.1",
+         "dist-7.4",
+         "dist-5.7"
+        ],
+        "planned": true,
+        "yr": 1998,
+        "au": "Lamport",
+        "intro": [
+         "dist-7.5",
+         "dist-7.6"
+        ]
+       }
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "home",
+       "itemCount"
+      ],
+      "kind": "value",
+      "before": 9578,
+      "after": "191347b21ec7de5dd1b27c230ae8e0d70e3018e1916137e541e9b0c13df6a321"
+     },
+     {
+      "path": [
+       "home",
+       "vizCount"
+      ],
+      "kind": "value",
+      "before": 9515,
+      "after": "4123102683e95337966692131c98f2dc837be6570819b36b1def5fb599859ab2"
+     },
+     {
+      "path": [
+       "home",
+       "edgeCount"
+      ],
+      "kind": "value",
+      "before": 17838,
+      "after": "2de9233924dcde1c6b73cdbab649ad7c7fdb34da2c1de95d4974dc9624ab2d9d"
+     }
+    ]
+   },
+   "index.json": {
+    "before": "97b71f9ceb44b4fb45681265e3b644f834a5dfef6687e34e628a648040f885c5",
+    "after": "8aeb716416df82666857be110437b75868a865cba1344960ecd165c8732ab2c9",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       37,
+       "count"
+      ],
+      "kind": "value",
+      "before": 72,
+      "after": "a46e37632fa6ca51a13fe39a567b3c23b28c2f47d8af6be9bd63e030e214ba38"
+     },
+     {
+      "path": [
+       "collections",
+       37,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 72,
+      "after": "a46e37632fa6ca51a13fe39a567b3c23b28c2f47d8af6be9bd63e030e214ba38"
+     },
+     {
+      "path": [
+       "collections",
+       37,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 26,
+      "after": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9"
+     },
+     {
+      "path": [
+       "collections",
+       37,
+       "chapters",
+       6
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "8b25dc2d0c06a987d6fa0dbcbf5f455b9ed87b174ceaefe6a54ff971d0fded34"
+     },
+     {
+      "path": [
+       "collections",
+       37,
+       "chapters",
+       6
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        10
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       37,
+       "chapters",
+       6,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "collections",
+       37,
+       "chapters",
+       6,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 4634,
+      "count": 10,
+      "before": [],
+      "after": "8d604b5026ecc6f2d2ccc4afc50929e3575c2d9d426ca8f377763f98781ed80a"
+     },
+     {
+      "path": [
+       "items",
+       1692,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 158,
+      "after": "bc52dd634277c4a34a2d6210994a9a5e2ab6d33bb4a3a8963410e00ca6c15a02"
+     },
+     {
+      "path": [
+       "items",
+       4562,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 63,
+      "after": "96061e92f58e4bdcdee73df36183fe3ac64747c81c26f6c83aada8d2aabb1864"
+     },
+     {
+      "path": [
+       "items",
+       4563,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 11,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "items",
+       4564,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 24,
+      "after": "86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef"
+     },
+     {
+      "path": [
+       "items",
+       4568,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 24,
+      "after": "59e19706d51d39f66711c2653cd7eb1291c94d9b55eb14bda74ce4dc636d015a"
+     },
+     {
+      "path": [
+       "items",
+       4584,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 8,
+      "after": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb"
+     },
+     {
+      "path": [
+       "items",
+       4585,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2,
+      "after": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+     },
+     {
+      "path": [
+       "items",
+       4586,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "7902699be42c8a8e46fbbb4501726517e86b22c56a189f7625a6da49081b2451"
+     },
+     {
+      "path": [
+       "items",
+       4609,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 21,
+      "after": "35135aaa6cc23891b40cb3f378c53a17a1127210ce60e125ccf03efcfdaec458"
+     },
+     {
+      "path": [
+       "items",
+       4615,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4,
+      "after": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+     },
+     {
+      "path": [
+       "items",
+       4619,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2,
+      "after": "4b227777d4dd1fc61c6f884f48641d02b4d121d3fd328cb08b5531fcacdabf8a"
+     },
+     {
+      "path": [
+       "items",
+       4620
+      ],
+      "kind": "object",
+      "start": 7,
+      "count": 1,
+      "before": [],
+      "after": "ec03f2b5ad77747e05aa65f111c7c64ea7205b08d46e755990e8199b4e0b7b07"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11184,
+      "after": "0e8a6eedd28d2f1c776f0d48f7451b46e959470fb0c500f0d232d0b0ebac3a50"
+     },
+     {
+      "path": [
+       "chapterEdges"
+      ],
+      "kind": "array",
+      "start": 1121,
+      "count": 3,
+      "before": [],
+      "after": "39cb6c06aa8b83423f48bacb8e31115e0ff59c6e0904a261fe7336afc77d81cc"
+     }
+    ]
+   },
+   "planned.json": {
+    "before": "6b27af890113f75fad5c32798618cd799f0640c02679ac3ec6c15db5cfce8edd",
+    "after": "efbd1a4d3478930b81e6fd7736d368931c7084fce17e8d398239ce33e00c2dd4",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "cols",
+       "dist"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 0,
+      "before": [
+       [
+        "7.1",
+        7,
+        8,
+        "State machine replication",
+        [
+         "dist-3.3",
+         "dist-5.1"
+        ],
+        928,
+        6852
+       ],
+       [
+        "7.2",
+        7,
+        2,
+        "Total-order broadcast is equivalent to consensus",
+        [
+         "dist-7.1",
+         "dist-5.7"
+        ],
+        960,
+        6831
+       ],
+       [
+        "7.3",
+        7,
+        13,
+        "Primary–backup replication",
+        [
+         "dist-7.1"
+        ],
+        960,
+        6810
+       ],
+       [
+        "7.4",
+        7,
+        1,
+        "Quorum systems",
+        [
+         "dist-1.3"
+        ],
+        928,
+        6873
+       ],
+       [
+        "7.5",
+        7,
+        13,
+        "Paxos",
+        [
+         "dist-7.4",
+         "dist-5.11"
+        ],
+        960,
+        6852
+       ],
+       [
+        "7.6",
+        7,
+        13,
+        "Multi-Paxos and replicated logs",
+        [
+         "dist-7.5",
+         "dist-7.2"
+        ],
+        992,
+        6852
+       ],
+       [
+        "7.7",
+        7,
+        13,
+        "Raft leader election",
+        [
+         "dist-7.4",
+         "dist-1.2"
+        ],
+        960,
+        6894
+       ],
+       [
+        "7.8",
+        7,
+        2,
+        "Raft log replication and its safety",
+        [
+         "dist-7.7",
+         "dist-7.1"
+        ],
+        992,
+        6873
+       ],
+       [
+        "7.9",
+        7,
+        13,
+        "Chain replication",
+        [
+         "dist-7.1"
+        ],
+        960,
+        6873
+       ],
+       [
+        "7.10",
+        7,
+        9,
+        "The Part-Time Parliament",
+        [
+         "dist-7.1",
+         "dist-7.4",
+         "dist-5.7"
+        ],
+        960,
+        6915,
+        {
+         "y": 1998,
+         "a": "Lamport",
+         "i": [
+          "dist-7.5",
+          "dist-7.6"
+         ]
+        }
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     }
+    ]
+   }
+  }
+ }
+}

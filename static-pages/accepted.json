@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "23fc1986e2f96a91db787a623168a21d39830c06",
-  "snapshotDigest": "6cf9b05386a43848b7193cf335758e66275cf3a0b997aad06ac0a189ffe3f949",
+  "acceptedCommit": "5cb9e65a1b99dcb48bf2e24fcfa37bf2bba0ba59",
+  "snapshotDigest": "171b946994f1a43f11c67822210da0c3131023597cb610692754e4c0194c52b2",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -2042,6 +2042,16 @@
     "dist-6.7",
     "dist-6.8",
     "dist-6.9",
+    "dist-7.1",
+    "dist-7.10",
+    "dist-7.2",
+    "dist-7.3",
+    "dist-7.4",
+    "dist-7.5",
+    "dist-7.6",
+    "dist-7.7",
+    "dist-7.8",
+    "dist-7.9",
     "ecol-1.1",
     "ecol-1.10",
     "ecol-1.11",
@@ -9888,12 +9898,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "1e34900b8fc4ed69415ddf29e330f5b5f164a608da000ce988627e9cdd4bf677",
+  "dataDigest": "706844cef49ab8f26e4914a7c2d92e58c31ddbd144d6a75357c5115bf03f59b0",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of deep-8; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-deep8-content.json",
-    "evidenceSha256": "a2ead4af852ab9b30e96d182fc40d201c06d1c8da8b70269646dc030a8b882b0",
-    "verificationPath": "docs/verification/wave-deep8.md"
+    "basis": "Source-backed author verification of dist-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-dist7-content.json",
+    "evidenceSha256": "344871597a1125256edb1ccacdff9ab19c60a1399423435a15b081c70116bae7",
+    "verificationPath": "docs/verification/wave-dist7.md"
   }
 }
