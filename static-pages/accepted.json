@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "b56d6b36477e03a409b26d09b50da1330f288e42",
-  "snapshotDigest": "8d1454199ba43507f84e4b4a3a19fe12cbc325e443b3f49d5fab2cb9e712121b",
+  "acceptedCommit": "02df651b9625439d41af6cc235e017c05133ff59",
+  "snapshotDigest": "6161f7e547770f9829a2856143fb2bad388e9e7a5c67c21c1e69b8d112f9f470",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -1852,6 +1852,17 @@
     "demo-6.7",
     "demo-6.8",
     "demo-6.9",
+    "demo-7.1",
+    "demo-7.10",
+    "demo-7.11",
+    "demo-7.2",
+    "demo-7.3",
+    "demo-7.4",
+    "demo-7.5",
+    "demo-7.6",
+    "demo-7.7",
+    "demo-7.8",
+    "demo-7.9",
     "dg-1.1",
     "dg-1.10",
     "dg-1.11",
@@ -9851,12 +9862,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "46446301fe1136732859e004cd332fe8da285e34979748e55976dbfdf5061b4e",
+  "dataDigest": "36468a78d07d4d17b464fe4b7b913d74043499b86172f632802d83237a32a8c9",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of arch-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-arch7-content.json",
-    "evidenceSha256": "9e2a63ff3ffe3f37b7ce115e4e0c4346c1e53c3cc7b80c9fdc3f70a56d183413",
-    "verificationPath": "docs/verification/wave-arch7.md"
+    "basis": "Source-backed author verification of demo-7; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-demo7-content.json",
+    "evidenceSha256": "c021b7a6726beabaf005fa57465b9758b2d2a18a56fe765e4af14041e0eb7d4d",
+    "verificationPath": "docs/verification/wave-demo7.md"
   }
 }
