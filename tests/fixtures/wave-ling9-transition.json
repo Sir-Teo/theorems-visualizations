@@ -1,0 +1,4236 @@
+{
+ "sourceCommit": "de0c9647e27684e89995e31f5b2d8daf531ad652",
+ "addedIds": [
+  "ling-9.1",
+  "ling-9.2",
+  "ling-9.3",
+  "ling-9.4",
+  "ling-9.5",
+  "ling-9.6",
+  "ling-9.7",
+  "ling-9.8",
+  "ling-9.9",
+  "ling-9.10",
+  "ling-9.11",
+  "ling-9.12",
+  "ling-9.13"
+ ],
+ "bindings": {
+  "static-pages/accepted.json": {
+   "before": "32abffa70fa616bb7ad330b59fe3c12932c0429817d392cb8e944b1f4448ecd9",
+   "after": "a1e063d51795e212866181791fedd439887229bcba796143b1b2f150160384f4",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "02df651b9625439d41af6cc235e017c05133ff59",
+     "after": "0b899471e3048826af0c7ef7f3efb3fb21a2376c07a8750720b9a55b8cda38da"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "6161f7e547770f9829a2856143fb2bad388e9e7a5c67c21c1e69b8d112f9f470",
+     "after": "15e7e1739f42f81c7a7eba9e351245ca7e3e0f67da9e6285388348b21238d120"
+    },
+    {
+     "path": [
+      "ids"
+     ],
+     "kind": "array",
+     "start": 4141,
+     "count": 13,
+     "before": [],
+     "after": "4be953a77d5cc737c56aaf1635e8ab0e045d0e0da6c306701e99bbe38f0dc772"
+    },
+    {
+     "path": [
+      "dataDigest"
+     ],
+     "kind": "value",
+     "before": "36468a78d07d4d17b464fe4b7b913d74043499b86172f632802d83237a32a8c9",
+     "after": "99cbc562fb46392b21b6903b37241836c7153dce917a799d5424b123e1dbf929"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "basis"
+     ],
+     "kind": "value",
+     "before": "Source-backed author verification of demo-7; no additional independent review claimed",
+     "after": "38c89ca1b6f0cd246cfcbc2cb1225704f698c5a6c553f6d3e63c52327cfbb6c5"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/integration/wave-demo7-content.json",
+     "after": "6bee6bc9a8034a9118c149bbda0ed0c8b3250d93d31eda7d3e4f5a20143175d6"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidenceSha256"
+     ],
+     "kind": "value",
+     "before": "c021b7a6726beabaf005fa57465b9758b2d2a18a56fe765e4af14041e0eb7d4d",
+     "after": "2db1a33d490425f98ce820dfa0aa10d83638e88b85080f7387ac0c13b915b700"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "verificationPath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-demo7.md",
+     "after": "83ad5ab18b6f27d0cab11be079e479103f074229a3d5a7034db65c8b7cc336fe"
+    }
+   ]
+  },
+  "docs/journeys/targets.json": {
+   "before": "f056bdbccd3b0f252051ec6c14cfc27a2edaba7e241fc952d3b7a9320042545f",
+   "after": "a0ccf47b6a976a3050bcb04317a87075ce052b1628c0b5b8ca52a47e80cdb658",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "02df651b9625439d41af6cc235e017c05133ff59",
+     "after": "0b899471e3048826af0c7ef7f3efb3fb21a2376c07a8750720b9a55b8cda38da"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "6161f7e547770f9829a2856143fb2bad388e9e7a5c67c21c1e69b8d112f9f470",
+     "after": "15e7e1739f42f81c7a7eba9e351245ca7e3e0f67da9e6285388348b21238d120"
+    }
+   ]
+  },
+  "docs/journeys/plans.json": {
+   "before": "15590b47340764628edcfbee815c2a6ff14a0e992924fa8708a40db9a1d8e544",
+   "after": "5f8e375981117b87b721988d5bedda3bc04b9fa47a48a28272085ab3945651b5",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "authorVerification",
+      "contentDigest"
+     ],
+     "kind": "value",
+     "before": "d793e3179da702ce36a97736d1e919d8ff09bd07712d679e65718e6756942969",
+     "after": "2874b1c18432c73773c332bfe44cb1be28680a938ccecef787999421da224f19"
+    },
+    {
+     "path": [
+      "authorVerification",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-demo7.md",
+     "after": "83ad5ab18b6f27d0cab11be079e479103f074229a3d5a7034db65c8b7cc336fe"
+    }
+   ]
+  },
+  "curriculum/introductory.json": {
+   "before": "1d59ac3fbda867a3a8e30c515fd323e7d107c7535c69fee7ef7d32711b67086b",
+   "after": "902ab3509b5b7f89802724f978ceb4f363a1ea3814405595956c98fbfc3d4ce4",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "6161f7e547770f9829a2856143fb2bad388e9e7a5c67c21c1e69b8d112f9f470",
+     "after": "15e7e1739f42f81c7a7eba9e351245ca7e3e0f67da9e6285388348b21238d120"
+    }
+   ]
+  },
+  "program/deeper-routes.json": {
+   "before": "bc28f0229964e6ec2a23e8561035587d275409ed6b4c7a0bde2fb335b119b4bf",
+   "after": "9dc7cf3b0a6410099ed50b7f16cfd61e0fd3d1d7af31bf70a48aeb0e3acb3ec0",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "6161f7e547770f9829a2856143fb2bad388e9e7a5c67c21c1e69b8d112f9f470",
+     "after": "15e7e1739f42f81c7a7eba9e351245ca7e3e0f67da9e6285388348b21238d120"
+    },
+    {
+     "path": [
+      "introductorySha256"
+     ],
+     "kind": "value",
+     "before": "1d59ac3fbda867a3a8e30c515fd323e7d107c7535c69fee7ef7d32711b67086b",
+     "after": "47f22c17abc58d04ca4aff1f4275491db00f40af35888660e4c33ea2151fc624"
+    }
+   ]
+  }
+ },
+ "data": {
+  "before": "36468a78d07d4d17b464fe4b7b913d74043499b86172f632802d83237a32a8c9",
+  "after": "b4bcbb92bb77132633c898491cead0244ffbec908fc6d36c9b340a4c40cca8d3",
+  "files": {
+   "col/ling.json": {
+    "before": "c694a51ef3a811dea1c6191fafb0f8324891ee3641286e7ee27b0dee7f622eae",
+    "after": "8d8a97d662b6b74016cf39720c6f14b1a47aaf2a9c4cd6756eea707679306977",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "ling-9.1"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "An interactive Indo-European tree: collapse and expand branches and compare shared innovations that define each node."
+       ]
+      ],
+      "after": "965303d6ca94b84ab4b3fc1a40ab0b6dfccf48f753fa0e919320af9b4b1decfa"
+     },
+     {
+      "path": [
+       "ling-9.1"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "01c15598561a104d4fed25d5e5e92fa86322100afc5d0e117666d1a681064c27"
+     },
+     {
+      "path": [
+       "ling-9.1",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 8,
+      "before": [
+       "Fromkin et al."
+      ],
+      "after": "cc0f42813a3755321f93dd82e6cb7662b953da7088e4b8fb14c6395ff6b8012e"
+     },
+     {
+      "path": [
+       "ling-9.2"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Innovations spread outward from different centres across a map of villages: overlapping waves produce a continuum that no single tree captures."
+       ]
+      ],
+      "after": "5bac75cb86ce5a1ff2bef06e4a60a58e90ed3a0011bf7cf2c6d4be71e735b4e3"
+     },
+     {
+      "path": [
+       "ling-9.2"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "1133032d513e6929f3dc756287b88ccb4489ea419051d9c8518e57f322d9e510"
+     },
+     {
+      "path": [
+       "ling-9.2",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "Fromkin et al."
+      ],
+      "after": "8df41f5bcb0f0db85f982bcc9823a57b0d7704263c7354e5829f6c6543082174"
+     },
+     {
+      "path": [
+       "ling-9.3"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Toggle dialect features (soda/pop/coke, cot–caught merger) on a map: bundles of isoglosses mark major dialect boundaries."
+       ]
+      ],
+      "after": "571fa0aa68e16b7f364276033fc7eacf47331aa9cf4d7245832a2f690c39e710"
+     },
+     {
+      "path": [
+       "ling-9.3"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "30852dab78c11f780e90cd2144b568062c4d4fa6f90f4ffba0ad68ad85ad2bba"
+     },
+     {
+      "path": [
+       "ling-9.3",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "Fromkin et al."
+      ],
+      "after": "62f9a2ec98cda3b006a67c3cc2ef59ac3ffeba2373470ea022e44095182b8a3d"
+     },
+     {
+      "path": [
+       "ling-9.4"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Mark cognates on a Swadesh list for several languages and build a distance matrix and tree from the shared percentages."
+       ]
+      ],
+      "after": "138d0c1fb40f0211fc74ed3b01cc763c56d26cc668ef61e9ed4a83a2c3d56564"
+     },
+     {
+      "path": [
+       "ling-9.4"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "8b0016bd48c17873a5d247b306694b87d65b8b812df47c661116cd3502da5dca"
+     },
+     {
+      "path": [
+       "ling-9.4",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Fromkin et al."
+      ],
+      "after": "0f19ef1aa34482c455f6dc58f0b773a71bdb24ae295a239aa4c90c35c90c0396"
+     },
+     {
+      "path": [
+       "ling-9.5"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Assume a constant retention rate per millennium: shared cognates decay exponentially and a separation date is computed, with the rate on a slider."
+       ]
+      ],
+      "after": "85dc424304c9c19b7481df9dc1accb4cf05ecd7e9f24c621acc5445b9c3b19e5"
+     },
+     {
+      "path": [
+       "ling-9.5"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "63da413b2b989690856a1900ee609b09a01695125dcf830bb76bb61bfc2538ac"
+     },
+     {
+      "path": [
+       "ling-9.5",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "Fromkin et al."
+      ],
+      "after": "22b2f51a2d353947fef94d4d1121afb0683c4e60969722f82aca7034a16cf5b6"
+     },
+     {
+      "path": [
+       "ling-9.6"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Test the constant-rate assumption on languages with known histories (Icelandic vs Norwegian): estimated dates scatter widely, and rate heterogeneity by word frequency is shown."
+       ]
+      ],
+      "after": "fb95a0db6efe6eb4ab568e832181108ff95e0938871f8fc663a0627b979b8b9f"
+     },
+     {
+      "path": [
+       "ling-9.6"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "47a379e1080ef126fc13bd52ee1dfde8227270e9eda4817e4ace2dbf33318eb2"
+     },
+     {
+      "path": [
+       "ling-9.6",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 7,
+      "before": [
+       "Fromkin et al."
+      ],
+      "after": "56f9029856881cfa7880acef60acc97772780931e834b9836f15b434b1afebc4"
+     },
+     {
+      "path": [
+       "ling-9.7"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Run a small MCMC over trees and rates on cognate data: the posterior sample of trees is drawn as a cloud, with clade support and root-age distribution."
+       ]
+      ],
+      "after": "e564ff64d08af3046435b72b9de02809100257debad2098cbdeef18668175556"
+     },
+     {
+      "path": [
+       "ling-9.7"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "49eecdda673222420a2f5a39ec015f8ff4f08a6940a0e8a7eeff644603f9e247"
+     },
+     {
+      "path": [
+       "ling-9.7",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Fromkin et al."
+      ],
+      "after": "30179d8dcd67bc5fef464dd0ddcace8878608e78c30282f23f9922816b883bdd"
+     },
+     {
+      "path": [
+       "ling-9.8"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Compare the steppe and Anatolian hypotheses on a map and timeline: root ages from different phylogenetic analyses and the ancient-DNA and wheel-vocabulary arguments sit side by side."
+       ]
+      ],
+      "after": "ff8f0bfa06060b63c69c98af71e820b982f5720921bea72e3b2f13948d950461"
+     },
+     {
+      "path": [
+       "ling-9.8"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "c056515b17f0191287804f61a7768e71429431f35ca3b2cce7a6cc2e5ba20511"
+     },
+     {
+      "path": [
+       "ling-9.8",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 13,
+      "before": [
+       "Fromkin et al."
+      ],
+      "after": "26cb914585173c0b4891457323615ac69231664e3dbf17284cd1594cf3633802"
+     },
+     {
+      "path": [
+       "ling-9.9"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Simulate random sound change and lexical replacement: chance resemblances swamp true cognates after roughly 6–10 millennia, which bounds deep reconstructions."
+       ]
+      ],
+      "after": "48409cc2d0ee6416df85da3ca220867ecb78fb65df3b2948838b17ed247ada8a"
+     },
+     {
+      "path": [
+       "ling-9.9"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "a049ce036fdcdd457985bdf06dfede79f1e1e5c223eb36023e10639a64c11647"
+     },
+     {
+      "path": [
+       "ling-9.9",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "Fromkin et al."
+      ],
+      "after": "ce0f206657e043d0ed4da760cdee6708f32e53aa3453f2a667db36ffe14347e7"
+     },
+     {
+      "path": [
+       "ling-9.10"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Compare lexicon and grammar of Tok Pisin with English and with Austronesian substrates: vocabulary from one source, structure partly from others."
+       ]
+      ],
+      "after": "d370a5329926784584aafcc238808ea7e327e25af72681e5201041f53acde21a"
+     },
+     {
+      "path": [
+       "ling-9.10"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "3e35a15d56e647ee96c5ba21c9466d554e62bbc51edc3dc63b3f3e2fa96fcdb1"
+     },
+     {
+      "path": [
+       "ling-9.10",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 8,
+      "before": [
+       "Fromkin et al."
+      ],
+      "after": "ab26b626e167b91390412ffa79ea78051be71277ade81bd74c8675a06adf30a9"
+     },
+     {
+      "path": [
+       "ling-9.11"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Speaker-number distribution of the world’s ~7,000 languages on a log axis: half of humanity speaks the top few dozen, while thousands have under 1,000 speakers."
+       ]
+      ],
+      "after": "ad9f6ab1a190e42747f61c4891236f5e65fc64d5228fa22e5301b23b3aac6381"
+     },
+     {
+      "path": [
+       "ling-9.11"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "8e2da376d1f87fc2c688e56bd214bfe5c29b7b2d46fc6266a489741b48cfec75"
+     },
+     {
+      "path": [
+       "ling-9.11",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 7,
+      "before": [
+       "Fromkin et al."
+      ],
+      "after": "4192fac4a310ffa76b574d6b4e8f0bbe587ee5f6243f1cd69a40f53c93df06a6"
+     },
+     {
+      "path": [
+       "ling-9.12"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 5,
+      "before": [
+       [
+        "pic",
+        "Swadesh’s decay law: a list of basic meanings loses words at a constant rate, so two related languages keep a shared fraction c = r²ᵗ after t millennia apart; the reader counts shared cognates on the list for chosen language pairs, converts each share to a separation date with a retention rate near 0.8 per millennium, and sees the error bars and the cases where the constant-rate assumption fails."
+       ]
+      ],
+      "after": "4869e5d6f5e1a0a2814f9ea21a7dcd619a2682e091bc374e423b70dc6d030538"
+     },
+     {
+      "path": [
+       "ling-9.13"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 5,
+      "before": [
+       [
+        "pic",
+        "The paper’s dated tree: cognate sets from basic-vocabulary lists coded as binary characters, a Bayesian sample of trees with rate-smoothed branch lengths calibrated by historically known splits; the reader moves the calibrations and the allowed rate variation and watches the root age, which the paper put at 7,800–9,800 years ago, against the Anatolian-farming and steppe dates."
+       ]
+      ],
+      "after": "a7db72a34ae57872fe53d0d54c10d8cb82c2f033ac42d3bc8377f8be8e52cbfd"
+     },
+     {
+      "path": [
+       "_ch",
+       "9"
+      ],
+      "kind": "value",
+      "before": "Languages descending from a common ancestor form family trees, but contact blurs the branches into waves and continua. Attempts to date splits from rates of vocabulary loss foundered on the fact that rates vary; modern Bayesian methods borrowed from biology model that variation explicitly, with contested results for the Indo-European homeland. Contact also creates new languages, while many existing ones are disappearing.",
+      "after": "7a5665180ac62e9cd7dba505b11151f51b7916ac4bba320c5a233d1999bdc63b"
+     }
+    ]
+   },
+   "home.json": {
+    "before": "6baf1c8aa0ed979bcb8e65d7db0b01ebf96117fb0896c28334385a9294710336",
+    "after": "3b0c1f17d363410938262473fc1cb61edc0c464eb23791466b7dc3829275ddc2",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       127,
+       "count"
+      ],
+      "kind": "value",
+      "before": 111,
+      "after": "6affdae3b3c1aa6aa7689e9b6a7b3225a636aa1ac0025f490cca1285ceaf1487"
+     },
+     {
+      "path": [
+       "collections",
+       127,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 111,
+      "after": "6affdae3b3c1aa6aa7689e9b6a7b3225a636aa1ac0025f490cca1285ceaf1487"
+     },
+     {
+      "path": [
+       "collections",
+       127,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 25,
+      "after": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+     },
+     {
+      "path": [
+       "collections",
+       127,
+       "chapters",
+       8
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "42ae0e1d63956f9ede202ddc49bee8e2a93f0d58392f361eeb64b04cd0966ef3"
+     },
+     {
+      "path": [
+       "collections",
+       127,
+       "chapters",
+       8
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        13
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       127,
+       "chapters",
+       8,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "collections",
+       127,
+       "chapters",
+       8,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "fieldEdges"
+      ],
+      "kind": "array",
+      "start": 67,
+      "count": 8,
+      "before": [
+       {
+        "from": "med",
+        "to": "humanities",
+        "n": 21
+       },
+       {
+        "from": "social",
+        "to": "humanities",
+        "n": 48
+       },
+       {
+        "from": "econ",
+        "to": "humanities",
+        "n": 22
+       },
+       {
+        "from": "stats",
+        "to": "humanities",
+        "n": 35
+       },
+       {
+        "from": "chem",
+        "to": "humanities",
+        "n": 11
+       },
+       {
+        "from": "physics",
+        "to": "humanities",
+        "n": 81
+       },
+       {
+        "from": "bio",
+        "to": "humanities",
+        "n": 41
+       },
+       {
+        "from": "earth",
+        "to": "humanities",
+        "n": 36
+       }
+      ],
+      "after": "48bec4ea8a3542860b258002c9c418b942d64c6225d0d420f53d951ca1f8de93"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11210,
+      "after": "4e7943305ece4d840c3a821e771bb51d89bedc566f6ed4bf2d4f63389a34132e"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 595,
+      "count": 2,
+      "before": [],
+      "after": "27925cf7cbe3f95584a16523205a542a3f7e8f990d80352cd1b0a9cdf304fedb"
+     },
+     {
+      "path": [
+       "items",
+       0,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5705,
+      "after": "65882b931b71f92c83f059412d3cc0e8772ab13c7c35d8d73f452cddb1ab3cea"
+     },
+     {
+      "path": [
+       "items",
+       1,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5654,
+      "after": "62b4a761bd43e3883af12e862e48b5ecc3f9abac1ff1072ed29d30a1f94dd7d3"
+     },
+     {
+      "path": [
+       "items",
+       2,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5648,
+      "after": "febdc00125b065b552439e92fcdad028f514b1c9d8f8c8242ca78bdfd3d550db"
+     },
+     {
+      "path": [
+       "items",
+       3,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5644,
+      "after": "fd1abbda17f4974a8fdc4c67769e5154c5de7d312162bf6d174e36b133332043"
+     },
+     {
+      "path": [
+       "items",
+       4,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5002,
+      "after": "fb5fa8f93a7d3f429b023c33b9b7dc75e31ce926395dbab7a1f1f253b5151e52"
+     },
+     {
+      "path": [
+       "items",
+       5,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5001,
+      "after": "8fe5f40fd0363af8853152800205f9992d86fcc57760401a43228f2600af866c"
+     },
+     {
+      "path": [
+       "items",
+       6,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5000,
+      "after": "8d0a8cbf9d1e53373e02a4ad80e49b2853259c854de49349cd776a7569c47142"
+     },
+     {
+      "path": [
+       "items",
+       7,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4998,
+      "after": "79830ce5b6d9c51eea67ac4027dc78d07c08b95d625d41e63d92df892618d841"
+     },
+     {
+      "path": [
+       "items",
+       8,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4997,
+      "after": "6078ab6da8612a510479dcb8b82d13bd492ca3666578f77b98b563f78453af2c"
+     },
+     {
+      "path": [
+       "items",
+       9,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4996,
+      "after": "5ca452a03e3d5c2d4ecfc44a5d2cdec61f313cab4520be85b785fd83c74eda04"
+     },
+     {
+      "path": [
+       "items",
+       10,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4995,
+      "after": "0a5c81430ef4b9a449c4b94b8df61699fe2c725a7ef662862c6030c7e10083fc"
+     },
+     {
+      "path": [
+       "items",
+       11,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4994,
+      "after": "adb019dcde61d092941e0fec4e89b405130df238877e2611c330ae95a7266487"
+     },
+     {
+      "path": [
+       "items",
+       12,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4889,
+      "after": "4b4c041692a0b4a72accb9cf67695010deb67bf6675bb6ede3c6e70b24305f73"
+     },
+     {
+      "path": [
+       "items",
+       13,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4681,
+      "after": "cea10c90eee9f29280e698a1a2c4a70831fee2881d425c883de61d5b6e72e823"
+     },
+     {
+      "path": [
+       "items",
+       14,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4493,
+      "after": "c746ee2edf45fa00fca8d08045b2575aac17cf3eeb3f2b0da5e5301fae8d1e47"
+     },
+     {
+      "path": [
+       "items",
+       15,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4425,
+      "after": "c848d8b966371b676698600ad8f542eca1b6aca7b8f4f3aef42e5e59d4c4e880"
+     },
+     {
+      "path": [
+       "items",
+       16,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4423,
+      "after": "bfb0f696b1e315716e67e56e4862bfdaba6ed0d391d16985b0d00dbd49abaa87"
+     },
+     {
+      "path": [
+       "items",
+       17,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4422,
+      "after": "c9a627fbaee4f41064200eba3ec2a69aaa04e9c8901ad689aaf07ea23497b79b"
+     },
+     {
+      "path": [
+       "items",
+       18,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4420,
+      "after": "e49e72095ac9721bf02c7b5c273f96c53400c03876edd214aa5932c3798dcb90"
+     },
+     {
+      "path": [
+       "items",
+       19,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3738,
+      "after": "295c4d1595596d3980b290fe876449463b8b87397cd13414fd6209a7ffe26eea"
+     },
+     {
+      "path": [
+       "items",
+       20,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3716,
+      "after": "2c80c314a06d8420bb22af474b6ac8763c65d15826169997804240f7f34eb3dd"
+     },
+     {
+      "path": [
+       "items",
+       21,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3655,
+      "after": "989e93d58ab9eaa370ffa8acbc96af71be2a7af61bf34922f6700a896f8455f5"
+     },
+     {
+      "path": [
+       "items",
+       22,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3652,
+      "after": "70fd140a7871d7e07936b4c21cfdbedf67e980905e8b0cac724353a1286bd660"
+     },
+     {
+      "path": [
+       "items",
+       24,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4279,
+      "after": "ee7f28fec27a3a9095984b0b7169b77d04aab54acc57489b042ba3b1f396269d"
+     },
+     {
+      "path": [
+       "items",
+       27,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1789,
+      "after": "7c22d3cf6ebfa987c5fcd920a272f0079cdde214a504d7bb2efc3df4a7473b72"
+     },
+     {
+      "path": [
+       "items",
+       96,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 395,
+      "after": "dcaadad1cfce437735b81ab025f776e5857e48558c47f6960e6a5f2595664a85"
+     },
+     {
+      "path": [
+       "planned"
+      ],
+      "kind": "array",
+      "start": 1214,
+      "count": 0,
+      "before": [
+       {
+        "id": "ling-9.12",
+        "col": "ling",
+        "c": 9,
+        "num": "9.12",
+        "kind": "Paper",
+        "name": "Lexico-statistic Dating of Prehistoric Ethnic Contacts",
+        "deps": [
+         "ling-8.4",
+         "geol-2.6"
+        ],
+        "planned": true,
+        "yr": 1952,
+        "au": "Swadesh",
+        "intro": [
+         "ling-9.4",
+         "ling-9.5"
+        ]
+       },
+       {
+        "id": "ling-9.13",
+        "col": "ling",
+        "c": 9,
+        "num": "9.13",
+        "kind": "Paper",
+        "name": "Language-Tree Divergence Times Support the Anatolian Theory",
+        "deps": [
+         "ling-9.4",
+         "ling-9.6",
+         "ling-9.8",
+         "bioinf-6.6"
+        ],
+        "planned": true,
+        "yr": 2003,
+        "au": "Gray & Atkinson",
+        "intro": [
+         "ling-9.7"
+        ]
+       }
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "home",
+       "itemCount"
+      ],
+      "kind": "value",
+      "before": 9552,
+      "after": "584a792839e2b454a72d7894d0ddacdef560acb35e4000a981a8205a39712740"
+     },
+     {
+      "path": [
+       "home",
+       "vizCount"
+      ],
+      "kind": "value",
+      "before": 9489,
+      "after": "efc3da73b2241d7041233082cd9947cca98e5e5dbc1cafbd9935ea0704b48fa6"
+     },
+     {
+      "path": [
+       "home",
+       "edgeCount"
+      ],
+      "kind": "value",
+      "before": 17797,
+      "after": "ebb4be3fcc3b29c9cabf0007dfe142b7cdbcb54fda0e9950b7018ce04c4d692d"
+     },
+     {
+      "path": [
+       "home",
+       "pillars"
+      ],
+      "kind": "array",
+      "start": 1,
+      "count": 1,
+      "before": [],
+      "after": "825a016611341b1a9a2825549fd9b02f86e59bdb5db7443a1fe8b3f38a4360d3"
+     },
+     {
+      "path": [
+       "home",
+       "pillars"
+      ],
+      "kind": "array",
+      "start": 3,
+      "count": 0,
+      "before": [
+       "pma-8.6"
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "home",
+       "cited"
+      ],
+      "kind": "value",
+      "before": {
+       "pma-6.21": 68,
+       "pma-5.15": 57,
+       "pma-8.6": 56,
+       "pma-5.8": 44,
+       "ladr-7.29": 39,
+       "ode-1.4": 36,
+       "mech-1.6": 33,
+       "prob-1.6.1": 33,
+       "ladr-3.21": 31,
+       "prob-2.2.1": 29,
+       "prob-1.6.4": 21,
+       "alg-2.1": 21
+      },
+      "after": "309899832445aa5eb7e4e1f77adee49f4107754bea827966f425f179df977997"
+     }
+    ]
+   },
+   "index.json": {
+    "before": "f9372f5a3f87ac51ef90ced50f7cbda4ce584c8b4cbf312f61c5f1f1259e6868",
+    "after": "be4257e2e9354b35d2b53176ef13dbdf2b35b141d40df5f679d5d5af2d792242",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       127,
+       "count"
+      ],
+      "kind": "value",
+      "before": 111,
+      "after": "6affdae3b3c1aa6aa7689e9b6a7b3225a636aa1ac0025f490cca1285ceaf1487"
+     },
+     {
+      "path": [
+       "collections",
+       127,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 111,
+      "after": "6affdae3b3c1aa6aa7689e9b6a7b3225a636aa1ac0025f490cca1285ceaf1487"
+     },
+     {
+      "path": [
+       "collections",
+       127,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 25,
+      "after": "6b51d431df5d7f141cbececcf79edf3dd861c3b4069f0b11661a3eefacbba918"
+     },
+     {
+      "path": [
+       "collections",
+       127,
+       "chapters",
+       8
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "42ae0e1d63956f9ede202ddc49bee8e2a93f0d58392f361eeb64b04cd0966ef3"
+     },
+     {
+      "path": [
+       "collections",
+       127,
+       "chapters",
+       8
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        13
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       127,
+       "chapters",
+       8,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "collections",
+       127,
+       "chapters",
+       8,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 9327,
+      "count": 13,
+      "before": [],
+      "after": "9ffaf4aed4c1eb3be2efb2b5f8308fd0e873c9f295905085785f8bd3e19934c8"
+     },
+     {
+      "path": [
+       "items",
+       0,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5705,
+      "after": "65882b931b71f92c83f059412d3cc0e8772ab13c7c35d8d73f452cddb1ab3cea"
+     },
+     {
+      "path": [
+       "items",
+       1,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5654,
+      "after": "62b4a761bd43e3883af12e862e48b5ecc3f9abac1ff1072ed29d30a1f94dd7d3"
+     },
+     {
+      "path": [
+       "items",
+       2,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5648,
+      "after": "febdc00125b065b552439e92fcdad028f514b1c9d8f8c8242ca78bdfd3d550db"
+     },
+     {
+      "path": [
+       "items",
+       4,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5650,
+      "after": "2f71963a50636a5f9249f6a358a26da520fb701dc11cbabce78d6ebf1e8202ec"
+     },
+     {
+      "path": [
+       "items",
+       5,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5006,
+      "after": "9e3816a4198e3722c9c9f9bc0217e092a2626b995bf820682a3dd9a2288d6f6f"
+     },
+     {
+      "path": [
+       "items",
+       7,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5005,
+      "after": "ddd180a4466685b23ed9fee26d0d9cb5f081608808cceaa9cf74a9ece83a5bf4"
+     },
+     {
+      "path": [
+       "items",
+       8,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5646,
+      "after": "307faca131557ba3adec033e4b8007b819a647b5fbe798c907cf6c2042343aa6"
+     },
+     {
+      "path": [
+       "items",
+       9,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5004,
+      "after": "03afa3478417ff5086b7560e07ccafaeb73f2772ce4e05fecde39fcd32a5437e"
+     },
+     {
+      "path": [
+       "items",
+       10,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5644,
+      "after": "fd1abbda17f4974a8fdc4c67769e5154c5de7d312162bf6d174e36b133332043"
+     },
+     {
+      "path": [
+       "items",
+       11,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4494,
+      "after": "124aec7171598f2fc8a17015f5b370a83736bb08e24a242d4be2f1719e6f6986"
+     },
+     {
+      "path": [
+       "items",
+       12,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4997,
+      "after": "6078ab6da8612a510479dcb8b82d13bd492ca3666578f77b98b563f78453af2c"
+     },
+     {
+      "path": [
+       "items",
+       13,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4995,
+      "after": "0a5c81430ef4b9a449c4b94b8df61699fe2c725a7ef662862c6030c7e10083fc"
+     },
+     {
+      "path": [
+       "items",
+       14,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2448,
+      "after": "42b4fb473bacce2dc496a423021b9b2240680e399e4f2dbac05f808c66ccb2e4"
+     },
+     {
+      "path": [
+       "items",
+       15,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5002,
+      "after": "fb5fa8f93a7d3f429b023c33b9b7dc75e31ce926395dbab7a1f1f253b5151e52"
+     },
+     {
+      "path": [
+       "items",
+       16,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5001,
+      "after": "8fe5f40fd0363af8853152800205f9992d86fcc57760401a43228f2600af866c"
+     },
+     {
+      "path": [
+       "items",
+       17,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5000,
+      "after": "8d0a8cbf9d1e53373e02a4ad80e49b2853259c854de49349cd776a7569c47142"
+     },
+     {
+      "path": [
+       "items",
+       19,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4998,
+      "after": "79830ce5b6d9c51eea67ac4027dc78d07c08b95d625d41e63d92df892618d841"
+     },
+     {
+      "path": [
+       "items",
+       20,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4997,
+      "after": "6078ab6da8612a510479dcb8b82d13bd492ca3666578f77b98b563f78453af2c"
+     },
+     {
+      "path": [
+       "items",
+       21,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4996,
+      "after": "5ca452a03e3d5c2d4ecfc44a5d2cdec61f313cab4520be85b785fd83c74eda04"
+     },
+     {
+      "path": [
+       "items",
+       22,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4995,
+      "after": "0a5c81430ef4b9a449c4b94b8df61699fe2c725a7ef662862c6030c7e10083fc"
+     },
+     {
+      "path": [
+       "items",
+       23,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4994,
+      "after": "adb019dcde61d092941e0fec4e89b405130df238877e2611c330ae95a7266487"
+     },
+     {
+      "path": [
+       "items",
+       24,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4889,
+      "after": "4b4c041692a0b4a72accb9cf67695010deb67bf6675bb6ede3c6e70b24305f73"
+     },
+     {
+      "path": [
+       "items",
+       25,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5211,
+      "after": "e8b4beb51662ad8742e442ed478ecffb275c6ae444ab45076fbf5148fdc411f0"
+     },
+     {
+      "path": [
+       "items",
+       26,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4681,
+      "after": "cea10c90eee9f29280e698a1a2c4a70831fee2881d425c883de61d5b6e72e823"
+     },
+     {
+      "path": [
+       "items",
+       35,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5526,
+      "after": "29b72132c16974cc52c0c7d3f643261a74a62e9e2bdfb52b5129f6f14c5e3e25"
+     },
+     {
+      "path": [
+       "items",
+       36,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4493,
+      "after": "c746ee2edf45fa00fca8d08045b2575aac17cf3eeb3f2b0da5e5301fae8d1e47"
+     },
+     {
+      "path": [
+       "items",
+       37,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5359,
+      "after": "2c5ae0760c6625f536115f6ffb10d7e458f8adc549d1399dca4f3c1039e72a23"
+     },
+     {
+      "path": [
+       "items",
+       38,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4820,
+      "after": "f16592d12000ffca0f1159286959f4c2470c82a7b48940020b1323a6d49abe27"
+     },
+     {
+      "path": [
+       "items",
+       39,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4422,
+      "after": "c9a627fbaee4f41064200eba3ec2a69aaa04e9c8901ad689aaf07ea23497b79b"
+     },
+     {
+      "path": [
+       "items",
+       42,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4742,
+      "after": "66dfd8bb9bcf776b908c210fc6278225d153e6af94aa7e2d6177f96c5594ba6a"
+     },
+     {
+      "path": [
+       "items",
+       45,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4495,
+      "after": "daa1dbb904b938c75b0ba4f6b2a0e50e2286c38e000604866c039997ecb739d6"
+     },
+     {
+      "path": [
+       "items",
+       46,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4329,
+      "after": "9544361c04facd3eb23bf0d5b7c126114169a96183df5c40240cbdcbe5e875b2"
+     },
+     {
+      "path": [
+       "items",
+       47,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4286,
+      "after": "f12e915e8907cebcf3b0dc930f64c574387d8ccdf72f05f32884f450744028ed"
+     },
+     {
+      "path": [
+       "items",
+       50,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4651,
+      "after": "209b2564567502735c4ceb2d1145bd67055a3be4f91a784e8cf872a004344e11"
+     },
+     {
+      "path": [
+       "items",
+       51,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4650,
+      "after": "9f2b69296b69933a12d3cfe71182c77b9cc50edb46e4ded9b944ce04f779307b"
+     },
+     {
+      "path": [
+       "items",
+       53,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3821,
+      "after": "ba6d3b2e12a6de2426d151b13f552326edce715923e5ef4124e2a6096797a843"
+     },
+     {
+      "path": [
+       "items",
+       54,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4424,
+      "after": "8818fd6d967f88106b521188fcf15b32b0c5d7af024bfe6a82842144e9b9b6c4"
+     },
+     {
+      "path": [
+       "items",
+       56,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3818,
+      "after": "32948fbafc29b36f18c4a96e5d1bd2789d2232f3f56a2abc1287c5f770fccfa1"
+     },
+     {
+      "path": [
+       "items",
+       57,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3757,
+      "after": "ca7aa52051ff3da031ffd7311496ddb8f206fabf8300a8d6dfa464a335792865"
+     },
+     {
+      "path": [
+       "items",
+       58,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4422,
+      "after": "c9a627fbaee4f41064200eba3ec2a69aaa04e9c8901ad689aaf07ea23497b79b"
+     },
+     {
+      "path": [
+       "items",
+       59,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4425,
+      "after": "c848d8b966371b676698600ad8f542eca1b6aca7b8f4f3aef42e5e59d4c4e880"
+     },
+     {
+      "path": [
+       "items",
+       60,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4423,
+      "after": "bfb0f696b1e315716e67e56e4862bfdaba6ed0d391d16985b0d00dbd49abaa87"
+     },
+     {
+      "path": [
+       "items",
+       61,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4422,
+      "after": "c9a627fbaee4f41064200eba3ec2a69aaa04e9c8901ad689aaf07ea23497b79b"
+     },
+     {
+      "path": [
+       "items",
+       62,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4420,
+      "after": "e49e72095ac9721bf02c7b5c273f96c53400c03876edd214aa5932c3798dcb90"
+     },
+     {
+      "path": [
+       "items",
+       69,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4696,
+      "after": "d95c59c87f64adc61399b3a9dd6db81e6a3b75d63232a4b418123d8fd7424231"
+     },
+     {
+      "path": [
+       "items",
+       70,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2586,
+      "after": "9cbfc3c153a29e5cc24fadb50051c9cd56d107e2368e83a74ee971adf89d8924"
+     },
+     {
+      "path": [
+       "items",
+       71,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4348,
+      "after": "5714f0813b1aeaab7c5cbb9dba6b0121e8279249ccb6d19966651ab2a221734b"
+     },
+     {
+      "path": [
+       "items",
+       73,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2438,
+      "after": "5e4f1761806f5a6ec387efa95dc2b5dc8cb62d37d64b16869e0eb916834dbb7e"
+     },
+     {
+      "path": [
+       "items",
+       75,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2397,
+      "after": "62c488bbaded8ff5903a5b55b345a49d74385768c7e5601aa5d0b6126dd694b5"
+     },
+     {
+      "path": [
+       "items",
+       76,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3861,
+      "after": "2a2005a19dd5b0c0484102245c4131e5a650506891b747eed63725d04a17802c"
+     },
+     {
+      "path": [
+       "items",
+       77,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3740,
+      "after": "5cadc087c21ab8db4db191bec813a5a06bd5d841ad46c49ac64955217dbd8143"
+     },
+     {
+      "path": [
+       "items",
+       78,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3739,
+      "after": "2358a16af9f6bd7cb611da9798294dcbae110ae52e455e03e7b06a3d07336b21"
+     },
+     {
+      "path": [
+       "items",
+       79,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3738,
+      "after": "295c4d1595596d3980b290fe876449463b8b87397cd13414fd6209a7ffe26eea"
+     },
+     {
+      "path": [
+       "items",
+       81,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2585,
+      "after": "f6142d191a2f19d20f07ba7ede424003d67a0f5987a99d150e65d93eaa44b1de"
+     },
+     {
+      "path": [
+       "items",
+       82,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2584,
+      "after": "cdc86d5bacca35b49d4c518e1a604f8ee3df1cf4e7ac5723a4962a73055bfbe7"
+     },
+     {
+      "path": [
+       "items",
+       83,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2427,
+      "after": "6fd9a41894eeed8dedf16dc3b69bcebf5a4e84025aee0ad74ad683353c9310b3"
+     },
+     {
+      "path": [
+       "items",
+       84,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2426,
+      "after": "521ea9c60b025d7ac36b93e3af4d3a6aeb3a400c01f198d14d4768e0862762ab"
+     },
+     {
+      "path": [
+       "items",
+       85,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2396,
+      "after": "da567b5f09f055a646df0e74c6014785930a8d207b22964868153f872b9bf9cf"
+     },
+     {
+      "path": [
+       "items",
+       87,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3724,
+      "after": "8551d2e9f9ca656d502ce08c32df9e90a902698086d33773dcfd83360ceff25c"
+     },
+     {
+      "path": [
+       "items",
+       88,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3892,
+      "after": "09ee3cc383c1332d7485a13ebd9e6c8c6aee19a34bc7869132d1b6cfd0c935fb"
+     },
+     {
+      "path": [
+       "items",
+       89,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3716,
+      "after": "2c80c314a06d8420bb22af474b6ac8763c65d15826169997804240f7f34eb3dd"
+     },
+     {
+      "path": [
+       "items",
+       90,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3655,
+      "after": "989e93d58ab9eaa370ffa8acbc96af71be2a7af61bf34922f6700a896f8455f5"
+     },
+     {
+      "path": [
+       "items",
+       91,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2563,
+      "after": "5e8a21ead84851c212c2cae58849de4d37bc0babfcab05ceff51350412eb3e94"
+     },
+     {
+      "path": [
+       "items",
+       92,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2551,
+      "after": "a0c12d5078472f31e20796c43ed41b144f955e1e9174915fa6a371a039649dc8"
+     },
+     {
+      "path": [
+       "items",
+       93,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3652,
+      "after": "70fd140a7871d7e07936b4c21cfdbedf67e980905e8b0cac724353a1286bd660"
+     },
+     {
+      "path": [
+       "items",
+       97,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1796,
+      "after": "ee0d6c299a70d20946c1bbdba7e14d32bd0214291344fad4a050f42e0197f866"
+     },
+     {
+      "path": [
+       "items",
+       100,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2392,
+      "after": "3b25e0d5df8f8001725cde4476e96f163548426c2ac14f6755e5285cfcd75690"
+     },
+     {
+      "path": [
+       "items",
+       103,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2392,
+      "after": "3b25e0d5df8f8001725cde4476e96f163548426c2ac14f6755e5285cfcd75690"
+     },
+     {
+      "path": [
+       "items",
+       104,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2391,
+      "after": "02f7cd8e067c019d51c9d30640856b1af5f12ab6331f17072fd348e200c0756a"
+     },
+     {
+      "path": [
+       "items",
+       109,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2577,
+      "after": "a1dc2a3800abc8019d31afbd94f32a166303390fe03b2c55a424348bf87663b3"
+     },
+     {
+      "path": [
+       "items",
+       110,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2534,
+      "after": "62abc4bd66be5ab27f8cd37f0bf1c564287878217b39f7a5711a226adafe3f4a"
+     },
+     {
+      "path": [
+       "items",
+       111,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2533,
+      "after": "13990937ab8ca4413751a9012a31255e72a18ba3ac8d5c83dd511df50cf2a3e1"
+     },
+     {
+      "path": [
+       "items",
+       112,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2531,
+      "after": "d41faf2b02624edbcdc0c13fbed91c96f0f6dc0a8dccb56b0615b0a155b8f77a"
+     },
+     {
+      "path": [
+       "items",
+       117,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4897,
+      "after": "35a08ecb0a7969b4fbeba80a08f702828fb80abe35dfdfc07da571b6c85fd515"
+     },
+     {
+      "path": [
+       "items",
+       118,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4250,
+      "after": "df3c5a3eab925a314bfab4065c357c33cefff08fe1e4bd9fd470ed94500a37aa"
+     },
+     {
+      "path": [
+       "items",
+       120,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4166,
+      "after": "b874ed7f13a09e5b8e0c6f1d33189f5ca701b3ecbd24a745dd8dba9b5d32504d"
+     },
+     {
+      "path": [
+       "items",
+       121,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4665,
+      "after": "010b9063e59e7cf38e4249c2fa85ce9ebe9805fe952dec6776306a9a45862375"
+     },
+     {
+      "path": [
+       "items",
+       122,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4175,
+      "after": "ecdf40652aebdf50b736bd5f8e8c4c7b905583c9fae09404af66bf87da0237c4"
+     },
+     {
+      "path": [
+       "items",
+       124,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4570,
+      "after": "440f780c6a06853dc0e34670616fadffa534f06ae882c06c010b0089a9ce39f8"
+     },
+     {
+      "path": [
+       "items",
+       128,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4236,
+      "after": "4bf983753a3d8b68554e38787e662d05f499a9032edff2c300e17ac9d7b566b1"
+     },
+     {
+      "path": [
+       "items",
+       129,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4236,
+      "after": "4bf983753a3d8b68554e38787e662d05f499a9032edff2c300e17ac9d7b566b1"
+     },
+     {
+      "path": [
+       "items",
+       130,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4234,
+      "after": "60cafa03272449d4129f58adaa38cc9604e1d4c9c74362084ac4fac09b4d6f0d"
+     },
+     {
+      "path": [
+       "items",
+       131,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4233,
+      "after": "15811bd57b46d0025f3a839bb785419c90f4f22518025a487979085da2c6a189"
+     },
+     {
+      "path": [
+       "items",
+       147,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4792,
+      "after": "c59a181ee3c055aeeed590c9a2c97cb6a14af46b0cab1555457583130baae484"
+     },
+     {
+      "path": [
+       "items",
+       148,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4155,
+      "after": "25616f4178f09f6e156042a6eb249280d54d5b1f5331209732b5a9b2a1fae5f7"
+     },
+     {
+      "path": [
+       "items",
+       149,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4154,
+      "after": "15255f94f98f709cbe42458dc4c35c919e750ab2487397eecf71d4da502a04d5"
+     },
+     {
+      "path": [
+       "items",
+       151,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4280,
+      "after": "9622b0acb1ca5edc038756090dae77be83af8557450a8066be9c2e358b7f8985"
+     },
+     {
+      "path": [
+       "items",
+       152,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4279,
+      "after": "ee7f28fec27a3a9095984b0b7169b77d04aab54acc57489b042ba3b1f396269d"
+     },
+     {
+      "path": [
+       "items",
+       153,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4141,
+      "after": "2a3b858f52f7682689e5a2d201d861682f52cab93f7b67c75ff1d9648f79ceb3"
+     },
+     {
+      "path": [
+       "items",
+       154,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4137,
+      "after": "fbc1f6898b3fd1d2d806fcb944fe535ff5f4a1d973d8ef218558dd2e9ae526a3"
+     },
+     {
+      "path": [
+       "items",
+       189,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3453,
+      "after": "c89b4e41f654eea7eb98d53066d86785177654a42694ada4fa7a99c9c2597071"
+     },
+     {
+      "path": [
+       "items",
+       190,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3452,
+      "after": "dcb57707f6f00ed16db4f25cc3b3eccb2c4c444398fa262d6f5308a129174512"
+     },
+     {
+      "path": [
+       "items",
+       191,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2681,
+      "after": "8c4fa4cc13eb1f58424b1ff63a44d075f894a535c93fb90901b0386a42902ff6"
+     },
+     {
+      "path": [
+       "items",
+       193,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2570,
+      "after": "5dbb51ba631f2c785bc36a5f41521d7df1a5116c9073f6f7cc29f581b93333e5"
+     },
+     {
+      "path": [
+       "items",
+       194,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2671,
+      "after": "f0687ba079b3efc06fe10ce8e88c960c566233128498708637645d3294811553"
+     },
+     {
+      "path": [
+       "items",
+       201,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1797,
+      "after": "da28719dfd9c4da81f433d4788c3d0e10d97180018d0e32b65c967c45661597e"
+     },
+     {
+      "path": [
+       "items",
+       216,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1796,
+      "after": "ee0d6c299a70d20946c1bbdba7e14d32bd0214291344fad4a050f42e0197f866"
+     },
+     {
+      "path": [
+       "items",
+       222,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1789,
+      "after": "7c22d3cf6ebfa987c5fcd920a272f0079cdde214a504d7bb2efc3df4a7473b72"
+     },
+     {
+      "path": [
+       "items",
+       372,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2565,
+      "after": "9028dce6614eb1f7a5fdc2f564f671475cae5cec22ae87054199bf38034e0595"
+     },
+     {
+      "path": [
+       "items",
+       373,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2547,
+      "after": "a025f0314b164d72f92e11bd860ebbc0558addbeb5cf3ae1f06c4eded1d63ddc"
+     },
+     {
+      "path": [
+       "items",
+       374,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2400,
+      "after": "da567b5f09f055a646df0e74c6014785930a8d207b22964868153f872b9bf9cf"
+     },
+     {
+      "path": [
+       "items",
+       375,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2399,
+      "after": "4708f9c61a5e58b72774193f69bf37442423a4d2673e1f2cdc3f07f2614aba5d"
+     },
+     {
+      "path": [
+       "items",
+       376,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2398,
+      "after": "66ba11c8b57047bc31dcba9dde802fb5f9d55940b0d98e692d4b47f6eead97ad"
+     },
+     {
+      "path": [
+       "items",
+       377,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2234,
+      "after": "7e62ce15499878ca883e552b485ccc2f5dc86c7664c4446cc7f99a247f3f0ae1"
+     },
+     {
+      "path": [
+       "items",
+       378,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2228,
+      "after": "b847856411aef26fd25bb2569b95a3538080ba0aaa4e9b35c53e3e70d31b0638"
+     },
+     {
+      "path": [
+       "items",
+       379,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2226,
+      "after": "09dc1bb2b25a72c6a5deecbd211750ba6f81b0bd809a2475eefcad2c11ab9091"
+     },
+     {
+      "path": [
+       "items",
+       380,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2398,
+      "after": "66ba11c8b57047bc31dcba9dde802fb5f9d55940b0d98e692d4b47f6eead97ad"
+     },
+     {
+      "path": [
+       "items",
+       381,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2224,
+      "after": "2730a07b090013287fb53d7845830339ffac5eaac0ff7e4c6a25af6541d05620"
+     },
+     {
+      "path": [
+       "items",
+       382,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2146,
+      "after": "d8912eba4a0d0a84a3a27ea0773cdda1c857405f98a364c24ff90ada430ba537"
+     },
+     {
+      "path": [
+       "items",
+       383,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2144,
+      "after": "8ea8eb612f9362da9d2b8ae0a65daa6410c9c952a4944933a8ad17aee8f86939"
+     },
+     {
+      "path": [
+       "items",
+       384,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2395,
+      "after": "02f7cd8e067c019d51c9d30640856b1af5f12ab6331f17072fd348e200c0756a"
+     },
+     {
+      "path": [
+       "items",
+       385,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2203,
+      "after": "153ebeeacf6b8a97825becc9658657e044db07ed9b9db6c4b997ef9c44c2e021"
+     },
+     {
+      "path": [
+       "items",
+       386,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2530,
+      "after": "4d939723aee58df1d4cc07dc421ca4128d8c69edfcb8f236d1eb961bc440a81d"
+     },
+     {
+      "path": [
+       "items",
+       387,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2223,
+      "after": "cf2661b79280502b34a8b9d1e31a610b69e6f3ea292e08d0d6140d7ce7281efd"
+     },
+     {
+      "path": [
+       "items",
+       388,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2394,
+      "after": "cbbe2e41fff1a2f04968bdaeedff3b78085afca2dc4623870bdc2dff3aac6747"
+     },
+     {
+      "path": [
+       "items",
+       389,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2393,
+      "after": "8b49203c3d36d3f6a4fbed148162c634b262a92a5b6442e27fef3bb62c7526fe"
+     },
+     {
+      "path": [
+       "items",
+       390,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2253,
+      "after": "90a2e778e9a182c58afefa8c93ecdd2bcda65a9b6e994ff1bac677cee5ce464b"
+     },
+     {
+      "path": [
+       "items",
+       391,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2221,
+      "after": "9d9f3c4ea93d3640e675b5d3cda8ecefbb40a78cb3bcddaac98392823eb7f465"
+     },
+     {
+      "path": [
+       "items",
+       392,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2220,
+      "after": "fccb6362a9a78e111197c4f93837549f6bffc9c29661d213eefb9d2df6176fd7"
+     },
+     {
+      "path": [
+       "items",
+       393,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2202,
+      "after": "408311ba9b03d5d2d41463f1b49280625f826a70a7dc5ccd92d0b41b93b26be2"
+     },
+     {
+      "path": [
+       "items",
+       394,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1525,
+      "after": "7e46d737fdcad87443ca5b30dd756a5eb6b6dfa94eb0c97ce8c8c16554bc4efb"
+     },
+     {
+      "path": [
+       "items",
+       395,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1817,
+      "after": "6a7a1382f96c6e92e5ae50aedcbf77cc1e51c0750c363cb9bbcd4d558421b2c4"
+     },
+     {
+      "path": [
+       "items",
+       396,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1346,
+      "after": "6f42ae6ab479ee1698056d7ac5452bd3ccdedf788e1d78e5c1098ee13ee00f2b"
+     },
+     {
+      "path": [
+       "items",
+       397,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2282,
+      "after": "d8f548dedc438e25dabc4184ee96adb398c5f8d23bb9c81a8509b28a90458e51"
+     },
+     {
+      "path": [
+       "items",
+       398,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2144,
+      "after": "8ea8eb612f9362da9d2b8ae0a65daa6410c9c952a4944933a8ad17aee8f86939"
+     },
+     {
+      "path": [
+       "items",
+       399,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2143,
+      "after": "2570ce03b300309d1f8d673ad5d5359d30b7a5d9a9c4aaa4b54c19cd2c683a78"
+     },
+     {
+      "path": [
+       "items",
+       400,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1836,
+      "after": "6793f9e266ce6ebd9638631553a952f0f83f9efdc955dd6789aae0bd332fbef2"
+     },
+     {
+      "path": [
+       "items",
+       401,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1803,
+      "after": "a78000a5ff6306012360b87357e93eb04bd07897b57167459c36c70215ddbc70"
+     },
+     {
+      "path": [
+       "items",
+       406,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1346,
+      "after": "6f42ae6ab479ee1698056d7ac5452bd3ccdedf788e1d78e5c1098ee13ee00f2b"
+     },
+     {
+      "path": [
+       "items",
+       410,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2033,
+      "after": "97b3e84b5db5f23c51da10dba4f967a0723da721fc136aa00ca43da3ad5e3a6d"
+     },
+     {
+      "path": [
+       "items",
+       427,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1987,
+      "after": "a7be8e1fe282a37cd666e0632b17d933fa13f21addf4798fc0455bc166e2488c"
+     },
+     {
+      "path": [
+       "items",
+       456,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1659,
+      "after": "2f5903a7888abd6b422cf1e888c5e6783685197a46a9a473e6adc8e807677541"
+     },
+     {
+      "path": [
+       "items",
+       457,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1525,
+      "after": "7e46d737fdcad87443ca5b30dd756a5eb6b6dfa94eb0c97ce8c8c16554bc4efb"
+     },
+     {
+      "path": [
+       "items",
+       458,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1483,
+      "after": "248aa2bdd0032920ac9e5f6ad36c350549da067efeaf7b4a0c7d8c212ab1b6a5"
+     },
+     {
+      "path": [
+       "items",
+       459,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1481,
+      "after": "47f6c8c4b34d11e58a4b8643ea77722600f0f2a2134c6b5558de0b704a6ec9fb"
+     },
+     {
+      "path": [
+       "items",
+       460,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1480,
+      "after": "485d997d70d9483c517eb6f36b649bf37d701e15b0f398df6d01b478d164e82c"
+     },
+     {
+      "path": [
+       "items",
+       461,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1398,
+      "after": "afd679cd3f9a81fd9ce02e6434a24f848937f09909fabcc3b3781e06036e284c"
+     },
+     {
+      "path": [
+       "items",
+       462,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1479,
+      "after": "e3e69eaf6c365e40a7a9fbb927273b3a7d8c2f5893e448324c4d0e1d248c4118"
+     },
+     {
+      "path": [
+       "items",
+       463,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1397,
+      "after": "55fdec963805de594b61b2c1692cadc2c1dfb844d6ac10c5bfed33c842087b2e"
+     },
+     {
+      "path": [
+       "items",
+       464,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1478,
+      "after": "f525eef4f03ab81983392564bc44fea01267b8cd44fc5fd45f1974cb9a6bcd46"
+     },
+     {
+      "path": [
+       "items",
+       465,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1396,
+      "after": "3485da2e4aaa4c692d04e570406af48b512f13137ab9e57718753a7a9f7b6e1c"
+     },
+     {
+      "path": [
+       "items",
+       466,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1394,
+      "after": "67b75961400e53222b0107d3e6c3b223d6de41c6875c202704ca580a7fece038"
+     },
+     {
+      "path": [
+       "items",
+       467,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1346,
+      "after": "6f42ae6ab479ee1698056d7ac5452bd3ccdedf788e1d78e5c1098ee13ee00f2b"
+     },
+     {
+      "path": [
+       "items",
+       501,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1615,
+      "after": "ae92bee5080ffa3533774ef98ec7858b08a02fed6778ab5d2043d0c64028e2d6"
+     },
+     {
+      "path": [
+       "items",
+       502,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1524,
+      "after": "46ff18131a6daf2839e263b69aeeee331620af74e08511fc80ab243ece1b407a"
+     },
+     {
+      "path": [
+       "items",
+       507,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1348,
+      "after": "ed6f2060379b3b2192ea06e51b6e771f0ef931e9efc702f767da99869d4e67f7"
+     },
+     {
+      "path": [
+       "items",
+       508,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1347,
+      "after": "cba8d3a39041d4164e60270c6281f81be92d29656bec527211d87de66571f403"
+     },
+     {
+      "path": [
+       "items",
+       509,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1346,
+      "after": "6f42ae6ab479ee1698056d7ac5452bd3ccdedf788e1d78e5c1098ee13ee00f2b"
+     },
+     {
+      "path": [
+       "items",
+       510,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1345,
+      "after": "7f9401303ba2dafb41c911e1957b16e370a167a55cd62aa474431165ec993954"
+     },
+     {
+      "path": [
+       "items",
+       543,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1456,
+      "after": "8b8b2039da03dec40c356d392dddbdae0625b7e52f6e7f5dbb400c14fbc2c225"
+     },
+     {
+      "path": [
+       "items",
+       544,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1453,
+      "after": "fddc599a3afe6c68b8098f7ef3db02335f7e398e3c0bd34b663f04f424886aeb"
+     },
+     {
+      "path": [
+       "items",
+       545,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1452,
+      "after": "257ad493dc36225fcc2b8db98198dd24a3379258a2121f421c965671ca308bf8"
+     },
+     {
+      "path": [
+       "items",
+       546,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1450,
+      "after": "53d2dd2504402eec1bc49ad74daf2e90c352f399842f3d5a3606892213c110fc"
+     },
+     {
+      "path": [
+       "items",
+       547,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1449,
+      "after": "abe6c5838bf22b825feb81d89e93c837871fcef0dbc4cd106fe1d4fb19f1d335"
+     },
+     {
+      "path": [
+       "items",
+       548,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1451,
+      "after": "96b026df37a1f9966a1efa807a2e8dce70c3e4a0ee9d36d2764fe0226bf16ec4"
+     },
+     {
+      "path": [
+       "items",
+       549,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1450,
+      "after": "53d2dd2504402eec1bc49ad74daf2e90c352f399842f3d5a3606892213c110fc"
+     },
+     {
+      "path": [
+       "items",
+       550,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1448,
+      "after": "2a3d253e5273a3e67096224cca77d84c7fc096b0515320989df59d4b177636fe"
+     },
+     {
+      "path": [
+       "items",
+       2197,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 638,
+      "after": "87e50b28705900bb064d1e9df1bd6cf55a7efa01cc16c6cf0703f491a1f13d44"
+     },
+     {
+      "path": [
+       "items",
+       2198,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2205,
+      "after": "ac1964eb089654e01f7bfb4871e0cd31ea4d2aa6e6e48774b6b9917b1341dbf6"
+     },
+     {
+      "path": [
+       "items",
+       2199,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2184,
+      "after": "5183d65cc71ba70196e7c3e198e2fb8e58801107419dc052a9dc32379c90915a"
+     },
+     {
+      "path": [
+       "items",
+       2201,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 746,
+      "after": "8b80f49ec2822cb3cdbe97d9405e39ae40ba418b084c06604b51e2a5af11a7f8"
+     },
+     {
+      "path": [
+       "items",
+       2202,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 745,
+      "after": "d3b913cdf3e8a79786216cc7bbd15fc27f86a7be516f3e14c909b86b7f9eb241"
+     },
+     {
+      "path": [
+       "items",
+       2203,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 743,
+      "after": "6165d33e490f91dbf808b194904d4f07c550d5e3a19c9e776e0c895136ec9fa2"
+     },
+     {
+      "path": [
+       "items",
+       2207,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2175,
+      "after": "c060be6d9bf1df2389ebdcfbe143664885e571a9ba462eeb30f2aeaf54fa6e3e"
+     },
+     {
+      "path": [
+       "items",
+       2208,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 923,
+      "after": "e0e3fcdfb0803ca538910c12042cb6232acb9e3c6db8908524aea6ed560e5334"
+     },
+     {
+      "path": [
+       "items",
+       2216,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1839,
+      "after": "4e67c080014aa6295aa33d2b53b259e94999e7cbffd9da06bf4c6b45e593d877"
+     },
+     {
+      "path": [
+       "items",
+       2217,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1291,
+      "after": "40367c3cc999a9f9e951a1d33211545b84b2d5a63933b0020433000c3bb410fb"
+     },
+     {
+      "path": [
+       "items",
+       2218,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 522,
+      "after": "bd3a797ba948938978965781bd341bc0fc7711ed00e513b9c63a61cf3d916562"
+     },
+     {
+      "path": [
+       "items",
+       2219,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 521,
+      "after": "e1bb74a7794720edf4935a8813538e8113491318168b1fa61a0ac3528e7b0440"
+     },
+     {
+      "path": [
+       "items",
+       2223,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1829,
+      "after": "b18a5e6b50af3073f63ac2c4ee837a7c9c6f06d7e91206980283509e3738311e"
+     },
+     {
+      "path": [
+       "items",
+       2224,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1830,
+      "after": "65956c853f2004feac38894fe8ed6a047126f326cb8312e56acb9839633c296b"
+     },
+     {
+      "path": [
+       "items",
+       2225,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1828,
+      "after": "777abbc10ddf9551bf53465886aa3735ae687df3c3bacf08fa300736422cc21b"
+     },
+     {
+      "path": [
+       "items",
+       2226,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1827,
+      "after": "c91bcd9ef3968cb25256c8fda7b1613b6a3cdddb7513ca818193e4daac5f00e1"
+     },
+     {
+      "path": [
+       "items",
+       2227,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1826,
+      "after": "e0687aaa8689e196e8bdb1d9c79b6c7631067a21246bfd7372657e6cd129bd72"
+     },
+     {
+      "path": [
+       "items",
+       2228,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1825,
+      "after": "1ba71fb680250d97f045b4653bb05eda11362e5ef7f69538b6261af1a84112e8"
+     },
+     {
+      "path": [
+       "items",
+       2229,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1824,
+      "after": "aa4b0d224e2b4488c6e3c5692347a0e26322d86dcb6bf01ab937e15d76037ee4"
+     },
+     {
+      "path": [
+       "items",
+       2230,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1823,
+      "after": "19e639b064bdb018bbf393d0f751e6e5e9934f70394531ab3f617513529ab264"
+     },
+     {
+      "path": [
+       "items",
+       2231,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 612,
+      "after": "ee377871c73631fd6543ddb5164d0b48ea072daa207a91ac696051e0838135dd"
+     },
+     {
+      "path": [
+       "items",
+       2233,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 811,
+      "after": "7b2c21ead1522776414b5a256722903b465fd0c8e029005fcd865144a429da52"
+     },
+     {
+      "path": [
+       "items",
+       2234,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 804,
+      "after": "5d85be4cc5af40a7cf2c4f0818d92689c185fdea6566745ef26305d80413f483"
+     },
+     {
+      "path": [
+       "items",
+       2235,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 731,
+      "after": "bc8db39f614342b78a67494dbece216d3726f6924b73563be34fc630ac1db7f5"
+     },
+     {
+      "path": [
+       "items",
+       2238,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1782,
+      "after": "ad7a0849a3ea6e33c1e2b80f50222f76eda56d2f4c154039a99aa710f7800c7b"
+     },
+     {
+      "path": [
+       "items",
+       2239,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 611,
+      "after": "85ea151b8c5b5ab0d3349100e441bd4b8dc20740d429c16c3b85b77066386e75"
+     },
+     {
+      "path": [
+       "items",
+       2242,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 49,
+      "after": "02d20bbd7e394ad5999a4cebabac9619732c343a4cac99470c03e23ba2bdc2bc"
+     },
+     {
+      "path": [
+       "items",
+       2243,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 681,
+      "after": "c2077253a9b10166e7c8ffda8f2377456f332029eea3d27def7fb2b23502c0d4"
+     },
+     {
+      "path": [
+       "items",
+       2246,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 565,
+      "after": "f292c8c5c2fe9fd30ef1c632e6936edabe42f087e3cb50ceef0324b729383d82"
+     },
+     {
+      "path": [
+       "items",
+       2247,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 446,
+      "after": "549a2fac47d713cc00f2db498ad6b5574fb03c9293aef6c7ad50a11b394c197d"
+     },
+     {
+      "path": [
+       "items",
+       2249,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 685,
+      "after": "809e63d5c8aa03af112d17361058d0d8955f6d8e1e7591487d593dad276f9757"
+     },
+     {
+      "path": [
+       "items",
+       2250,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 675,
+      "after": "1c8dcc518b9942ef52885666bfb82260c287afbbeebb71e741b1262099424f11"
+     },
+     {
+      "path": [
+       "items",
+       2254,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1011,
+      "after": "b0ab628c9e14621846c58b4eb35060ef3885253a457d2d76136716d4850bad45"
+     },
+     {
+      "path": [
+       "items",
+       2258,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 527,
+      "after": "fb8a0d2da8683cec6cc64542f95ae11e085c72d56c744b2be5be335295976610"
+     },
+     {
+      "path": [
+       "items",
+       2259,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 615,
+      "after": "90b0ce469fbd8e30a2862bb24d562dc641c534a9b43c7c33c25cfaefe25e5e47"
+     },
+     {
+      "path": [
+       "items",
+       2260,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 614,
+      "after": "524148f24802f8c68974c2e1ecc8b8f47d0d60b7a0d1948951c050a25b5a8e59"
+     },
+     {
+      "path": [
+       "items",
+       2261,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 526,
+      "after": "68f10bf021d7734e071e07bbf561aa0f1bfc7974f266f71311b9177b177d39d1"
+     },
+     {
+      "path": [
+       "items",
+       2263,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 524,
+      "after": "87e29676d583c04a1682dbd5bc0d989f8311c888655ca66bc486b6f7f76d4702"
+     },
+     {
+      "path": [
+       "items",
+       2264,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 519,
+      "after": "c32ffef1ae0cabc0576614cb4d2064cea5bd9c0fa13c7b8bb9fb9b4e8ba950a9"
+     },
+     {
+      "path": [
+       "items",
+       2265,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 529,
+      "after": "20ca98162ba780883712eb701c84e4c06f73aba78e903935a9ad799193b4627f"
+     },
+     {
+      "path": [
+       "items",
+       2266,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 522,
+      "after": "bd3a797ba948938978965781bd341bc0fc7711ed00e513b9c63a61cf3d916562"
+     },
+     {
+      "path": [
+       "items",
+       2267,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 497,
+      "after": "7182dd431b5c8833ed3c8a02c8615780df8dca7d83ed4166962b207f45a656b5"
+     },
+     {
+      "path": [
+       "items",
+       2274,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 395,
+      "after": "dcaadad1cfce437735b81ab025f776e5857e48558c47f6960e6a5f2595664a85"
+     },
+     {
+      "path": [
+       "items",
+       2417,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 195,
+      "after": "43974ed74066b207c30ffd0fed5146762e6c60745ac977004bc14507c7c42b50"
+     },
+     {
+      "path": [
+       "items",
+       2418,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 434,
+      "after": "e3f6959781c353c201d378e02d9da532601673e08a1706fa15a5ebbd9ea1bd36"
+     },
+     {
+      "path": [
+       "items",
+       2419,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 194,
+      "after": "27badc983df1780b60c2b3fa9d3a19a00e46aac798451f0febdca52920faaddf"
+     },
+     {
+      "path": [
+       "items",
+       2421,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 193,
+      "after": "5a39cadd1b007093db50744797c7a04a34f73b35ed444704206705b02597d6fd"
+     },
+     {
+      "path": [
+       "items",
+       2422,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 65,
+      "after": "7f2253d7e228b22a08bda1f09c516f6fead81df6536eb02fa991a34bb38d9be8"
+     },
+     {
+      "path": [
+       "items",
+       2426,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 90,
+      "after": "7b1a278f5abe8e9da907fc9c29dfd432d60dc76e17b0fabab659d2a508bc65c4"
+     },
+     {
+      "path": [
+       "items",
+       2432,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 126,
+      "after": "dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6"
+     },
+     {
+      "path": [
+       "items",
+       2436,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 60,
+      "after": "3ada92f28b4ceda38562ebf047c6ff05400d4c572352a1142eedfef67d21e662"
+     },
+     {
+      "path": [
+       "items",
+       2437,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 76,
+      "after": "a46e37632fa6ca51a13fe39a567b3c23b28c2f47d8af6be9bd63e030e214ba38"
+     },
+     {
+      "path": [
+       "items",
+       2438,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 73,
+      "after": "98a3ab7c340e8a033e7b37b6ef9428751581760af67bbab2b9e05d4964a8874a"
+     },
+     {
+      "path": [
+       "items",
+       2439,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 89,
+      "after": "ad48ff99415b2f007dc35b7eb553fd1eb35ebfa2f2f308acd9488eeb86f71fa8"
+     },
+     {
+      "path": [
+       "items",
+       2440,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 48,
+      "after": "2fca346db656187102ce806ac732e06a62df0dbb2829e511a770556d398e1a6e"
+     },
+     {
+      "path": [
+       "items",
+       2441,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 59,
+      "after": "108c995b953c8a35561103e2014cf828eb654a99e310f87fab94c2f4b7d2a04f"
+     },
+     {
+      "path": [
+       "items",
+       2442,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 47,
+      "after": "2858dcd1057d3eae7f7d5f782167e24b61153c01551450a628cee722509f6529"
+     },
+     {
+      "path": [
+       "items",
+       2457,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 45,
+      "after": "031b4af5197ec30a926f48cf40e11a7dbc470048a21e4003b7a3c07c5dab1baa"
+     },
+     {
+      "path": [
+       "items",
+       2626,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 193,
+      "after": "7559ca4a957c8c82ba04781cd66a68d6022229fca0e8e88d8e487c96ee4446d0"
+     },
+     {
+      "path": [
+       "items",
+       2627,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 66,
+      "after": "49d180ecf56132819571bf39d9b7b342522a2ac6d23c1418d3338251bfe469c8"
+     },
+     {
+      "path": [
+       "items",
+       2640,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 64,
+      "after": "108c995b953c8a35561103e2014cf828eb654a99e310f87fab94c2f4b7d2a04f"
+     },
+     {
+      "path": [
+       "items",
+       2642,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 29,
+      "after": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4"
+     },
+     {
+      "path": [
+       "items",
+       2646,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 39,
+      "after": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103"
+     },
+     {
+      "path": [
+       "items",
+       2647,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 30,
+      "after": "eb1e33e8a81b697b75855af6bfcdbcbf7cbbde9f94962ceaec1ed8af21f5a50f"
+     },
+     {
+      "path": [
+       "items",
+       2652,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 28,
+      "after": "35135aaa6cc23891b40cb3f378c53a17a1127210ce60e125ccf03efcfdaec458"
+     },
+     {
+      "path": [
+       "items",
+       2658,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 19,
+      "after": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+     },
+     {
+      "path": [
+       "items",
+       2665,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 79,
+      "after": "48449a14a4ff7d79bb7a1b6f3d488eba397c36ef25634c111b49baf362511afc"
+     },
+     {
+      "path": [
+       "items",
+       2666,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 18,
+      "after": "9400f1b21cb527d7fa3d3eabba93557a18ebe7a2ca4e471cfe5e4c5b4ca7f767"
+     },
+     {
+      "path": [
+       "items",
+       2673,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 35,
+      "after": "76a50887d8f1c2e9301755428990ad81479ee21c25b43215cf524541e0503269"
+     },
+     {
+      "path": [
+       "items",
+       2677,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 14,
+      "after": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb"
+     },
+     {
+      "path": [
+       "items",
+       2708,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 12,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "items",
+       2709,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2,
+      "after": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+     },
+     {
+      "path": [
+       "items",
+       2968,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 743,
+      "after": "86ab8cbe5869bd1f9c70924e9c04fef3bbe3bbaaf4e816efeeaf7eb6a31937d2"
+     },
+     {
+      "path": [
+       "items",
+       3187,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 223,
+      "after": "0a2d643bfd24a028cd236e76575d828424ccffbfa47392bd09d8ca9dc85e2f8d"
+     },
+     {
+      "path": [
+       "items",
+       3188,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 97,
+      "after": "0fd42b3f73c448b34940b339f87d07adf116b05c0227aad72e8f0ee90533e699"
+     },
+     {
+      "path": [
+       "items",
+       3189,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 92,
+      "after": "5ef6fdf32513aa7cd11f72beccf132b9224d33f271471fff402742887a171edf"
+     },
+     {
+      "path": [
+       "items",
+       3551,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 164,
+      "after": "73d3f1ba062585bce51f77d70a26be88c44b55d70f81b8bd7e2ded030ca4454a"
+     },
+     {
+      "path": [
+       "items",
+       3672,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 57,
+      "after": "39fa9ec190eee7b6f4dff1100d6343e10918d044c75eac8f9e9a2596173f80c9"
+     },
+     {
+      "path": [
+       "items",
+       6312,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 40,
+      "after": "3d914f9348c9cc0ff8a79716700b9fcd4d2f3e711608004eb8f138bcba7f14d9"
+     },
+     {
+      "path": [
+       "items",
+       6313,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 24,
+      "after": "b7a56873cd771f2c446d369b649430b65a756ba278ff97ec81bb6f55b2e73569"
+     },
+     {
+      "path": [
+       "items",
+       6317,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 15,
+      "after": "b17ef6d19c7a5b1ee83b907c595526dcb1eb06db8227d650d5dda0a9f4ce8cd9"
+     },
+     {
+      "path": [
+       "items",
+       6629,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 128,
+      "after": "5d389f5e2e34c6b0bad96581c22cee0be36dcf627cd73af4d4cccacd9ef40cc3"
+     },
+     {
+      "path": [
+       "items",
+       6630,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 112,
+      "after": "85daaf6f7055cd5736287faed9603d712920092c4f8fd0097ec3b650bf27530e"
+     },
+     {
+      "path": [
+       "items",
+       6632,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 108,
+      "after": "9f1f9dce319c4700ef28ec8c53bd3cc8e6abe64c68385479ab89215806a5bdd6"
+     },
+     {
+      "path": [
+       "items",
+       6648,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 50,
+      "after": "7688b6ef52555962d008fff894223582c484517cea7da49ee67800adc7fc8866"
+     },
+     {
+      "path": [
+       "items",
+       6649,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 19,
+      "after": "b7a56873cd771f2c446d369b649430b65a756ba278ff97ec81bb6f55b2e73569"
+     },
+     {
+      "path": [
+       "items",
+       6651,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 18,
+      "after": "c2356069e9d1e79ca924378153cfbbfb4d4416b1f99d41a2940bfdb66c5319db"
+     },
+     {
+      "path": [
+       "items",
+       6662,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 34,
+      "after": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103"
+     },
+     {
+      "path": [
+       "items",
+       6669,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 15,
+      "after": "6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443"
+     },
+     {
+      "path": [
+       "items",
+       6670,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 9,
+      "after": "e629fa6598d732768f7c726b4b621285f9c3b85303900aa912017db7617d8bdb"
+     },
+     {
+      "path": [
+       "items",
+       7034,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 10,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "items",
+       7042,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 7,
+      "after": "2c624232cdd221771294dfbb310aca000a0df6ac8b66b696d90ef06fdefb64a3"
+     },
+     {
+      "path": [
+       "items",
+       7047,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+     },
+     {
+      "path": [
+       "items",
+       9217,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 43,
+      "after": "02d20bbd7e394ad5999a4cebabac9619732c343a4cac99470c03e23ba2bdc2bc"
+     },
+     {
+      "path": [
+       "items",
+       9218,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 28,
+      "after": "d59eced1ded07f84c145592f65bdf854358e009c5cd705f5215bf18697fed103"
+     },
+     {
+      "path": [
+       "items",
+       9219,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 27,
+      "after": "0b918943df0962bc7a1824c0555a389347b4febdc7cf9d1254406d80ce44e3f9"
+     },
+     {
+      "path": [
+       "items",
+       9231,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 32,
+      "after": "71ee45a3c0db9a9865f7313dd3372cf60dca6479d46261f3542eb9346e4a04d6"
+     },
+     {
+      "path": [
+       "items",
+       9232,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 19,
+      "after": "eb1e33e8a81b697b75855af6bfcdbcbf7cbbde9f94962ceaec1ed8af21f5a50f"
+     },
+     {
+      "path": [
+       "items",
+       9233,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 22,
+      "after": "86e50149658661312a9e0b35558d84f6c6d3da797f552a9657fe0558ca40cdef"
+     },
+     {
+      "path": [
+       "items",
+       9234,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 19,
+      "after": "eb1e33e8a81b697b75855af6bfcdbcbf7cbbde9f94962ceaec1ed8af21f5a50f"
+     },
+     {
+      "path": [
+       "items",
+       9235,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 18,
+      "after": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4"
+     },
+     {
+      "path": [
+       "items",
+       9311,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 11,
+      "after": "535fa30d7e25dd8a49f1536779734ec8286108d115da5045d77f3b4185d8f790"
+     },
+     {
+      "path": [
+       "items",
+       9314,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2,
+      "after": "8527a891e224136950ff32ca212b45bc93f69fbb801c3b1ebedac52775f99e61"
+     },
+     {
+      "path": [
+       "items",
+       9540
+      ],
+      "kind": "object",
+      "start": 7,
+      "count": 1,
+      "before": [],
+      "after": "88fffd23e032da761fc98ca0891c9d266a63f847e32733375320b13f3ba1bf92"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11210,
+      "after": "4e7943305ece4d840c3a821e771bb51d89bedc566f6ed4bf2d4f63389a34132e"
+     },
+     {
+      "path": [
+       "chapterEdges"
+      ],
+      "kind": "array",
+      "start": 3388,
+      "count": 6,
+      "before": [],
+      "after": "dcd8fc642c2cd4647e11fb84e4daf57762f6e73cfc5ea8bc91d6cf590f39b23f"
+     },
+     {
+      "path": [
+       "collectionEdges"
+      ],
+      "kind": "array",
+      "start": 640,
+      "count": 15,
+      "before": [
+       {
+        "from": "pma",
+        "to": "ling",
+        "n": 3
+       },
+       {
+        "from": "prob",
+        "to": "ling",
+        "n": 5
+       },
+       {
+        "from": "comb",
+        "to": "ling",
+        "n": 3
+       },
+       {
+        "from": "logic",
+        "to": "ling",
+        "n": 2
+       },
+       {
+        "from": "algo",
+        "to": "ling",
+        "n": 1
+       },
+       {
+        "from": "ladr",
+        "to": "ling",
+        "n": 1
+       },
+       {
+        "from": "info",
+        "to": "ling",
+        "n": 5
+       },
+       {
+        "from": "toc",
+        "to": "ling",
+        "n": 7
+       },
+       {
+        "from": "stoch",
+        "to": "ling",
+        "n": 1
+       },
+       {
+        "from": "art",
+        "to": "ling",
+        "n": 1
+       },
+       {
+        "from": "phil",
+        "to": "ling",
+        "n": 1
+       }
+      ],
+      "after": "616664ae2ecf8f710522026ad7ba47097bb4914a80b84928baee8ac57b003ed3"
+     },
+     {
+      "path": [
+       "fieldEdges"
+      ],
+      "kind": "array",
+      "start": 67,
+      "count": 8,
+      "before": [
+       {
+        "from": "med",
+        "to": "humanities",
+        "n": 21
+       },
+       {
+        "from": "social",
+        "to": "humanities",
+        "n": 48
+       },
+       {
+        "from": "econ",
+        "to": "humanities",
+        "n": 22
+       },
+       {
+        "from": "stats",
+        "to": "humanities",
+        "n": 35
+       },
+       {
+        "from": "chem",
+        "to": "humanities",
+        "n": 11
+       },
+       {
+        "from": "physics",
+        "to": "humanities",
+        "n": 81
+       },
+       {
+        "from": "bio",
+        "to": "humanities",
+        "n": 41
+       },
+       {
+        "from": "earth",
+        "to": "humanities",
+        "n": 36
+       }
+      ],
+      "after": "48bec4ea8a3542860b258002c9c418b942d64c6225d0d420f53d951ca1f8de93"
+     }
+    ]
+   },
+   "planned.json": {
+    "before": "3421aa581acee24e56542f405ffe28812640dfb288aec4b8734db9a0a408db0b",
+    "after": "5f7cb9b2b12c0f0c297b5c4fa5f903e2137ca1191262ad4434459fda1af84015",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "cols",
+       "ling"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 0,
+      "before": [
+       [
+        "9.1",
+        9,
+        8,
+        "Language family trees",
+        [
+         "ling-8.4"
+        ],
+        1408,
+        13628
+       ],
+       [
+        "9.2",
+        9,
+        4,
+        "The wave model and dialect continua",
+        [
+         "ling-9.1"
+        ],
+        1440,
+        13639
+       ],
+       [
+        "9.3",
+        9,
+        8,
+        "Isoglosses and dialect maps",
+        [
+         "ling-9.2"
+        ],
+        1472,
+        13628
+       ],
+       [
+        "9.4",
+        9,
+        0,
+        "Lexicostatistics and the Swadesh list",
+        [
+         "ling-9.1"
+        ],
+        1440,
+        13660
+       ],
+       [
+        "9.5",
+        9,
+        0,
+        "Glottochronology",
+        [
+         "ling-9.4",
+         "pma-8.6",
+         "popgen-3.9"
+        ],
+        1472,
+        13649
+       ],
+       [
+        "9.6",
+        9,
+        5,
+        "Why glottochronology fails: rates vary",
+        [
+         "ling-9.5"
+        ],
+        1504,
+        13649
+       ],
+       [
+        "9.7",
+        9,
+        0,
+        "Bayesian phylogenetics of languages",
+        [
+         "ling-9.6",
+         "stat-10.1"
+        ],
+        1536,
+        13639
+       ],
+       [
+        "9.8",
+        9,
+        7,
+        "The Indo-European homeland: steppe or Anatolia",
+        [
+         "ling-9.7"
+        ],
+        1568,
+        13649
+       ],
+       [
+        "9.9",
+        9,
+        8,
+        "Isolates and the time depth of the comparative method",
+        [
+         "ling-9.6"
+        ],
+        1536,
+        13660
+       ],
+       [
+        "9.10",
+        9,
+        5,
+        "Pidgins and creoles",
+        [
+         "ling-9.2"
+        ],
+        1472,
+        13670
+       ],
+       [
+        "9.11",
+        9,
+        5,
+        "Language endangerment and death",
+        [],
+        1408,
+        13649
+       ],
+       [
+        "9.12",
+        9,
+        9,
+        "Lexico-statistic Dating of Prehistoric Ethnic Contacts",
+        [
+         "ling-8.4",
+         "geol-2.6"
+        ],
+        1408,
+        13670,
+        {
+         "y": 1952,
+         "a": "Swadesh",
+         "i": [
+          "ling-9.4",
+          "ling-9.5"
+         ]
+        }
+       ],
+       [
+        "9.13",
+        9,
+        9,
+        "Language-Tree Divergence Times Support the Anatolian Theory",
+        [
+         "ling-9.4",
+         "ling-9.6",
+         "ling-9.8",
+         "bioinf-6.6"
+        ],
+        1600,
+        13649,
+        {
+         "y": 2003,
+         "a": "Gray & Atkinson",
+         "i": [
+          "ling-9.7"
+         ]
+        }
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     }
+    ]
+   }
+  }
+ }
+}
