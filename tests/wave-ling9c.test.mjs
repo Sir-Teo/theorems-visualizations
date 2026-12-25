@@ -1,0 +1,55 @@
+import test from 'node:test'; import assert from 'node:assert/strict';
+import * as M from '../content/ling/ch09c.model.shared.js'; import * as D from '../content/ling/ch09c.data.shared.js'; import * as V from '../content/ling/ch09c.viz.js'; import chapter from '../content/ling/ch09-c.js';
+const near = (a, b, e, m) => assert.ok(Math.abs(a - b) <= e, `${m ?? ''} ${a} vs ${b}`), text = (n) => { const it = chapter.items.find((x) => x.num === n); return [it.statement, it.idea, it.caption, it.scope].join('\n'); };
+const table = D.WORDS.map((r) => [...r].map((c) => (c === '.' ? -1 : parseInt(c, 36)))), dated = D.NODES.filter((n) => n[2]);
+const reader = (view, W = 285) => {
+  const ctl = {}, state = {}, log = []; let draw, read, legend; const noop = () => {}, ctx = new Proxy({}, { get: (_, k) => (k === 'measureText' ? (t) => ({ width: t.length * 7 }) : noop), set: () => true }), add = (label, value, o) => (ctl[label] = { value, el: { style: {} }, set(x) { this.value = x; o?.onChange?.(x); } });
+  const stage = (o) => { const s = { el: { style: {} }, ctx, W, width: W, height: (o.height ?? 300) * 0.9, X: (x) => x, Y: (y) => y, clip: (f) => f(), setView: (x, y) => { for (const v of [...x, ...y]) assert.ok(Number.isFinite(v)); }, setTicks: noop, fn: (f) => { for (let x = 0; x <= 40; x += 5) assert.ok(Number.isFinite(f(x))); } }; return new Proxy(s, { get: (t, k) => (k in t ? t[k] : (...a) => { for (const v of a.flat(3)) if (typeof v === 'number') assert.ok(Number.isFinite(v), `${String(k)} got ${v}`); log.push([k, ...a]); }) }); };
+  view({ select: (l, opts, x, o) => add(l, x, o), slider: (l, a, b, x, o) => Object.assign(add(l, x, o), { min: a, max: b, fmt: o?.fmt }), toggle: (l, x, o) => add(l, x, o), button: (l, f) => (ctl[l] = { press: f, el: { style: {} } }), stage, geo: () => [], shareState: (k, o) => { state[k] = o; }, onCleanup: noop, invalidate: noop, color: () => '', legend: (e) => { legend = e; }, render: (f) => { draw = f; }, readout: (f) => { read = f; } });
+  const run = async (set = {}) => { for (const [k, x] of Object.entries(set)) { const c = ctl[k in ctl ? k : Object.keys(ctl).find((l) => l.startsWith(k))]; assert.ok(c, k); if (c.press) for (let i = 0; i < x; i++) c.press(); else c.set(x); } let t; for (let i = 0; i < 40000; i++) { const t0 = performance.now(); draw(); run.times.push(performance.now() - t0); t = read(); if (!t.startsWith('Computing')) break; await new Promise((f) => { setTimeout(f, 1); }); } assert.doesNotMatch(t, /undefined|NaN|Infinity|null| -\d|Computing/, t); run.longest = Math.max(run.longest, t.length); return t; }; Object.assign(run, { times: [], longest: 0, log, ctl, state, legend: () => legend }); return run;
+};
+test('data: shapes, ages and tables', () => {
+  assert.equal(D.TEN.length, 10); assert.equal(D.WORDS.length, 10); D.WORDS.forEach((w) => assert.equal(w.length, 170)); assert.equal(D.NODES.length, 65); assert.equal(D.NODES.filter((n) => n[1]).length, 33); assert.equal(dated.length, 13); D.NODES.forEach(([up], i) => assert.ok(up < i)); assert.equal(D.ANCESTORS.length, 8);
+  for (const k of ['side', 'line']) { assert.equal(D.LENGTHS[k].length, 64); assert.equal(D.ROOTS[k].length, D.SPREADS.length); }
+  near(D.LENGTHS.logL.side - D.LENGTHS.logL.line, 36, 0.5); assert.match(text('9.13'), /by 36 units/);
+});
+test('9.7: likelihood of two languages against the formula by hand', () => {
+  // two tips, one split: P(same) = 1/K · (e + (1 − e)/K), P(different) = 1/K · (1 − e)/K with e = exp(−2rt)
+  const two = [[0, 0, 0, 1], [0, 0, 1, 2]], c = new M.Chain(M.patterns(two), [], 1); const e = Math.exp(-2 * c.rate * c.root.t), K = M.K, same = Math.log((e + (1 - e) / K) / K), diff = Math.log((1 - e) / K / K), other = Math.log((e + ((1 - e) * 1) / K) / K);
+  near(c.ll, 2 * same + 2 * diff, 1e-6); near(other, same, 1e-12);
+});
+test('9.7: long runs agree with an independent sampler; no date, no age', () => {
+  const S = V.SPLITS, P = M.patterns(table), go = (cal, prior, seed = 1, n = 100000) => { const c = new M.Chain(P, cal, seed, { prior }); c.run(n); return M.summary(c.samples.slice(c.samples.length / 5 | 0)); };
+  // middle ages from a checker’s separate C++ program: 22.2–22.8, 9.1, 15.8–16.2, 11.0
+  near(go([S.rom], 'ages').mid, 22.4, 0.9); near(go([S.ger], 'ages').mid, 9.1, 0.3); near(go([S.sla], 'ages').mid, 16, 0.6); const all = go([S.rom, S.ger, S.sla], 'ages'); near(all.mid, 11, 0.4); near(all.lo, 9.2, 0.5); near(all.hi, 13.4, 0.6);
+  near(go([S.ger], 'root').mid, 8, 0.4); near(go([S.sla], 'root').mid, 12, 0.7); near(go([S.rom], 'root').mid, 16, 0.7); const free = go([], 'root', 1, 200000); near(free.mid, 20, 3); near(free.lo, 1, 1.2); near(free.hi, 39, 1.2);
+  const EG = 0b11, GERM = 0b111, GR = 0b11111; near(all.support(EG), 0.85, 0.06); assert.equal(all.support(GERM), 1); near(all.support(GR), 0.73, 0.08); let f = 1; for (let k = 17; k > 1; k -= 2) f *= k; assert.equal(f, 34459425);
+});
+test('9.7: loans', () => {
+  const b = M.borrow(table, 3, 0, 60); assert.ok(b.changed <= 60 && b.changed > 30); assert.equal(M.borrow(table, 3, 0, 0).changed, 0); let same = 0; for (let m = 0; m < 170; m++) same += b.table[0][m] === table[0][m]; assert.equal(same, 170 - b.changed); assert.ok(M.worth(Array.from({ length: 1000 }, ((r) => () => r())(M.rng(1)))) > 600); assert.ok(M.worth(Array.from({ length: 1000 }, (_, i) => i)) < 20); near(M.rhat([1, 2, 3, 4], [1, 2, 3, 4]), Math.sqrt(0.75), 1e-9);
+});
+test('9.13: dating recovers a tree built with one rate, and the shipped tables follow from the model', () => {
+  const T = [[-1, 9], [0, 6], [0, 0], [1, 0], [1, 2]], tree = T.map(([up, t], i) => ({ up, len: up < 0 ? 0 : 0.2 * (T[up][1] - t), age: i === 2 || i === 3 ? 0 : i === 4 ? 2 : null })); for (const s of [0, 0.3]) { const r = M.dateTree(tree, s); near(r.root, 9, 0.05); near(r.t[1], 6, 0.05); }
+  for (const k of ['side', 'line']) { const drop = k === 'line' ? D.ANCESTORS : []; D.SPREADS.forEach((s, i) => { near(1000 * M.dateTree(M.plantTree(D.NODES, D.LENGTHS[k], drop), s).root, D.ROOTS[k][i][0], 2); const boot = D.ROOTS[k][i].slice(1); assert.equal(boot.length, 40); boot.forEach((x, j) => assert.ok(!j || x >= boot[j - 1])); assert.ok(boot[0] < D.ROOTS[k][i][0] && boot[39] > D.ROOTS[k][i][0]); }); for (const j of [0, 4, 8]) { const q = M.plantTree(D.NODES, D.LENGTHS[k], drop, dated[j][1]), r = M.dateTree(q, 0.2); near(1000 * r.t[q.findIndex((z) => z.name === dated[j][1])], D.HIDDEN[k][3][j][0], 3); near(1000 * r.root, D.HIDDEN[k][3][j][1], 3); } }
+  const gap = D.SPREADS.map((_, i) => D.ROOTS.side[i][0] - D.ROOTS.line[i][0]); near(Math.min(...gap), 1200, 50); near(Math.max(...gap), 2300, 50); assert.match(text('9.13'), /1,200 to 2,300/);
+});
+test('9.8: lines of descent counted by hand, and Rama’s table', () => {
+  assert.equal(M.lines([60, 55, 50, 50], [1, 2, 3], 55), 1); assert.equal(M.lines([60, 55, 50, 50], [0, 2, 3], 55), 2); assert.equal(M.lines([87, 70, 70, 70], [1, 2, 3], 55), 3); Object.values(V.RAMA).flat().forEach(([m, l, h]) => assert.ok(l < m && m < h)); const d = Object.values(V.RAMA).map((r) => r[1][0] - r[2][0]); assert.ok(Math.min(...d) > 1700 && Math.max(...d) < 3100);
+});
+test('readouts of 9.7', async () => {
+  const r = reader(V.bayesViz); for (let i = 1; i <= 400; i += 7) await r({ show: 'step', proposal: i }); for (const k of ['none', 'rom', 'ger', 'sla', 'all']) for (const p of ['root', 'ages']) for (const n of [0, 5]) await r({ show: 'run', split: k, before: p, 'steps in': n });
+  assert.match(await r({ show: 'run', split: 'ger', before: 'root', 'steps in': 5 }), /The two runs agree/); assert.match(await r({ 'steps in': 0 }), /not\*\* agree/); await r({ show: 'loans', meanings: 0 }); assert.match(await r({ meanings: 10 }), /under 1%/); assert.match(await r({ meanings: 60 }), /French and Italian: 99%/); assert.ok(r.longest <= 290, String(r.longest));
+});
+test('9.7: a proposal that weighs less but is kept says so', async () => {
+  const c = new M.Chain(M.patterns(table), [V.SPLITS.ger], 3, { prior: 'root', record: true }); c.run(400); const r = reader(V.bayesViz); let less = 0; for (let i = 1; i <= 400; i++) { const a = c.trace[i - 1], b = c.trace[i], t = await r({ show: 'step', proposal: i }), down = b.ll + b.lp < a.ll + a.lp - 1e-9; if (b.kept && b.ratio >= 0) { assert.equal(/weighs less/.test(t), down, `${i} ${t}`); less += down; } else assert.doesNotMatch(t, /weighs/); } assert.ok(less >= 2);
+});
+test('9.8: every path starts in a home that is drawn, or where the last path ended', () => { for (const p of V.PROPOSALS) { const homes = [p.home, ...(p.second ? [p.second[0]] : [])].map((k) => V.HOME[k]); for (const [[x, y]] of p.paths) assert.ok(homes.some(([, a, b, w, h]) => ((x - a) / w) ** 2 + ((y - b) / h) ** 2 <= 1.05) || p.paths.some(([, [a, b]]) => Math.hypot(x - a, y - b) < 2), `${p.id} ${x},${y}`); } });
+test('9.13: how far hidden dates are missed', () => { const E = (k) => D.HIDDEN[k].map((R) => R.map((q, j) => Math.abs(q[0] - dated[j][2])).sort((a, b) => a - b)), a = E('side'), b = E('line'), mid = (e) => e.map((q) => q[6]), worst = [...a, ...b].map((q) => q[12]); near(Math.min(...mid(a)), 570, 5); near(Math.max(...mid(a)), 650, 5); near(Math.min(...mid(b)), 370, 5); near(Math.max(...mid(b)), 480, 5); near(Math.min(...worst), 1700, 50); near(Math.max(...worst), 2400, 50); assert.match(text('9.13'), /about 570 to 650 years[^]*about 370 to 480[^]*1,700 to 2,400/); });
+test('readouts of 9.8', async () => {
+  for (const w of [285, 900]) { const r = reader(V.homelandViz, w); for (const p of V.PROPOSALS) for (let t = 3500; t <= 9500; t += 500) for (const d of [true, false]) await r({ show: 'map', proposal: p.id, 'years ago': t, compare: d });
+    assert.match(await r({ show: 'wheel', 'Ringe 2009': 1, yoke: true }), /wheel none, yoke \*\*1\*\*, shaft \*\*1\*\*/); assert.match(await r({ yoke: false }), /wheel none[^]*\*\*once\*\*/); assert.match(await r({ 'Gray & Atkinson 2003': 1, yoke: true }), /wheel \*\*3\*\*/); for (const a of [35, 60, 95]) for (const b of [35, 95]) for (const c of [35, 95]) for (const q of [50, 75]) await r({ Anatolian: a, Tocharian: b, 'the others': c, 'first w': q });
+    for (const s of Object.keys(V.RAMA)) for (const k of ['0', '1', '2']) await r({ show: 'years', 'word data': s, assumption: k }); assert.ok(r.longest <= 300, String(r.longest)); }
+});
+test('readouts of 9.13', async () => {
+  for (const w of [285, 900]) { const r = reader(V.paperViz, w); for (const k of ['side', 'line']) for (let i = 0; i < 7; i++) { await r({ show: 'date', eight: k, 'the rate': i }); for (let j = 0; j < 13; j++) await r({ show: 'hide', hidden: j }); } for (const f of ['2003', 'dyen', 'ringe']) { const list = f === '2003' ? V.TESTS03 : V.TESTS05[f], c = f === '2003' ? 'test of 2003' : 'test of 2005'; assert.equal(r.ctl[c].max, list.length); for (let i = 1; i <= list.length; i++) assert.ok((await r({ show: 'tests', 'tests of': f, [c]: i })).startsWith(`**Test ${i}:`)); } assert.ok(r.longest <= 290, String(r.longest)); const t = r.times.sort((a, b) => a - b); assert.ok(t[Math.floor(0.9 * t.length)] < 60, `${t.at(-1)} ms`); }
+});
