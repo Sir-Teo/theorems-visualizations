@@ -1,0 +1,1292 @@
+{
+ "sourceCommit": "fb06e418c31da694894c9bb67221cd43341c4c93",
+ "addedIds": [
+  "lit-1.1",
+  "lit-1.2",
+  "lit-1.3",
+  "lit-1.4",
+  "lit-1.5",
+  "lit-1.6",
+  "lit-1.7",
+  "lit-1.8",
+  "lit-1.9",
+  "lit-1.10",
+  "lit-1.11",
+  "lit-1.12",
+  "lit-1.13"
+ ],
+ "bindings": {
+  "static-pages/accepted.json": {
+   "before": "97740af5197c8660c049b08be5af137a85debd3961e2c66c84ee44309095b648",
+   "after": "32fe13984cce2cf0bfc8b082eb8bc57b69723acabed7b5b715a3d6b4be242176",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "016159401a3a68861e2cf87d3c81c2a38370227d",
+     "after": "1c08a1ddd4b89e8aa6753136ccbc83b17ef9e2305b1149e823eb8ad6e4014f75"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "add6a122ac208b88ac326ae2cfd6c16b433f42859442da22cf511e56f18eef3c",
+     "after": "a1b29021fb2944c73ddfdcb6be2a1292b8a52fb11574d6d27f7d2898e529e9df"
+    },
+    {
+     "path": [
+      "ids"
+     ],
+     "kind": "array",
+     "start": 4274,
+     "count": 13,
+     "before": [],
+     "after": "6b8d897ef99e62c36dc93b014492133c03ac7f73ba1914a5680e62de5579fbdb"
+    },
+    {
+     "path": [
+      "dataDigest"
+     ],
+     "kind": "value",
+     "before": "fead73bdeb25879376b25260eead44b567781a0b05f3cd79ad73dd59c5527fd1",
+     "after": "82faf39e71b94e90fd6167afad0ebefbf920e02ecca99127b7a2780606cd0a25"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "basis"
+     ],
+     "kind": "value",
+     "before": "Source-backed author verification of org-1; no additional independent review claimed",
+     "after": "bcddaf0dd5d819f9db272ab3506c6a2ea4511b33162a498b6d6211e3b2a12816"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/integration/wave-org1-content.json",
+     "after": "45b3420f492e0d67ef9e308e9894a8de5f50052ba715b0401a1681a74af13196"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidenceSha256"
+     ],
+     "kind": "value",
+     "before": "00c723644ba0a3ecfc4423a28191bc07ae87b7246a740827548308c3a7cd9fde",
+     "after": "4f068ce0d0f5a4f28dd281254db864970890b06703f7f3d2fc4ac929f9905fca"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "verificationPath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-org1.md",
+     "after": "80d78d63656c91ac8342561236864490e442eaedd98304d4f44b17cc17ce3d5c"
+    }
+   ]
+  },
+  "docs/journeys/targets.json": {
+   "before": "e956a33c19fe75fdc45683263659db2dc3e27f9ef58da58b4b70f2006b083382",
+   "after": "5549074a1288494b60fdb87e1d1742388f728a652f8bfe4e492b2099d21e875f",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "016159401a3a68861e2cf87d3c81c2a38370227d",
+     "after": "1c08a1ddd4b89e8aa6753136ccbc83b17ef9e2305b1149e823eb8ad6e4014f75"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "add6a122ac208b88ac326ae2cfd6c16b433f42859442da22cf511e56f18eef3c",
+     "after": "a1b29021fb2944c73ddfdcb6be2a1292b8a52fb11574d6d27f7d2898e529e9df"
+    }
+   ]
+  },
+  "docs/journeys/plans.json": {
+   "before": "26fccae1d23114e585ffbe773eebf40d66baf348f40fe456d460ad467fd2b94d",
+   "after": "91788ca62b49e794596355e7193c31b94f82a1c9ac7a0d813315070b82678a8f",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "authorVerification",
+      "contentDigest"
+     ],
+     "kind": "value",
+     "before": "bd8261771a59c6aef6c1626e66aaa08ff3c3bdd20dfc6ab9d9297b3768db199d",
+     "after": "b86bded56c8597820cb9a515c0ec86d24c75d8f83d957c1b9c3ee96a3d6de145"
+    },
+    {
+     "path": [
+      "authorVerification",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-org1.md",
+     "after": "80d78d63656c91ac8342561236864490e442eaedd98304d4f44b17cc17ce3d5c"
+    }
+   ]
+  },
+  "curriculum/introductory.json": {
+   "before": "678ca9e5490680e5f3983727796600e5c9686b613481a124d6168d7bcb5437e8",
+   "after": "b368c56cbae57d4b32ae8365cc629fbb1f396252ba736a0d01dbf61e6deff6c4",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "add6a122ac208b88ac326ae2cfd6c16b433f42859442da22cf511e56f18eef3c",
+     "after": "a1b29021fb2944c73ddfdcb6be2a1292b8a52fb11574d6d27f7d2898e529e9df"
+    }
+   ]
+  },
+  "program/deeper-routes.json": {
+   "before": "be3e42bf07f180109fdbcee878daa59d1270cf2966ab4450211b448f9fba4a3f",
+   "after": "01de9979f74b5b479e00a09e0017c15854a2b0ce1af799ac806042779da63b18",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "add6a122ac208b88ac326ae2cfd6c16b433f42859442da22cf511e56f18eef3c",
+     "after": "a1b29021fb2944c73ddfdcb6be2a1292b8a52fb11574d6d27f7d2898e529e9df"
+    },
+    {
+     "path": [
+      "introductorySha256"
+     ],
+     "kind": "value",
+     "before": "678ca9e5490680e5f3983727796600e5c9686b613481a124d6168d7bcb5437e8",
+     "after": "99a9828d704b7b611c754e57f9e9aa4ef1c9163904ae08a8e98bdb6b99a893b0"
+    }
+   ]
+  }
+ },
+ "data": {
+  "before": "fead73bdeb25879376b25260eead44b567781a0b05f3cd79ad73dd59c5527fd1",
+  "after": "2966a138ba6912063f040cd173e2be3de7f09a115bd58443280f524437682c7c",
+  "files": {
+   "col/lit.json": {
+    "before": "5d7436b5b0e02392d5b97ea1dc52e4f25d25934e4fed144484752829d1cd9a58",
+    "after": "04fda35242963edf3a3bfe7509cb8bd7a5a3af00f9720848ddec8a98bf5a5599",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "lit-1.1"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Blake’s notebook has “dirty street”; his printed “London” (1794) has “charter’d street”. Swap words in and out of the poem, mark which other lines each choice strengthens or weakens, and defend the version you keep."
+       ]
+      ],
+      "after": "26533efa9d42cce302fe79ebca99447b4cf50c9d95c25487f322e3976d212b5c"
+     },
+     {
+      "path": [
+       "lit-1.1"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "7d465e5a302f568adbda136946298c0804dfa17687a8f63d91275750f59ab9e5"
+     },
+     {
+      "path": [
+       "lit-1.1",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 3,
+      "before": [
+       "Fry lect. 6"
+      ],
+      "after": "e3bb6af00c46571425e8fa3b050a089502b57f2a717b4cc2a82b3848e1b82fd0"
+     },
+     {
+      "path": [
+       "lit-1.2"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Sort statements about Browning’s “My Last Duchess” (1842) into three boxes: what the Duke says, what he lets slip, what the poet shows us behind his back. Every card must be pinned to a line."
+       ]
+      ],
+      "after": "a514ddacf1f68e0474365d90110f8e9fce05aaf463706e78bd19754f39d93e0e"
+     },
+     {
+      "path": [
+       "lit-1.2"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "dc2947a780bceafab436d1709f550ee32d9f648aa664359084d38db31ccb4fdc"
+     },
+     {
+      "path": [
+       "lit-1.2",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 7,
+      "before": [
+       "PEPP: Persona",
+       "LHN: Narrator"
+      ],
+      "after": "ad757b6884586cf18a4cf4f709b6026a77c96563180411dac443a1971af41d42"
+     },
+     {
+      "path": [
+       "lit-1.3"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "In Tolstoy’s “Kholstomer” a horse describes owning property. Replace the horse’s long descriptions with ordinary nouns one at a time, and compare your reading time and what you notice with and without them."
+       ]
+      ],
+      "after": "8a31a39e5202ddb31fa8ccfda12941638d817b0ed6526323e922abfa23e049b3"
+     },
+     {
+      "path": [
+       "lit-1.3"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "5afdb018e00abe43de165eff9db3e5d612875430720bae237fb511255a4a0e48"
+     },
+     {
+      "path": [
+       "lit-1.3",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Fry lect. 7"
+      ],
+      "after": "87ff1359e6e83163cdf5ab42d8a7f48ff2d5af99ce5e7a76833af555b2272266"
+     },
+     {
+      "path": [
+       "lit-1.4"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Read Swift’s “A Modest Proposal” (1729) sentence by sentence and set a trust slider as you go. Then delete the strongest clues and find out how few must remain before the pamphlet reads as sincere."
+       ]
+      ],
+      "after": "94c0ff4ad65f9a2866344ab35bb96ca66a7dfcd60f2f5b18e7f15a2d1a428230"
+     },
+     {
+      "path": [
+       "lit-1.4"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "cc3086675e37275c8027ac4bd9fe932fc4dbc3a969e4fe30ea2f983349a635fd"
+     },
+     {
+      "path": [
+       "lit-1.4",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "PEPP: Irony"
+      ],
+      "after": "cd7f098d9aedbf183bf178ac75d37c66fe576f2119a7aa9aa03f9be42e2880a0"
+     },
+     {
+      "path": [
+       "lit-1.5"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Match lines of Eliot’s “The Waste Land” (1922) to passages in Dante, the Upanishads and Shakespeare, using his notes only as hints (single lines only: the poem is still protected in Europe). Hide a source and rate what the line loses for a reader who misses it."
+       ]
+      ],
+      "after": "07e63f76b3f068e454ddb5c3c1607c74a81e9663c1b7bde1dfaa938b034690a6"
+     },
+     {
+      "path": [
+       "lit-1.5"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "e662abf8ea098d6d771c46523a14926a9b390a7516a3ec9200b93abd7bd62df7"
+     },
+     {
+      "path": [
+       "lit-1.5",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "PEPP: Allusion"
+      ],
+      "after": "a464ab6d0163a42702fdf749abc61bd883c7fa7105191d4277a9cf63a9e8d149"
+     },
+     {
+      "path": [
+       "lit-1.6"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Start with a poem alone and commit to a reading. Then uncover a draft, a letter and a late interview one by one. Decide each time whether the new evidence should move you, and see which general rule your choices imply."
+       ]
+      ],
+      "after": "069f5a6fb6cdd62cd308d017edc5319882ffb5187df226a902206202ad52e0e3"
+     },
+     {
+      "path": [
+       "lit-1.6"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "58483a772e79da06fb3159fe4a3d8a5026e833e76fe348fd4e4d39fe3fde0625"
+     },
+     {
+      "path": [
+       "lit-1.6",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Fry lect. 5"
+      ],
+      "after": "8f700490830ba5dc3cf0cf6bd353c200b116cd6e3bed6ef3bb8f1495f916aeec"
+     },
+     {
+      "path": [
+       "lit-1.7"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Put four questions to a scene of “The Tempest”: how is it made, who owns the island, who is a woman here, who works? Each question highlights different lines. Find a line that all four need and one that none explains."
+       ]
+      ],
+      "after": "05f4ea01b31115cc35cb01f531171f1d38266e0c98cd4d71876dab22c7870fb2"
+     },
+     {
+      "path": [
+       "lit-1.7"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "cc48513e8ebc2635fd641c74f2117337e26dbd1b4383bbb04d3ddfd867030351"
+     },
+     {
+      "path": [
+       "lit-1.7",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Fry lect. 18–23"
+      ],
+      "after": "651ff6f6b9944010c56c021d48c722a3f4a004e4bbc238890644ba2ff23a19a9"
+     },
+     {
+      "path": [
+       "lit-1.8"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "In the 1920s I. A. Richards gave Cambridge students poems with no author or date. Judge public-domain poems the same way, compute your agreement with an invented class, then reveal the names and watch the scores shift."
+       ]
+      ],
+      "after": "7874cf925000bbd5609d7862e0cebc8b1b2c32b99b830cf849bafb4b91ab623a"
+     },
+     {
+      "path": [
+       "lit-1.8"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "095fb2e07123a561f0ec00ba6103baa9e7f5c0dec495dd7b8a76fe4c0341cb98"
+     },
+     {
+      "path": [
+       "lit-1.8",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 3,
+      "before": [
+       "Fry lect. 6"
+      ],
+      "after": "51d02ebd5f137cbf5d1d61c93792cd95d1fec3b3af365d0d787ddab073152155"
+     },
+     {
+      "path": [
+       "lit-1.9"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Place the 2013 Science experiments by Kidd and Castano beside the large replications of 2016 and 2018. Set sample size and true effect, simulate many studies, and find how often a tiny effect looks like a discovery."
+       ]
+      ],
+      "after": "23c8cfeb73ffb9c6436182c1d55a82aaa4557c8ebd87673a1c326fc07f87e6ad"
+     },
+     {
+      "path": [
+       "lit-1.9"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "628c03342bdae811b56f47b8cccc6f162497a66b6fc093a5846a135b765f28c6"
+     },
+     {
+      "path": [
+       "lit-1.9",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 0,
+      "before": [
+       "LHN: Narrative Empathy"
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "lit-1.9",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 1,
+      "count": 7,
+      "before": [
+       "Panero et al. 2016, doi:10.1037/pspa0000064"
+      ],
+      "after": "cda0b54366b3a33f6875eef3fd1b33fd87415e084bf66d5b533dbeecb1dc3035"
+     },
+     {
+      "path": [
+       "lit-1.10"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Read an out-of-copyright story by Chekhov or Kate Chopin with stops. At each stop write what you assume about a face, a motive or a missing hour, and tag it as stated, implied or invented by you. The next page keeps or breaks each guess."
+       ]
+      ],
+      "after": "8a851bf2ef9a4fd36b8a77a1dc0eaa03a01de32e2607c27a7c27c80b370e84e8"
+     },
+     {
+      "path": [
+       "lit-1.10"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "5fe3bbc584282d85277d3850d0bf7198a3889386ba661c0df216dbd2194fc836"
+     },
+     {
+      "path": [
+       "lit-1.10",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 2,
+      "count": 4,
+      "before": [],
+      "after": "b70702cce02b557424d1af807fd4f093dbc62640dbaf1f7dd59fcbb7d1a14120"
+     },
+     {
+      "path": [
+       "lit-1.11"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 5,
+      "before": [
+       [
+        "pic",
+        "Test Shklovsky’s claim on his own kind of example: classify passages from Tolstoy as habitual or estranged, find what each one refuses to name, and write an estranged account of an object on your desk for others to guess."
+       ]
+      ],
+      "after": "0277f486b6ed9135d40a4e139994a2213eb03b4d63602e63686b254d435f9c8f"
+     },
+     {
+      "path": [
+       "lit-1.12"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 5,
+      "before": [
+       [
+        "pic",
+        "Sort twelve pieces of evidence about one poem into the authors’ groups: public and internal, private and external, and the awkward middle. Move a word’s old meaning or a biographical fact between groups and see which arguments fall."
+       ]
+      ],
+      "after": "c0f03a54f3592dee5b94a6bb99b6344771fe287ce05060f1ddd7143a22cc524c"
+     },
+     {
+      "path": [
+       "lit-1.13"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 5,
+      "before": [
+       [
+        "pic",
+        "Count who gets speech, a name and an inner life in Conrad’s “Heart of Darkness” (1899). Set your table against Achebe’s charge and against the reply that Marlow, not Conrad, is speaking; mark which lines each side needs."
+       ]
+      ],
+      "after": "ce81815c42fb1d53946f6ec1e23cbcbec19f5de4e02240b3d032d380a23ca9ee"
+     },
+     {
+      "path": [
+       "_ch",
+       "1"
+      ],
+      "kind": "value",
+      "before": "Close reading starts with a small question: what would change if this word were different? This chapter gives the basic tools: who speaks, what is odd, what is left unsaid, what is borrowed. It then turns to the reader. Do we need the author’s intention, do two readers agree, and does fiction change us?",
+      "after": "0d40d7983b22ea4d6fa8f325670cca9454a8437fd1fb87c59b24034f69768a22"
+     }
+    ]
+   },
+   "home.json": {
+    "before": "9c087d289eec986af196ddce534aec5c1cdac7d21b9ad5e87312c058cc81b0c3",
+    "after": "c736c009b97e087f6ffd5ff1a786434239c727f8f8b8393563c686330a96e1dc",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       134,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "collections",
+       134,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "collections",
+       134,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 139,
+      "after": "65a699905c02619370bcf9207f5a477c3d67130ca71ec6f750e07fe8d510b084"
+     },
+     {
+      "path": [
+       "collections",
+       134,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "586562cfbd007a5f046425043ed719a2a1d3724092ae0142149ad91d79815e89"
+     },
+     {
+      "path": [
+       "collections",
+       134,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        13
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       134,
+       "chapters",
+       0,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "collections",
+       134,
+       "chapters",
+       0,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11044,
+      "after": "5fa545cedfe5c2e9d2b8e71c825351c71e005dcdf470526bf8e06533b91c0010"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 630,
+      "count": 3,
+      "before": [],
+      "after": "98ff14dac51ac3f3e4055758c7a90906ff389408f553fb57843d7a0b6b3ebbe6"
+     },
+     {
+      "path": [
+       "planned"
+      ],
+      "kind": "array",
+      "start": 1280,
+      "count": 0,
+      "before": [
+       {
+        "id": "lit-1.11",
+        "col": "lit",
+        "c": 1,
+        "num": "1.11",
+        "kind": "Paper",
+        "name": "Art as Device (Искусство как прием)",
+        "deps": [],
+        "planned": true,
+        "yr": 1917,
+        "au": "Shklovsky",
+        "intro": [
+         "lit-1.3"
+        ]
+       },
+       {
+        "id": "lit-1.12",
+        "col": "lit",
+        "c": 1,
+        "num": "1.12",
+        "kind": "Paper",
+        "name": "The Intentional Fallacy",
+        "deps": [],
+        "planned": true,
+        "yr": 1946,
+        "au": "Jr. & Beardsley",
+        "intro": [
+         "lit-1.6"
+        ]
+       },
+       {
+        "id": "lit-1.13",
+        "col": "lit",
+        "c": 1,
+        "num": "1.13",
+        "kind": "Paper",
+        "name": "An Image of Africa",
+        "deps": [
+         "lit-1.2",
+         "lit-1.7"
+        ],
+        "planned": true,
+        "yr": 1977,
+        "au": "Achebe"
+       }
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "home",
+       "itemCount"
+      ],
+      "kind": "value",
+      "before": 9718,
+      "after": "a0359ec589252c3135979156ce6ba72924047e6676110867a5be09917caee9c9"
+     },
+     {
+      "path": [
+       "home",
+       "vizCount"
+      ],
+      "kind": "value",
+      "before": 9655,
+      "after": "090ba46d55cecf4d7a637ea6082232811bd7b49a532b94e0d67be030e16404e7"
+     },
+     {
+      "path": [
+       "home",
+       "edgeCount"
+      ],
+      "kind": "value",
+      "before": 18013,
+      "after": "b2a86b80a5c45b9984072faf901f8f575e7c2884dc2188e770a0dfbb1677011c"
+     }
+    ]
+   },
+   "index.json": {
+    "before": "9cb3f3c24fd10c5081c2c5fdbc2400a6a3c3f14152b249b49888065cf2c1e106",
+    "after": "89bda86443afd32f9cfeadbab8b942afdf45ad3f8ca8647b8844b405578e46f5",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       134,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "collections",
+       134,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "collections",
+       134,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 139,
+      "after": "65a699905c02619370bcf9207f5a477c3d67130ca71ec6f750e07fe8d510b084"
+     },
+     {
+      "path": [
+       "collections",
+       134,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "586562cfbd007a5f046425043ed719a2a1d3724092ae0142149ad91d79815e89"
+     },
+     {
+      "path": [
+       "collections",
+       134,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        13
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       134,
+       "chapters",
+       0,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "collections",
+       134,
+       "chapters",
+       0,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 9718,
+      "count": 13,
+      "before": [],
+      "after": "7b94d1cf00b5092116ab60f48a2e3b09e4a4bfdca9174f879c71999e753fd355"
+     },
+     {
+      "path": [
+       "items",
+       372,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2607,
+      "after": "32ea6aa8091a36e8779df25bed19f857a402b1f3862c8c07212928f0f2ea886d"
+     },
+     {
+      "path": [
+       "items",
+       373,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2589,
+      "after": "69d9200c309f5f97567dc02e0898b21d18cd294ee8bd4d597edf3fdc015c83d2"
+     },
+     {
+      "path": [
+       "items",
+       386,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2572,
+      "after": "cfc9f9d59644d2c787369fdfb49611937045a6f7bf843cac2d991cdcda24e651"
+     },
+     {
+      "path": [
+       "items",
+       2198,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2251,
+      "after": "311a0ae57be934ee398b0f2848742f7739c5567d41f1ee1f08f24f4d65e371e6"
+     },
+     {
+      "path": [
+       "items",
+       2199,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2230,
+      "after": "b847856411aef26fd25bb2569b95a3538080ba0aaa4e9b35c53e3e70d31b0638"
+     },
+     {
+      "path": [
+       "items",
+       2207,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2221,
+      "after": "edee29f882543b956620b26d0ee0e7e950399b1c4222f5de05e06425b4c995e9"
+     },
+     {
+      "path": [
+       "items",
+       2208,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 940,
+      "after": "dae40fcfed8e9ce405c3e0e207ba4781acb0a6a55a527f591b6b2b442f8cbbc5"
+     },
+     {
+      "path": [
+       "items",
+       3531,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 253,
+      "after": "9512d95d00d61bdec03d2b99d6ecc455ee5644ae52d10e7c4a61c93062dc97a3"
+     },
+     {
+      "path": [
+       "items",
+       3609,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 70,
+      "after": "7f2253d7e228b22a08bda1f09c516f6fead81df6536eb02fa991a34bb38d9be8"
+     },
+     {
+      "path": [
+       "items",
+       3610,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 69,
+      "after": "ff5a1ae012afa5d4c889c50ad427aaf545d31a4fac04ffc1c4d03d403ba4250a"
+     },
+     {
+      "path": [
+       "items",
+       3630,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 16,
+      "after": "4523540f1504cd17100c4835e85b7eefd49911580f8efff0599a8f283be6b9e3"
+     },
+     {
+      "path": [
+       "items",
+       3642,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1,
+      "after": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+     },
+     {
+      "path": [
+       "items",
+       7331,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 1,
+      "after": "d4735e3a265e16eee03f59718b9b5d03019c07d8b6c51f90da3a666eec13ab35"
+     },
+     {
+      "path": [
+       "items",
+       9417,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2,
+      "after": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11044,
+      "after": "5fa545cedfe5c2e9d2b8e71c825351c71e005dcdf470526bf8e06533b91c0010"
+     },
+     {
+      "path": [
+       "chapterEdges"
+      ],
+      "kind": "array",
+      "start": 3548,
+      "count": 3,
+      "before": [],
+      "after": "e3c1600b8d416d44b28edff8ea00c4934e47c0ea44a56b9a326a30a0b862102b"
+     },
+     {
+      "path": [
+       "collectionEdges"
+      ],
+      "kind": "array",
+      "start": 723,
+      "count": 3,
+      "before": [],
+      "after": "48715a3074424e2129a5fcc33a7ae9b989526f90ec526d70fd63af03b9ed1bef"
+     }
+    ]
+   },
+   "planned.json": {
+    "before": "3dbf37061f406c82650b4b7ccbfe71198966df3d15e60964b0c2f9281a5ff318",
+    "after": "5f1d626ee1148bb9131891ad9fedbd56e59cd61058334876251fc9b585a189f6",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "cols",
+       "lit"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 0,
+      "before": [
+       [
+        "1.1",
+        1,
+        0,
+        "Change one word and see what breaks",
+        [],
+        2024,
+        13976
+       ],
+       [
+        "1.2",
+        1,
+        8,
+        "The speaker is not the author",
+        [
+         "lit-1.1"
+        ],
+        2056,
+        13965
+       ],
+       [
+        "1.3",
+        1,
+        8,
+        "Making strange: art slows the eye",
+        [
+         "lit-1.1"
+        ],
+        2056,
+        13944
+       ],
+       [
+        "1.4",
+        1,
+        8,
+        "Irony: when do you stop believing the voice?",
+        [
+         "lit-1.2",
+         "ling-6.7"
+        ],
+        2088,
+        13965
+       ],
+       [
+        "1.5",
+        1,
+        8,
+        "Allusion: a line that opens another text",
+        [
+         "lit-1.1"
+        ],
+        2056,
+        13986
+       ],
+       [
+        "1.6",
+        1,
+        7,
+        "Does the author’s intention decide? (contested)",
+        [
+         "lit-1.2"
+        ],
+        2088,
+        13986
+       ],
+       [
+        "1.7",
+        1,
+        0,
+        "One text, four questions",
+        [
+         "lit-1.2"
+        ],
+        2088,
+        14007
+       ],
+       [
+        "1.8",
+        1,
+        0,
+        "Poems without names: do readers agree?",
+        [
+         "lit-1.1",
+         "epi-2.9"
+        ],
+        2056,
+        14007
+       ],
+       [
+        "1.9",
+        1,
+        7,
+        "Does fiction train empathy? (contested)",
+        [
+         "psych-12.11",
+         "stat-7.13"
+        ],
+        2024,
+        13955
+       ],
+       [
+        "1.10",
+        1,
+        8,
+        "The reader fills the gaps",
+        [
+         "lit-1.1"
+        ],
+        2056,
+        14028
+       ],
+       [
+        "1.11",
+        1,
+        9,
+        "Art as Device (Искусство как прием)",
+        [],
+        2024,
+        13997,
+        {
+         "y": 1917,
+         "a": "Shklovsky",
+         "i": [
+          "lit-1.3"
+         ]
+        }
+       ],
+       [
+        "1.12",
+        1,
+        9,
+        "The Intentional Fallacy",
+        [],
+        2024,
+        14018,
+        {
+         "y": 1946,
+         "a": "Jr. & Beardsley",
+         "i": [
+          "lit-1.6"
+         ]
+        }
+       ],
+       [
+        "1.13",
+        1,
+        9,
+        "An Image of Africa",
+        [
+         "lit-1.2",
+         "lit-1.7"
+        ],
+        2120,
+        13986,
+        {
+         "y": 1977,
+         "a": "Achebe"
+        }
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     }
+    ]
+   }
+  }
+ }
+}
