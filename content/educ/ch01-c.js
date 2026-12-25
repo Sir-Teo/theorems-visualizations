@@ -1,0 +1,92 @@
+// Education and Learning, chapter 1, part c: 1.9 to 1.11. Views in ch01c.viz.js, models in ch01c.model.shared.js, texts in ch01c.data.shared.js.
+import { joiningViz, apprenticeViz, deweyViz } from './ch01c.viz.js';
+
+const PG = (n) => `https://www.gutenberg.org/ebooks/${n}`;
+
+export default {
+  collection: 'educ', chapter: 1,
+  items: [
+    {
+      num: '1.9', kind: 'Phenomenon', name: 'Learning by joining in',
+      deps: ['educ-1.1'], see: ['educ-1.10', 'educ-1.11'], tags: ['observation', 'teaching', 'cross-cultural comparison'], credit: 'Barbara Rogoff, Ruth Paradise, Rebeca Mejía Arauz, Maricela Correa-Chávez & Cathy Angelillo, 2003 (“intent participation”)',
+      refs: ['CHLS ch. 7 (syllabus guide; not read for this page)', 'HPL II ch. 2 (syllabus guide; not read for this page)', 'Rogoff and others 2003 and López and others 2010 (read: abstracts)', 'Lew-Levy and others 2020 (read: abstract, method and results in part)', 'Boyette & Hewlett 2017 (read: sections 1–3 in part)', 'Lancy 2010; Garfield and others 2016 (not read; known from Boyette & Hewlett)', 'Hewlett & Roulette 2016 (not read; the wide definition is theirs, known from Boyette & Hewlett and from Lew-Levy and others)', 'The six memoirs named under “scope” (read: extracts)'],
+      links: { 'Rogoff and others 2003, abstract': 'https://pubmed.ncbi.nlm.nih.gov/12499516/', 'López and others 2010, abstract': 'https://pubmed.ncbi.nlm.nih.gov/20438173/', 'Lew-Levy and others 2020': 'https://www.eva.mpg.de/fileadmin/content_files/ecology/pdfs/Lew-Levy_et_al._2020-child-child_teaching.pdf', 'Boyette & Hewlett 2017': 'https://anthro.vancouver.wsu.edu/documents/142/BoyetteHewlett_teaching_in_HG_tYq6NC7.pdf', 'Eastman, Indian Boyhood': PG(337), 'Zitkala-Ša, American Indian Stories': PG(10376), 'Waheenee: An Indian Girl’s Story': PG(67133), 'Garland, A Son of the Middle Border': PG(28791), 'Sugimoto, A Daughter of the Samurai': PG(70766), 'Tagore, My Reminiscences': PG(22217) },
+      statement: String.raw`Children learn a great deal by watching and “listening in” while they take part in what others are doing. Rogoff and others call this **intent participation**. They find it especially valued where children are present in the community’s adult work, and they find it elsewhere too, for example when small children learn to speak in the family. They contrast it with lessons set apart from that work.
+
+Whether joining in happens **without teaching** depends on the definition of teaching:
+
+- **narrow:** set lessons, led by an adult;
+- **wide:** somebody changes what they do so that another person learns.
+
+Under the first, one large survey of reports from many societies found teaching rare. Under the second, observers found it often among children of two hunting and gathering peoples: 11% to 14% of the observed time, for subsistence skills alone. Whether anything was *learned* is a further question (1.1).`,
+      idea: String.raw`**Why joining in can work.** The learner sees the whole task and what it is for, picks the moment to try, and gets the result of the work as an answer. Nobody needs to stop the work to explain.
+**Why it is not enough for everything.** Some steps cannot be seen: why a design is changed, or how a reader finds the point of a text. That is the subject of 1.10.
+**Why counts help.** Researchers followed 35 Hadza children in Tanzania and 38 BaYaka children in the Republic of Congo, aged 3 to 18, and once a minute watched for 30 seconds and then noted what they had seen. They counted only subsistence skills: getting and preparing food, and using plants for houses, household things and crafts. With the wide definition, teaching or being taught such skills filled 14% and 11% of the observed time. Only about a quarter of this teaching was between an adult and a child. Most was from child to child. Whoever looks only for grown-up teachers misses it.
+**Is it a habit of attention?** In a study in the United States, 22 children of Mexican heritage from families with probable Indigenous practices and little schooling attended longer to a lesson meant for another child, and learned more from it, than 16 children of Mexican heritage from highly schooled families. The groups are small and differ in several ways at once, so no single cause can be named.`,
+      caption: String.raw`**Code the scenes:** passage 1 is coded as an example. Press “next passage” and tick what the next one says. Go through all passages of a scene and watch its row in the profile fill. Then compare with our codes. Look for a way of learning that occurs both in a lesson and outside one: passage 14 is a pupil listening in, at school. **What counts as teaching?** Start with the wide rule, then press the narrow one, and watch the count change while the scenes stay the same. Then build a rule that catches the eight lesson passages and nothing else. “From a book” alone fails because of passage 13. “Done so that this child learns” loses passage 14, a lesson meant for others. **Counts from life:** set both guesses first, then show the counts, and change the people.`,
+      scope: String.raw`**The scenes are not data on peoples.** We chose seven short scenes from six memoirs because they show different things. They were written by adults decades later, for American or, in Tagore’s case, Bengali readers; Waheenee’s story was told to G. L. Wilson and put into English. What a passage leaves out may still have happened. Cutting out short passages also cuts context. Dates are approximate. Passages 1 to 6 do not name a place; we took it from other chapters of the two books and added today’s names.
+**The planned question** was what a school does that the others do not. We found no clean answer. Questions, correction and set hours occur outside school, and listening in occurs inside. In our codes three ways occur only outside the lessons: “joins real work” (4 passages), “tells” (2) and “shows” (1). Teachers in schools of course tell and show; our eight lesson passages just do not mention it. That is a fact about 21 passages picked by us. We found no open scene of weaving with a learner, so there is beadwork instead.
+**The dispute.** David Lancy surveyed about 1,500 reports and found teaching rare. Adam Boyette and Barry Hewlett answer that this follows from a definition taken from Western schools. They cite a count by Garfield and others: 58% of 146 passages about learning among hunter-gatherers describe teaching, and 22% observation and imitation. Passages in books are not shares of life. We know Lancy only through these critics. Our “narrow” rule is a rough copy of their description.
+**The counts** are for subsistence skills (food, shelter, tools), in two peoples who both live partly from hunting and gathering. They cannot stand for all such peoples, nor for other things children learn, such as stories or manners. No study named here shows that joining in teaches more, or less, than lessons do.
+**Not types of learner.** These are practices of communities at a time and place. Nobody is born a “joining-in learner”.
+The memoirs are in the public domain in the USA; elsewhere this may differ.`,
+      viz: joiningViz,
+    },
+    {
+      num: '1.10', kind: 'Concept', name: 'Cognitive apprenticeship: making thinking visible',
+      deps: ['educ-1.9'], see: ['educ-1.9'], tags: ['modelling', 'scaffolding', 'writing'], credit: 'Allan Collins, John Seely Brown & Susan Newman, 1987; Collins, Brown & Ann Holum, 1991',
+      refs: ['CHLS ch. 8 (syllabus guide; not read for this page)', 'Collins, Brown & Newman 1987 (read: the parts on tailors, reading and sequence)', 'Collins, Brown & Holum 1991 (read: large parts)', 'Rosenshine & Meister 1993 (read: results in part)', 'Minshew, Olsen & McLaughlin 2021 (read: abstract and selection of studies)', 'Lave on tailors; Palincsar & Brown 1984 (not read; known from these reports)'],
+      links: { 'Collins, Brown & Newman 1987': 'https://files.eric.ed.gov/fulltext/ED284181.pdf', 'Collins, Brown & Holum 1991': 'https://www.isls-naples.psy.uni-muenchen.de/intro/all-webinars/collins/cognitive-apprenticeship.pdf', 'Rosenshine & Meister 1993': 'https://files.eric.ed.gov/fulltext/ED356456.pdf', 'Minshew and others 2021': 'https://files.eric.ed.gov/fulltext/EJ1324009.pdf' },
+      statement: String.raw`A tailor’s apprentice can watch a seam being sewn. A pupil cannot watch a good writer decide what to leave out. **Cognitive apprenticeship** is a plan for teaching such skills: bring the thinking to the surface, let pupils do the whole task with help, and then withdraw the help.
+
+Its authors name six methods. *Modelling, coaching* and *scaffolding* build the skill. *Articulation* and *reflection* make pupils put their thinking into words and compare it. *Exploration* lets them set their own problems.
+
+Withdrawing help is called **fading**. If a task needs independent decisions that go right with chances $p_1,\dots,p_8$, and a card makes its decision sure, then
+$$P(\text{all right})=\prod_{\text{no card}}p_i .$$
+With all $p_i=0.8$, five cards give $0.8^3\approx0.51$, and none give $0.8^8\approx0.17$.`,
+      idea: String.raw`**Why the product matters.** Each decision looks fairly safe, and the whole paragraph still fails most of the time. Taking all cards at once can turn a pupil who does well into one who mostly fails.
+**Which card first?** For a given number of cards the product is largest if the cards stay with the weakest decisions. So the card of the surest decision goes first.
+**When?** Our small model of a course makes the trade visible. With a card a decision goes right and closes the share $a$ of the gap to certainty. Alone it closes the share $b$, but only when it goes right. Going alone teaches more once
+$$b\,p>a,\qquad\text{that is}\qquad p>\frac ab .$$
+Below this chance the pupil fails too often to learn much alone. Above it the card holds the pupil back. If $a\ge b$, there is no such point, and nothing speaks for fading. So the advice to fade rests on an assumption about learning, and the model shows which.
+**The tailors.** The idea came from Jean Lave’s study of tailors in West Africa. Apprentices sew garments from precut pieces before they learn to cut cloth. They have the whole in view before each part.`,
+      caption: String.raw`**The hidden decisions:** compare the paragraph before and after a step, and say to yourself what was decided and why. Then let the writer think aloud. Mark what a reader of the finished text could still see, step by step. In step 3 the text shows nothing at all. **Take cards away:** press “take the surest” three times and read the chance. Return all cards, press “take the weakest” three times, and compare. Then take all. With “all decisions equally hard” the order stops mattering. **When to take them:** move the limit from “at once” to “never”. The purple curve, what the pupil can do alone, has its top at the thin line. The gold one, the work on the way, climbs towards “never”. Then raise $a$ until it reaches $b$.`,
+      scope: String.raw`**A framework, not a law.** Its authors say it is not the only way to learn: reading and listening suit facts and concepts. Nor is every craft visible: a tailor’s feel for cloth is not.
+**How strong is the evidence?** For the whole framework it is thin where we looked. A review of 2021 on graduate education in science and engineering found 95 publications and kept 17 studies. It gives no overall effect size.
+One part is better tested. In *reciprocal teaching* pupils take turns to question, summarise, clarify and predict. A review of 19 experiments, mostly in North America, found a median effect of 0.57 standard deviations. On tests written by the experimenters it was 0.87, on standardised tests 0.32, and only 4 of 13 studies with standardised tests were significant. So the answer depends on the test (compare 1.3). Where the strategies were first taught openly it was 0.60, otherwise 0.34; these are different studies, not a trial of the one against the other. A first pilot, often quoted, raised a few poor readers from 15% to 85%. It is too small to serve as the effect of the method.
+**Invented here:** the paragraph, its street and its numbers; the writer’s commentary, written for this page; all chances; and the course model. A real writer’s thinking is less tidy, and what people say aloud is not all they think. Independence is a strong assumption: a weak point usually spoils the order and the evidence too. The curves have small steps, since cards go only between whole paragraphs. In the course model a wrong decision teaches nothing and feedback is left out. With feedback on errors, going alone would pay earlier. The model has not been fitted to any class.
+**Two dates are weak evidence** for the cause of a flood. That is why the writer puts “probably”.`,
+      viz: apprenticeViz,
+    },
+    {
+      num: '1.11', kind: 'Paper', name: 'Democracy and Education',
+      paper: { authors: 'John Dewey', year: 1916, title: 'Democracy and Education: An Introduction to the Philosophy of Education', venue: 'New York: Macmillan', url: 'https://www.gutenberg.org/ebooks/852' },
+      introduces: [],
+      deps: ['educ-1.9'], see: ['educ-1.9', 'educ-1.10'], tags: ['experience', 'democracy', 'philosophy of education'], credit: 'John Dewey, 1916',
+      refs: ['Seifert & Sutton ch. 2 (syllabus guide; not read for this page)', 'Dewey 1916 (searched as a whole; read: passages of chapters 1, 2, 4, 6, 7, 11, 12 and 14, and the sentences shown)', 'Ata 2000 (read: abstract and introduction)', 'Alfieri and others 2011 (read: abstract and Table 2)'],
+      links: { 'Democracy and Education (Project Gutenberg)': PG(852), 'Alfieri and others 2011': 'https://www.fisme.science.uu.nl/publicaties/literatuur/2011_alfieri_discovery_learning.pdf', 'Ata 2000, on Dewey in Turkey': 'https://dergipark.org.tr/en/download/article-file/846003' },
+      statement: String.raw`In 1916 John Dewey, writing in New York, tied three words together: **experience, habit, growth**. Chapter 6 defines education as
+
+“that reconstruction or reorganization of experience which adds to the meaning of experience, and which increases ability to direct the course of subsequent experience.”
+
+Experience has two sides, trying and undergoing: we act, we meet the consequences, and we connect the two (chapter 11). “Mere activity does not constitute experience.” So **doing is not enough**. Chapter 6 sets a truly educative experience against two others:
+
+- **capricious** activity, where one “does not care what happens” and links nothing;
+- **routine** activity, which may raise a skill and adds no meaning.
+
+Growth has no end beyond itself (chapter 4). Chapter 7 adds a social measure: democracy is “primarily a mode of associated living, of conjoint communicated experience”.`,
+      idea: String.raw`**The slogan and the book.** Dewey is often linked with “learning by doing”. The exact words occur once in the book, in chapter 14, as the natural first stage of learning, and “learn by doing” once, in chapter 6. There the sentence runs: “One may learn by doing something which he does not understand”. It goes on to say that even intelligent action does much that we do not mean. Dewey does not ask for full understanding beforehand. We learn “because after the act is performed we note results which we had not noted before”.
+**A surprise about obedience.** Dewey counts acting “under external dictation, or from being told” as capricious, however orderly it looks, when the pupil sees no purpose and no bearing. Much school work, Dewey adds, sets up rules without leading pupils to see the connection between the answer and the method.
+**Habit has two faces.** A habit is “an ability to use natural conditions as means to ends”. It can also turn into a rut: routine “marks an arrest of growth”.
+**A question of ours:** growth towards what? Dewey’s answer in the text is the wish for further growth and the means to it, and then the shared life of chapter 7.`,
+      caption: String.raw`**Search the book:** “habit” piles up in one chapter. Compare the bars with the dashed line, which spreads the hits evenly over the words. Switch to “learn(ing) by doing” and read the only two lines. **Accept or reject?** Twenty sentences, drawn at random. Sort each, then compare with our reading. Sentences 8 and 16 are close calls. **Three classrooms:** all three can claim to be “learning by doing”. Answer the two questions for the version as told, then choose a change and answer again. Find a change that turns a rich lesson into mere carrying, and one that makes a thin lesson educative. Then show our reading.`,
+      scope: String.raw`**What a word count shows.** It counts strings in the Project Gutenberg text: “experience” or “experiences” 477 times, “habit(s)” 160, “growth” 118, in about 136,000 words. All senses count, quotations too; “experienced” and “habitual” do not. The two exact hits for “doing” do not mean that the idea is missing. Dewey treats it at length under “occupations” and “activity”.
+**The twenty sentences** were drawn by computer from the 605 finds of a word in a sentence of 60 to 330 characters: 8 for experience, 6 each for habit and growth. We kept every draw, dull ones too. The readings are ours, by one reader, and some sentences cannot be judged without their chapter.
+**The classrooms are invented.** Two yes-or-no questions are our summary of Dewey’s definition. They leave out the social side, which Dewey thought essential: who takes part, and whose purposes count. “Half of it” is our name, not Dewey’s.
+**No proof either way.** The book argues; it reports no trial. In a review by Alfieri and others, unassisted discovery did worse than explicit teaching ($d=-0.38$), and assisted discovery did better than other forms of teaching ($d=0.30$). Dewey asks for guided inquiry, so the first figure does not refute the book. Nor does the second prove it.
+**Reach.** The new Turkish Republic invited Dewey as an adviser in 1924. B. Ata reports several authors who see a great impact on Turkish schools. Among them is Büyükdüvenci, who also stresses a negative influence of Dewey’s pragmatism.
+**Language of 1916.** Dewey writes of “savage groups” and holds that they teach little formally. The words are of their time, and lesson 1.9 shows evidence against that picture. We left such lines in the search, because taking them out would falsify the book. The text is in the public domain in the USA.`,
+      viz: deweyViz,
+    },
+  ],
+};
