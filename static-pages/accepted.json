@@ -1,8 +1,16 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "7d8d4ac59d02fe43d425b64fa966f1d2db0069c7",
-  "snapshotDigest": "4f415c7e159eb4ddec6edb9ba204a3dd7f8cd48af1a9aff15a826f842d981ee2",
+  "acceptedCommit": "2b68d4256b9e216273b4b68f71f6c0ef6ed2cb97",
+  "snapshotDigest": "ac7d9816654826751864acdf5814099437f296fec0fbb014eddcdd7a253725de",
   "ids": [
+    "acct-1.1",
+    "acct-1.2",
+    "acct-1.3",
+    "acct-1.4",
+    "acct-1.5",
+    "acct-1.6",
+    "acct-1.8",
+    "acct-1.9",
     "aero-1.1",
     "aero-1.2",
     "aero-1.3",
@@ -9921,12 +9929,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "e5e7c97a2bb2fbd66f65eec37e6ec305d6661f33c0f46589d549a7478e8c9304",
+  "dataDigest": "d0ed0e3a0057c04ed30b12b757bd63d0bb443160c68e9dedbfb7ec90f6b1fce5",
   "sourceReconciliation": {
     "checkedOn": "2026-12-25",
-    "basis": "Source-backed author verification of educ-1; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-educ1-content.json",
-    "evidenceSha256": "9392e3607a712290e4dbb29dfe9ee6f9ab7eb221cef016c5280ee5f03a0fa3e0",
-    "verificationPath": "docs/verification/wave-educ1.md"
+    "basis": "Source-backed author verification of acct-1; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-acct1-content.json",
+    "evidenceSha256": "ba6ad4168b664f1e66df54eed3ced4a2351a0acf601ee74a3688e11dc7d6f5e9",
+    "verificationPath": "docs/verification/wave-acct1.md"
   }
 }
