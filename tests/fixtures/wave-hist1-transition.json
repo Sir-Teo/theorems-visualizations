@@ -1,0 +1,1169 @@
+{
+ "sourceCommit": "d9cecacf34fd9083713ea1fb404cdebe9a23b7f1",
+ "addedIds": [
+  "hist-1.1",
+  "hist-1.2",
+  "hist-1.3",
+  "hist-1.4",
+  "hist-1.5",
+  "hist-1.6",
+  "hist-1.7",
+  "hist-1.8",
+  "hist-1.9",
+  "hist-1.10",
+  "hist-1.11",
+  "hist-1.12",
+  "hist-1.13"
+ ],
+ "bindings": {
+  "static-pages/accepted.json": {
+   "before": "fc4d8cefb6a2fc92245a01d407358160f7e53a06ecf6f7b0495d24bf72a849e9",
+   "after": "4bf90d83b9808f11cc1874e08648f5795bfb3e433746daeb62048adc4773acd3",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "311f61efb7528efb6353a253155daa01e09341c6",
+     "after": "aa10a08a1ce1fead29636c6813557c70edebedd42f664bd0fddef366ddf95a4b"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "0cd5220551a5abb5b0f6ce03b3047fca26b2981c66f86275355a0a6cc16974f6",
+     "after": "4ad20def528baf221638cc622f44bd1770096ed7f52382364b546a1425c3c257"
+    },
+    {
+     "path": [
+      "ids"
+     ],
+     "kind": "array",
+     "start": 3501,
+     "count": 13,
+     "before": [],
+     "after": "fd37f766720d121a8caa59276ccffb5e49c97cb65eae424e648763b31317455f"
+    },
+    {
+     "path": [
+      "dataDigest"
+     ],
+     "kind": "value",
+     "before": "eff967185386925cfd91ff103e8e04fcd1461a5c6afef18a16ce84e779e1aaaf",
+     "after": "8949ae88d3865b4891c14f0453c51b1793bb3830bbd59a782f461efdaf08687b"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "basis"
+     ],
+     "kind": "value",
+     "before": "Source-backed author verification of ethics-1; no additional independent review claimed",
+     "after": "fe5cab57233ea3f82a0aa6da7515ade780be0c53446052baa2b6d895c12e0dc2"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/integration/wave-ethics1-content.json",
+     "after": "ebcee556289d2f6a980b5d34ddc6791b3461919becec97c834397e3f465f128b"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidenceSha256"
+     ],
+     "kind": "value",
+     "before": "ba27b41a369b57d7f8f8046f3e3db7456b855beb0ea5e724dab1dd2c1159c0fb",
+     "after": "1a23d55b054c8f4de3b1f80f5bcd264eecf7da567f541e3478525139b09ab1d2"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "verificationPath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-ethics1.md",
+     "after": "9d54d4d32fe49876e194a26262d91ac642d9343ceaa211d7b46f5acde22deec1"
+    }
+   ]
+  },
+  "docs/journeys/targets.json": {
+   "before": "3c3335969799ab663f006840e834895ee54895e0011bf5ae0fa94824745464a7",
+   "after": "43c9c7f5cddf49b4871c3a93c809436e8eef051776f5f227c7ef2d5494ac785e",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "311f61efb7528efb6353a253155daa01e09341c6",
+     "after": "aa10a08a1ce1fead29636c6813557c70edebedd42f664bd0fddef366ddf95a4b"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "0cd5220551a5abb5b0f6ce03b3047fca26b2981c66f86275355a0a6cc16974f6",
+     "after": "4ad20def528baf221638cc622f44bd1770096ed7f52382364b546a1425c3c257"
+    }
+   ]
+  },
+  "docs/journeys/plans.json": {
+   "before": "f768e706f9d6686952f4ae11febedfa19f90f9252e885ffcb584f3dbc6c02fa5",
+   "after": "95f610c4cc6601980cef5bbcb05f74a400974cfacce84e88f4a6087b59fe931e",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "authorVerification",
+      "contentDigest"
+     ],
+     "kind": "value",
+     "before": "1437e86a63c797a84f0ba7d689ce4950bb97004b4855d1b2f2356583a00c3a77",
+     "after": "0c5bf6832e592fc458d5aba7c52399c42c71160e0dca12f57336f8ba8ad0fd30"
+    },
+    {
+     "path": [
+      "authorVerification",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-ethics1.md",
+     "after": "9d54d4d32fe49876e194a26262d91ac642d9343ceaa211d7b46f5acde22deec1"
+    }
+   ]
+  },
+  "curriculum/introductory.json": {
+   "before": "c61eb30c0ea7e53bfb292e339206a4237f7aceeffa257a90b5358dbd777b35e3",
+   "after": "5cd8a50d136abffa7b66d7f83de386f16882ec88b3273a94706d3fecc2593139",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "0cd5220551a5abb5b0f6ce03b3047fca26b2981c66f86275355a0a6cc16974f6",
+     "after": "4ad20def528baf221638cc622f44bd1770096ed7f52382364b546a1425c3c257"
+    }
+   ]
+  },
+  "program/deeper-routes.json": {
+   "before": "1f18a718f59d878a45008d3130a70c21b04157466b04e29f43e3de0c8af227c0",
+   "after": "b6a1c54f46d7b4028285a904a2f92c0036de473157faf9193fbc02d881e77fcd",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "0cd5220551a5abb5b0f6ce03b3047fca26b2981c66f86275355a0a6cc16974f6",
+     "after": "4ad20def528baf221638cc622f44bd1770096ed7f52382364b546a1425c3c257"
+    },
+    {
+     "path": [
+      "introductorySha256"
+     ],
+     "kind": "value",
+     "before": "c61eb30c0ea7e53bfb292e339206a4237f7aceeffa257a90b5358dbd777b35e3",
+     "after": "4874139d631ed977a8a5da05f4902dc0ca719a201527611af6375c570b73705e"
+    }
+   ]
+  }
+ },
+ "data": {
+  "before": "eff967185386925cfd91ff103e8e04fcd1461a5c6afef18a16ce84e779e1aaaf",
+  "after": "6ff0966fd3848d88d4b8f6de61d1477b83fb2ce82095407864ff1b61e0b80260",
+  "files": {
+   "col/hist.json": {
+    "before": "b1c58bce6ac4d962e74ee1c0ef977d4f5e1f34236eaeba93c114874a91e2999f",
+    "after": "d4276d681b670c83aca060d411f547882752c8ebd12963095747d281836e6435",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "hist-1.1"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "An invented village has one day of 200 events. Set who can write, what the weather destroys and what a historian looks for; then try to rebuild the day from the few traces that are left."
+       ]
+      ],
+      "after": "1c01559a695eff21cc2714a990ce0aeaa8eade233d50b335c7dd98d17f1dfb84"
+     },
+     {
+      "path": [
+       "hist-1.1"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "5af929c29aca357346f76a17a9292b3ef7849ab463ff9844b1619bef9b9d51fd"
+     },
+     {
+      "path": [
+       "hist-1.1",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Tosh & Lang ch. 1",
+       "Howell & Prevenier"
+      ],
+      "after": "7c6262f4f328728543f6af844dc1407839af281917a38589f0e556c5188c2d9a"
+     },
+     {
+      "path": [
+       "hist-1.2"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Keep one book, Gibbon’s Decline and Fall (1776), and change the question. Decide each time if it is a primary or a secondary source, and find a question that flips your answer."
+       ]
+      ],
+      "after": "365ad3e290d65d4f16cfb04092dd64274d043fd25ff81a134c09596d00ac34f4"
+     },
+     {
+      "path": [
+       "hist-1.2"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "442ccef930e6c2896f9a0fc896480d68d5464f519ec066ca325c58b1a17fcfd2"
+     },
+     {
+      "path": [
+       "hist-1.2",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "OpenStax vol. 1 §1.2",
+       "Tosh & Lang ch. 6"
+      ],
+      "after": "08cdbced7de02b98db5340ac3b8efca5eebfeb8f44c7fad8c9fc209b884f7a0e"
+     },
+     {
+      "path": [
+       "hist-1.3"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Place an emperor’s own list of deeds (Augustus, Res Gestae), a birthday invitation from Vindolanda, a rubbish heap and a tax receipt on an axis from “meant for us” to “never meant to last”. See which questions each end answers better."
+       ]
+      ],
+      "after": "ae566082fb03ad78c2bcf6d60571c84ae96aac942be07be769d1d32b9a33815f"
+     },
+     {
+      "path": [
+       "hist-1.3"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "41d185c19065c06b513084d487226a2439ddac239eee57a1fbb84f5227ba507b"
+     },
+     {
+      "path": [
+       "hist-1.3",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 7,
+      "before": [
+       "Langlois & Seignobos",
+       "Tosh & Lang ch. 6"
+      ],
+      "after": "99e6d7a083f227e4b0998b1bf4c84cb15d69f01b116c5c2890033e0f46af4d6a"
+     },
+     {
+      "path": [
+       "hist-1.4"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Start from “What was life like in old Cairo?” and narrow place, time, people and measure. A shelf of real source types lights up when the question becomes answerable, and goes dark when it becomes too narrow."
+       ]
+      ],
+      "after": "a0cfae6f41e238c298b8c1c5726bad2c565405573a8b6f8be246344ce385a32c"
+     },
+     {
+      "path": [
+       "hist-1.4"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "debb989aa4a8b906648b6f19ca04b63ed119f71cec07ed8172268f7d800f5271"
+     },
+     {
+      "path": [
+       "hist-1.4",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "MIT 21H.390 week 3"
+      ],
+      "after": "3465bbe694476dc253d7ccc4fc1f794bccc4e92f6eae129d3096496ca09a863f"
+     },
+     {
+      "path": [
+       "hist-1.5"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Colour each sentence of a short history paragraph as attested, inferred or judged. Then remove one source and watch which sentences lose their support."
+       ]
+      ],
+      "after": "d6014a45dc872bf03e1585c72ea787e0778513095f1443f122a3e89efb41c714"
+     },
+     {
+      "path": [
+       "hist-1.5"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "19aa1786f0bebed9403303a08be2720f098c73ddf7b2385479d789cd7ff0e3bc"
+     },
+     {
+      "path": [
+       "hist-1.5",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Tosh & Lang ch. 9",
+       "SEP §3"
+      ],
+      "after": "22d4b8f3ee15c7b45482f60fdeb2ad2ce696f470d5cb8dd7b19872756f98db46"
+     },
+     {
+      "path": [
+       "hist-1.6"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Explain why a healer of 1650 refused a treatment, using only ideas you pick from a tray. The view marks the ideas that did not exist yet and asks for an explanation the healer could have understood."
+       ]
+      ],
+      "after": "8aea642d4f6b22f3830dbb581ea5989a21f6625896e3b6d2f028c4a9c9a5ddef"
+     },
+     {
+      "path": [
+       "hist-1.6"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "bf53e7abe31275740bc77557b2a7285a4f42dd9395b727e4abe1ba156ff34b9b"
+     },
+     {
+      "path": [
+       "hist-1.6",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Tosh & Lang ch. 2"
+      ],
+      "after": "8c286c772f6489d3c71fc1d205ed2430708f546ec8f98f9aaea7e806aea2fa2e"
+     },
+     {
+      "path": [
+       "hist-1.7"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Slide the date of writing along a time axis. Sentences such as “the Thirty Years War began in 1618” switch on only when the later event is known; sort which sentences an eyewitness could have written."
+       ]
+      ],
+      "after": "6b37694894abbb633d3d7cab57c93ba09346d4f7005c64221c38cf9d28599a76"
+     },
+     {
+      "path": [
+       "hist-1.7"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "b1b491c21fcd4cf80a78895f94387409f1db1f109247fc981c125a14c02fafca"
+     },
+     {
+      "path": [
+       "hist-1.7",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Danto, Narrative Sentences (1962)",
+       "SEP §2"
+      ],
+      "after": "9fdb89c9c89c095eb887f7861de803a7afe3b5a9a6d5364950316321335cdd39"
+     },
+     {
+      "path": [
+       "hist-1.8"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Lakota keepers and their communities chose one event to name each year. Line up published counts by the great meteor storm of November 1833, the year the stars fell, and see which years agree between bands and what each chose to remember."
+       ]
+      ],
+      "after": "aeeaee38eef7c79a8a9a839befc4761a0d2e60f0d2b9b05cd51ba5c96bcd6614"
+     },
+     {
+      "path": [
+       "hist-1.8"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "726a17fa0ba600c4bdd06c1fffd8770190fe742d96baccb4e9444632067deb47"
+     },
+     {
+      "path": [
+       "hist-1.8",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Winter count records described by Mallery (Smithsonian)"
+      ],
+      "after": "57ee77958070fbe85389a6381123918f9caa209e8544acbe67471944856d0148"
+     },
+     {
+      "path": [
+       "hist-1.9"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "The banquet at Hongmen (206 BCE) stands in the chapters of both rivals, Xiang Yu and Liu Bang. Put the two tellings side by side, mark what each leaves out, and judge what splitting the story lets the historian say."
+       ]
+      ],
+      "after": "89f51c1daaa41a6318d94d87269a55d56a656737a57af98aa4d46bf0deb6da3c"
+     },
+     {
+      "path": [
+       "hist-1.9"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "0596041fc777b09872707f6ecf0525072e1bcadde74ede21e52eb089ab79920f"
+     },
+     {
+      "path": [
+       "hist-1.9",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Sima Qian, Shiji 7 and 8"
+      ],
+      "after": "634cd31f141b3f989fc72ccca7cc3bf21462c648833485ceb2166cc9ccbc95e9"
+     },
+     {
+      "path": [
+       "hist-1.10"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "King Taejong fell while hunting and said: do not let the historian know. The record keeps the fall and the order. Change the rules (who may read the notes, who appoints the writer, when they are opened) and see which news would still reach us."
+       ]
+      ],
+      "after": "2ddac10e74a25d5dc3ee89083e7d3d01ee478b626fb8f7b8bbe37de6a47e2208"
+     },
+     {
+      "path": [
+       "hist-1.10"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "3648d7dd63166359ce9edc2fad6bad5d3ad22549572dd001cf996a5440508b5f"
+     },
+     {
+      "path": [
+       "hist-1.10",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Veritable Records of Joseon, Taejong, vol. 7"
+      ],
+      "after": "d469e89dea155410204f69c736cac490ebf73735fd4966df265f3f5ad5f875bd"
+     },
+     {
+      "path": [
+       "hist-1.11"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Turn the book’s chain of steps into a machine: find the document, test it, read it, take single facts, combine them. Send a real letter through it, skip one step of your choice, and see which mistake comes out at the end."
+       ]
+      ],
+      "after": "363d7cd8efec9f87e2bddfab9f7c979a8ce70bd24129bc2363b530cd7bb4f477"
+     },
+     {
+      "path": [
+       "hist-1.11"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "222ff1bc18216a9b6c860e5253f450b80686042a356df704fc6aa52d705bfea9"
+     },
+     {
+      "path": [
+       "hist-1.11",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 1,
+      "count": 4,
+      "before": [],
+      "after": "bc909f614783c53ccb97dafb40cebca19ea31aef53d874d273edae6e74bdf70a"
+     },
+     {
+      "path": [
+       "hist-1.12"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Tell an invented strike in six facts out of thirty. Compare your six with those chosen by the owner, a striker and a neighbour: all true, all different. Then look for choices that no honest teller could defend, and say what separates a point of view from a distortion."
+       ]
+      ],
+      "after": "5ce8000753f435a408135efd2bd3173d6bc5cf66f86f25cc0350c95e47cc516e"
+     },
+     {
+      "path": [
+       "hist-1.12"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "27cc283134a04d72d1aa02cb41acd8e151c5e402e8500b9642d9351d5fc18efa"
+     },
+     {
+      "path": [
+       "hist-1.12",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Becker 1932",
+       "Tosh & Lang ch. 9"
+      ],
+      "after": "7fc419482abfa8084019ad8774e0fed6c92e62936941fb3e2444ef9c5b4f15c0"
+     },
+     {
+      "path": [
+       "hist-1.13"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Becker’s Mr Everyman checks his notes to find out whom he owes for coal. Do the same with a drawer of invented slips: remember, look it up, find that memory was wrong, correct the record. Then name what a professional historian does that you did not."
+       ]
+      ],
+      "after": "32b2cb3c333e7750a3fd5d82d680ff034314d7b827db3a4c3cf55e38502c65ca"
+     },
+     {
+      "path": [
+       "hist-1.13"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "9704d892e10e438085e02ed61608db2323a68871ad158f074742fc7ecb7c6d04"
+     },
+     {
+      "path": [
+       "hist-1.13",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Becker 1932"
+      ],
+      "after": "396aa34616ca77b546394dc392d623288a66f40db17b0021a0a2f15a3c1effaf"
+     },
+     {
+      "path": [
+       "_ch",
+       "1"
+      ],
+      "kind": "value",
+      "before": "The past is gone; what we have are traces and the stories people made from them. This chapter separates the two. You learn to ask a question that evidence can answer, to tell a fact from an inference, and to notice when today’s ideas slip into yesterday’s world. You also meet people who kept the past in very different ways: Lakota winter counts, Chinese court historians, West African griots.",
+      "after": "d6ab8572d884bb072fd74e493c96c7d9afb9bebd311c34b5da88b9ffa601c7b5"
+     }
+    ]
+   },
+   "home.json": {
+    "before": "fe90e713e12c717371d52346db5094e7fa83905e4df45750ec8a50d1fe098ca4",
+    "after": "b4bc6a7acb966559a318367ee0886a8d239bd826700683887f19b210a384cbfd",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       132,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "collections",
+       132,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "collections",
+       132,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 139,
+      "after": "65a699905c02619370bcf9207f5a477c3d67130ca71ec6f750e07fe8d510b084"
+     },
+     {
+      "path": [
+       "collections",
+       132,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "c9824dd01a0f38cc86774032046c9afad35d538725e8e4af04ba04caa20da891"
+     },
+     {
+      "path": [
+       "collections",
+       132,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        13
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       132,
+       "chapters",
+       0,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "collections",
+       132,
+       "chapters",
+       0,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11120,
+      "after": "bfe790c13c358764dd42a38c1dc2ea710fbe525df07c3881ef8c33a5a43229f5"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 616,
+      "count": 2,
+      "before": [],
+      "after": "651b2e41662cb2d79afe70fd2a2df0778011807917d950695da033b7a999b559"
+     },
+     {
+      "path": [
+       "planned"
+      ],
+      "kind": "array",
+      "start": 1240,
+      "count": 0,
+      "before": [
+       {
+        "id": "hist-1.11",
+        "col": "hist",
+        "c": 1,
+        "num": "1.11",
+        "kind": "Paper",
+        "name": "Introduction to the Study of History",
+        "deps": [
+         "hist-1.3",
+         "hist-1.5"
+        ],
+        "planned": true,
+        "yr": 1898,
+        "au": "Langlois & Seignobos"
+       },
+       {
+        "id": "hist-1.13",
+        "col": "hist",
+        "c": 1,
+        "num": "1.13",
+        "kind": "Paper",
+        "name": "Everyman His Own Historian",
+        "deps": [
+         "hist-1.12"
+        ],
+        "planned": true,
+        "yr": 1932,
+        "au": "Becker"
+       }
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "home",
+       "itemCount"
+      ],
+      "kind": "value",
+      "before": 9642,
+      "after": "8ead779ed58cd4375cbb6471c09bbb8540eab86c0a2411b26a94f8b063c26477"
+     },
+     {
+      "path": [
+       "home",
+       "vizCount"
+      ],
+      "kind": "value",
+      "before": 9579,
+      "after": "454df0b799320283814e09c66752efdf334c0205f55f6334c40896e9a48f0712"
+     },
+     {
+      "path": [
+       "home",
+       "edgeCount"
+      ],
+      "kind": "value",
+      "before": 17923,
+      "after": "8343f850e6012136046a89cfbc7cf692a61f19e3a3457967f20ea5f0f45ce0b7"
+     }
+    ]
+   },
+   "index.json": {
+    "before": "df0031e7dfd8dea039f07b015250d6068f9d886a1d8bfd5d0d7f75d00293595f",
+    "after": "a4c3217b1d5f1c43dd7e8c160c2c164d32b66d5e0cc3292ad74af5983f8d75bc",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       132,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "collections",
+       132,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "collections",
+       132,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 139,
+      "after": "65a699905c02619370bcf9207f5a477c3d67130ca71ec6f750e07fe8d510b084"
+     },
+     {
+      "path": [
+       "collections",
+       132,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "c9824dd01a0f38cc86774032046c9afad35d538725e8e4af04ba04caa20da891"
+     },
+     {
+      "path": [
+       "collections",
+       132,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        13
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       132,
+       "chapters",
+       0,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "collections",
+       132,
+       "chapters",
+       0,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "3fdba35f04dc8c462986c992bcf875546257113072a909c162f7e470e581e278"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 9642,
+      "count": 13,
+      "before": [],
+      "after": "433cf3554880b0fc8d1ab9b6333bf085cfe996f12663be0170bd3077a9d31867"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11120,
+      "after": "bfe790c13c358764dd42a38c1dc2ea710fbe525df07c3881ef8c33a5a43229f5"
+     }
+    ]
+   },
+   "planned.json": {
+    "before": "ac8bbc8900422ad19b2156224a26429d9a48c819a7dc7cb914022508fb87c6e6",
+    "after": "c0d71d859a5a001f938db3729d429ebb9a9b3041f7dd71b311fd9a305d8b1738",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "cols",
+       "hist"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 0,
+      "before": [
+       [
+        "1.1",
+        1,
+        4,
+        "From what happened to what is written",
+        [],
+        0,
+        15439
+       ],
+       [
+        "1.2",
+        1,
+        8,
+        "Primary or secondary? It depends on the question",
+        [
+         "hist-1.1"
+        ],
+        32,
+        15429
+       ],
+       [
+        "1.3",
+        1,
+        8,
+        "Evidence on purpose, evidence by accident",
+        [
+         "hist-1.1"
+        ],
+        32,
+        15450
+       ],
+       [
+        "1.4",
+        1,
+        0,
+        "Asking a question that sources can answer",
+        [
+         "hist-1.2"
+        ],
+        64,
+        15418
+       ],
+       [
+        "1.5",
+        1,
+        8,
+        "Fact, inference and interpretation",
+        [
+         "hist-1.4"
+        ],
+        96,
+        15439
+       ],
+       [
+        "1.6",
+        1,
+        8,
+        "Presentism: today’s eyes on yesterday’s world",
+        [
+         "hist-1.5"
+        ],
+        128,
+        15429
+       ],
+       [
+        "1.7",
+        1,
+        8,
+        "Sentences nobody could have written at the time",
+        [
+         "hist-1.5"
+        ],
+        128,
+        15408
+       ],
+       [
+        "1.8",
+        1,
+        8,
+        "Winter counts: one picture for one year",
+        [
+         "hist-1.3"
+        ],
+        64,
+        15439
+       ],
+       [
+        "1.9",
+        1,
+        0,
+        "One feast in two chapters: Sima Qian’s Shiji",
+        [
+         "hist-1.5"
+        ],
+        128,
+        15450
+       ],
+       [
+        "1.10",
+        1,
+        17,
+        "The king who fell off his horse, Joseon 1404",
+        [
+         "hist-1.3"
+        ],
+        64,
+        15460
+       ],
+       [
+        "1.11",
+        1,
+        9,
+        "Introduction to the Study of History",
+        [
+         "hist-1.3",
+         "hist-1.5"
+        ],
+        128,
+        15471,
+        {
+         "y": 1898,
+         "a": "Langlois & Seignobos"
+        }
+       ],
+       [
+        "1.12",
+        1,
+        8,
+        "Fair or neutral? Choosing the facts (contested)",
+        [
+         "hist-1.5",
+         "hist-1.6"
+        ],
+        160,
+        15439
+       ],
+       [
+        "1.13",
+        1,
+        9,
+        "Everyman His Own Historian",
+        [
+         "hist-1.12"
+        ],
+        192,
+        15439,
+        {
+         "y": 1932,
+         "a": "Becker"
+        }
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     }
+    ]
+   }
+  }
+ }
+}

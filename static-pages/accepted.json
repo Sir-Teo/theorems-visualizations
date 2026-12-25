@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "311f61efb7528efb6353a253155daa01e09341c6",
-  "snapshotDigest": "0cd5220551a5abb5b0f6ce03b3047fca26b2981c66f86275355a0a6cc16974f6",
+  "acceptedCommit": "d9cecacf34fd9083713ea1fb404cdebe9a23b7f1",
+  "snapshotDigest": "94db93c890876c86cd981455959c0620d0d00d4019a42c20c83bc7e243767314",
   "ids": [
     "acct-1.1",
     "acct-1.2",
@@ -3504,6 +3504,19 @@
     "graph-7.7.1",
     "graph-7.7.2",
     "graph-7.7.3",
+    "hist-1.1",
+    "hist-1.10",
+    "hist-1.11",
+    "hist-1.12",
+    "hist-1.13",
+    "hist-1.2",
+    "hist-1.3",
+    "hist-1.4",
+    "hist-1.5",
+    "hist-1.6",
+    "hist-1.7",
+    "hist-1.8",
+    "hist-1.9",
     "imaging-1.1",
     "imaging-1.10",
     "imaging-1.2",
@@ -9952,12 +9965,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "eff967185386925cfd91ff103e8e04fcd1461a5c6afef18a16ce84e779e1aaaf",
+  "dataDigest": "6ff0966fd3848d88d4b8f6de61d1477b83fb2ce82095407864ff1b61e0b80260",
   "sourceReconciliation": {
     "checkedOn": "2026-12-25",
-    "basis": "Source-backed author verification of ethics-1; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-ethics1-content.json",
-    "evidenceSha256": "ba27b41a369b57d7f8f8046f3e3db7456b855beb0ea5e724dab1dd2c1159c0fb",
-    "verificationPath": "docs/verification/wave-ethics1.md"
+    "basis": "Source-backed author verification of hist-1; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-hist1-content.json",
+    "evidenceSha256": "7291f1708f7b7d65763aa615b91e26ef25eef795461a0f6811f3b3338e603f65",
+    "verificationPath": "docs/verification/wave-hist1.md"
   }
 }
