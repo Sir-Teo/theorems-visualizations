@@ -180,6 +180,20 @@
      "after": "365c98d0ebf7cbd57e9f23b075f0b0df287d7ff850b46f238d0f962aa5fbf853"
     }
    ]
+  },
+  "tests/static-ideas-ui.test.mjs": {
+   "before": "7f96350029bcc470c99c41288a3db599b67cc30f8512e5aa7bfc4a8dbf231b03",
+   "after": "5ac330e7a084b1293b72486f209e48712afabeda234ae0f59d4296fda98a1711",
+   "replacements": [
+    [
+     " assert.equal(report.items,manifest.ids.length);assert.equal(report.aliases,76);assert.equal(report.collections,new Set(manifest.ids.map(id=>id.split('-')[0])).size);assert.equal(report.mathErrors,0);",
+     " assert.equal(report.items,manifest.ids.length);assert.equal(report.aliases,76);assert.equal(report.collections,85);assert.equal(report.mathErrors,0);"
+    ],
+    [
+     " await pageRun(async page=>{await page.goto(origin+'/project/');await page.getByRole('link',{name:'Read',exact:true}).click();assert.match(new URL(page.url()).pathname,/\\/project\\/ideas\\//);assert.equal(await page.locator('.reading-collections a').count(),new Set(manifest.ids.map(id=>id.split('-')[0])).size);});",
+     " await pageRun(async page=>{await page.goto(origin+'/project/');await page.getByRole('link',{name:'Read',exact:true}).click();assert.match(new URL(page.url()).pathname,/\\/project\\/ideas\\//);assert.equal(await page.locator('.reading-collections a').count(),85);});"
+    ]
+   ]
   }
  },
  "data": {

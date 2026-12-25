@@ -22,7 +22,7 @@ before(async()=>{
 after(async()=>{await browser?.close();if(server)await new Promise(r=>server.close(r));if(owned)await rm(owned,{recursive:true,force:true});});
 async function pageRun(fn,options={}){const context=await browser.newContext({viewport:{width:1280,height:900},reducedMotion:'reduce',...options});const page=await context.newPage(),errors=[];page.on('pageerror',e=>errors.push(e.message));try{await fn(page);assert.deepEqual(errors,[]);}finally{await context.close();}}
 test('complete generated inventory has real pages, unique canonical URLs, resolved local links and no draft export',async()=>{
- assert.equal(report.items,manifest.ids.length);assert.equal(report.aliases,76);assert.equal(report.collections,85);assert.equal(report.mathErrors,0);
+ assert.equal(report.items,manifest.ids.length);assert.equal(report.aliases,76);assert.equal(report.collections,new Set(manifest.ids.map(id=>id.split('-')[0])).size);assert.equal(report.mathErrors,0);
  const xml=await readFile(join(output,'sitemap.xml'),'utf8'),urls=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);assert.equal(urls.length,manifest.ids.length+report.collections+1);assert.equal(new Set(urls).size,urls.length);
  const paths=urls.map(u=>new URL(u).pathname.slice(new URL(report.canonicalBase).pathname.length)+'index.html');
  const all=[...paths,...manifest.aliases.map(a=>'ideas/'+a.id+'/index.html')];let localLinks=0;
@@ -54,7 +54,7 @@ test('a real visualization share round trip through the reading page restores it
  await page.goto(origin+'/project/ideas/pma-4.19/'+query);await page.getByRole('link',{name:'Open the interactive explanation',exact:true}).click();await page.locator('#viz canvas').first().waitFor();assert.equal(await page.locator('#viz input[type="range"]').first().inputValue(),value);assert.equal(new URL(page.url()).hash,'#/t/pma-4.19'+query);assert.ok(!(await page.locator('.share-status').textContent()).includes('could not'));
 }));
 test('root navigation reaches the reading library, and phone/desktop pages fit both themes',async()=>{
- await pageRun(async page=>{await page.goto(origin+'/project/');await page.getByRole('link',{name:'Read',exact:true}).click();assert.match(new URL(page.url()).pathname,/\/project\/ideas\//);assert.equal(await page.locator('.reading-collections a').count(),85);});
+ await pageRun(async page=>{await page.goto(origin+'/project/');await page.getByRole('link',{name:'Read',exact:true}).click();assert.match(new URL(page.url()).pathname,/\/project\/ideas\//);assert.equal(await page.locator('.reading-collections a').count(),new Set(manifest.ids.map(id=>id.split('-')[0])).size);});
  for(const width of [320,1280])for(const theme of ['light','dark'])await pageRun(async page=>{await page.addInitScript(t=>localStorage.setItem('theme',t),theme);await page.goto(origin+'/project/ideas/pma-4.19/');await page.evaluate(()=>document.fonts.ready);assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),true);await page.screenshot({path:join(shots,`reading-${width}-${theme}.png`),fullPage:true});}, {viewport:{width,height:900}});
 });
 
