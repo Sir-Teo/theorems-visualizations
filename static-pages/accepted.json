@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "fb06e418c31da694894c9bb67221cd43341c4c93",
-  "snapshotDigest": "cc32324cf9967b084573bed2180072dab11df72574a9913cf699b0d5aed9e678",
+  "acceptedCommit": "e78347153526d2d74477bc511a4c4d80156dc2b3",
+  "snapshotDigest": "63109386594690889c697e656671fff992a1163ad0697751bc0abceb32d33d13",
   "ids": [
     "acct-1.1",
     "acct-1.2",
@@ -8281,6 +8281,16 @@
     "rel-7.6",
     "rel-7.7",
     "rel-7.9",
+    "relig-1.1",
+    "relig-1.10",
+    "relig-1.2",
+    "relig-1.3",
+    "relig-1.4",
+    "relig-1.5",
+    "relig-1.6",
+    "relig-1.7",
+    "relig-1.8",
+    "relig-1.9",
     "rep-1.1",
     "rep-1.10",
     "rep-1.2",
@@ -10041,12 +10051,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "2966a138ba6912063f040cd173e2be3de7f09a115bd58443280f524437682c7c",
+  "dataDigest": "e1812602a866a2698a841ce81d92225c8e56275af4bb6a705a21c5c25db3c451",
   "sourceReconciliation": {
     "checkedOn": "2026-12-25",
-    "basis": "Source-backed author verification of lit-1; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-lit1-content.json",
-    "evidenceSha256": "ea45f31c891845d9b64691055c79315aa712b8e94eb5ef294887938c8f9f9f60",
-    "verificationPath": "docs/verification/wave-lit1.md"
+    "basis": "Source-backed author verification of relig-1; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-relig1-content.json",
+    "evidenceSha256": "869045c8d520d6cb3d8db6294b6f0871a6f02f61c642e067aa4b791093471bdf",
+    "verificationPath": "docs/verification/wave-relig1.md"
   }
 }

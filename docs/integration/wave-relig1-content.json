@@ -1,0 +1,25 @@
+{
+  "checkedOn": "2026-12-25",
+  "sourceCommit": "e78347153526d2d74477bc511a4c4d80156dc2b3",
+  "baseManifestSha256": "32fe13984cce2cf0bfc8b082eb8bc57b69723acabed7b5b715a3d6b4be242176",
+  "retainedIdeas": 9731,
+  "addedIdeas": 10,
+  "mergedIdeas": 9741,
+  "addedIds": [
+    "relig-1.1",
+    "relig-1.2",
+    "relig-1.3",
+    "relig-1.4",
+    "relig-1.5",
+    "relig-1.6",
+    "relig-1.7",
+    "relig-1.8",
+    "relig-1.9",
+    "relig-1.10"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "63109386594690889c697e656671fff992a1163ad0697751bc0abceb32d33d13",
+  "dataDigest": "e1812602a866a2698a841ce81d92225c8e56275af4bb6a705a21c5c25db3c451",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}

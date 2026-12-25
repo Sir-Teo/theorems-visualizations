@@ -1,0 +1,1398 @@
+{
+ "sourceCommit": "e78347153526d2d74477bc511a4c4d80156dc2b3",
+ "addedIds": [
+  "relig-1.1",
+  "relig-1.2",
+  "relig-1.3",
+  "relig-1.4",
+  "relig-1.5",
+  "relig-1.6",
+  "relig-1.7",
+  "relig-1.8",
+  "relig-1.9",
+  "relig-1.10"
+ ],
+ "bindings": {
+  "static-pages/accepted.json": {
+   "before": "32fe13984cce2cf0bfc8b082eb8bc57b69723acabed7b5b715a3d6b4be242176",
+   "after": "074abf7ed4a05a64195cf83b70abe17bef4fcaf95969115c2102d4ebb0831706",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "fb06e418c31da694894c9bb67221cd43341c4c93",
+     "after": "9843b1e58bcda7ad8b72905b091df25a715c9d655e611fc5ea891024c7ee4025"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "cc32324cf9967b084573bed2180072dab11df72574a9913cf699b0d5aed9e678",
+     "after": "33bc3ceb38950e5c099d935fc16ca4fe029b58490ebd19ee09458aeaed8d12c0"
+    },
+    {
+     "path": [
+      "ids"
+     ],
+     "kind": "array",
+     "start": 8278,
+     "count": 10,
+     "before": [],
+     "after": "32c4f84a26da8a466007f273ba0410255373a2dad24a70e0e5b0408eed0854dd"
+    },
+    {
+     "path": [
+      "dataDigest"
+     ],
+     "kind": "value",
+     "before": "2966a138ba6912063f040cd173e2be3de7f09a115bd58443280f524437682c7c",
+     "after": "11cd350edff3873ae99116620fda2a12516fca903470e37ac0d592b7ce66290f"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "basis"
+     ],
+     "kind": "value",
+     "before": "Source-backed author verification of lit-1; no additional independent review claimed",
+     "after": "ef144242e8e92123f135e7ee497e0b127b733f9c037301fdd7aa85a31f7bf33e"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/integration/wave-lit1-content.json",
+     "after": "63e29d4b27505e190a9856cce49abcdfb789b4c17b38ec36a2309e5b211b4af9"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidenceSha256"
+     ],
+     "kind": "value",
+     "before": "ea45f31c891845d9b64691055c79315aa712b8e94eb5ef294887938c8f9f9f60",
+     "after": "e2be6dbb514ef98851f78c004744c651bd481f35ec47a0c9b43c6e3421b716ef"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "verificationPath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-lit1.md",
+     "after": "a63217d3fa095a4b583e2da9de87f8fdaac9569ddc2c3e51c1ada57e8fea072f"
+    }
+   ]
+  },
+  "docs/journeys/targets.json": {
+   "before": "5549074a1288494b60fdb87e1d1742388f728a652f8bfe4e492b2099d21e875f",
+   "after": "f0216e074eab0323c647f2b40ba35301f73377973b34f2280e4fc88f5dbf5f13",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "fb06e418c31da694894c9bb67221cd43341c4c93",
+     "after": "9843b1e58bcda7ad8b72905b091df25a715c9d655e611fc5ea891024c7ee4025"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "cc32324cf9967b084573bed2180072dab11df72574a9913cf699b0d5aed9e678",
+     "after": "33bc3ceb38950e5c099d935fc16ca4fe029b58490ebd19ee09458aeaed8d12c0"
+    }
+   ]
+  },
+  "docs/journeys/plans.json": {
+   "before": "91788ca62b49e794596355e7193c31b94f82a1c9ac7a0d813315070b82678a8f",
+   "after": "5baccc0a8176a538fb0e505a434f3c6f3f66f2cbd23fae55300ae3d3d907fe55",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "authorVerification",
+      "contentDigest"
+     ],
+     "kind": "value",
+     "before": "4a5149158d3c44fdc450a249be95d6910f270e32345c6c35027a35c547f25cb5",
+     "after": "cf7cd703139e4ae6ca3a39383a31d2544291ed582a32d4d691acb41ae0f28713"
+    },
+    {
+     "path": [
+      "authorVerification",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-lit1.md",
+     "after": "a63217d3fa095a4b583e2da9de87f8fdaac9569ddc2c3e51c1ada57e8fea072f"
+    }
+   ]
+  },
+  "curriculum/introductory.json": {
+   "before": "b368c56cbae57d4b32ae8365cc629fbb1f396252ba736a0d01dbf61e6deff6c4",
+   "after": "2d5f661f70db0e995678ab2e8730baa7389dc94a4f3b4e4998f7098a4be4e398",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "cc32324cf9967b084573bed2180072dab11df72574a9913cf699b0d5aed9e678",
+     "after": "33bc3ceb38950e5c099d935fc16ca4fe029b58490ebd19ee09458aeaed8d12c0"
+    }
+   ]
+  },
+  "program/deeper-routes.json": {
+   "before": "01de9979f74b5b479e00a09e0017c15854a2b0ce1af799ac806042779da63b18",
+   "after": "d807917ce608a862b2c5784eafd7e364a54f357638a0df6ae6fa90072b42e1a3",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "cc32324cf9967b084573bed2180072dab11df72574a9913cf699b0d5aed9e678",
+     "after": "33bc3ceb38950e5c099d935fc16ca4fe029b58490ebd19ee09458aeaed8d12c0"
+    },
+    {
+     "path": [
+      "introductorySha256"
+     ],
+     "kind": "value",
+     "before": "b368c56cbae57d4b32ae8365cc629fbb1f396252ba736a0d01dbf61e6deff6c4",
+     "after": "365c98d0ebf7cbd57e9f23b075f0b0df287d7ff850b46f238d0f962aa5fbf853"
+    }
+   ]
+  }
+ },
+ "data": {
+  "before": "2966a138ba6912063f040cd173e2be3de7f09a115bd58443280f524437682c7c",
+  "after": "e1812602a866a2698a841ce81d92225c8e56275af4bb6a705a21c5c25db3c451",
+  "files": {
+   "col/relig.json": {
+    "before": "1e39b10fb68a811d1a2e3f866ab761c66ef7cb448490d5f02ccea2677ce37ebf",
+    "after": "54098247aacf7121216c04e6e0e286ed264b7c04123536229da0a766ec4ed495",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "relig-1.1"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Pick a definition from Tylor, Durkheim, Tillich or Geertz and let it sort twenty cases, from Theravāda Buddhism and Confucian ancestor rites to football fandom and Marxism. Edit the definition until the sorting satisfies you, then see which case it now gets wrong."
+       ]
+      ],
+      "after": "23285ea28e5a937b17bde5c2fc3c88470334e2a1cc72ff027f69f6dfedbaff34"
+     },
+     {
+      "path": [
+       "relig-1.1"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "d8a98df4ddca095d328642b1e9a69cfea2ff497d5d3045857e244117dab4be6d"
+     },
+     {
+      "path": [
+       "relig-1.1",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 8,
+      "before": [
+       "OHSR ‘Definition’",
+       "Knockemus ch. 1"
+      ],
+      "after": "f57439f610c4a07c200f4c4b0806d936eb4b3cc60a33dab4540feb8cd7e9d0a9"
+     },
+     {
+      "path": [
+       "relig-1.2"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Place religio, dīn, dharma, zongjiao, shūkyō and Yoruba ẹ̀sìn on a map of senses such as law, duty, teaching, worship and way of life. Translate one sentence into each frame, then translate it back and see what was lost or added."
+       ]
+      ],
+      "after": "b24dca3fbe79b15cf71895c2026c830821ac53987d5e9da7edf1b890e3208ac1"
+     },
+     {
+      "path": [
+       "relig-1.2"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "90261c958ada45222123bb0eb85632e3509a0e2a5d6f12d17c43608ce4d6b47c"
+     },
+     {
+      "path": [
+       "relig-1.2",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 9,
+      "before": [
+       "OHSR ‘Historicizing and Translating Religion’"
+      ],
+      "after": "44d6cb7697d1baf33f5cd0c5f7a983f4210ee582823805d99bbd61900a17ad2d"
+     },
+     {
+      "path": [
+       "relig-1.3"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Weigh dated uses of “Hindu” by Persian chroniclers, by poets such as Kabir, by British census officers and by Rammohun Roy. Slide the date at which you would say one named religion exists, and see which evidence you had to discount."
+       ]
+      ],
+      "after": "16c60c241d8de63b5fcb3b81cf7d2c36f3df5dd9ee79d6e39e51d2171ed7f113"
+     },
+     {
+      "path": [
+       "relig-1.3"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "616539c994026893c74738e96bf724df4f19407494fd2235932d33d6cf444ba9"
+     },
+     {
+      "path": [
+       "relig-1.3",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "OHSR ‘Postcolonialism’",
+       "Lorenzen 1999"
+      ],
+      "after": "8ff9abe6ab6e2c7d33f2a6e8d2aee21015a6faefbae5e3023711115078ef44d9"
+     },
+     {
+      "path": [
+       "relig-1.4"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Tag passages of al-Bīrūnī’s book of about 1030 as quotation, comparison, explanation or judgement. Test his promise to report what Hindus say in their own words, and find where he breaks it."
+       ]
+      ],
+      "after": "f8a598d8cf4cf038d80a9ed03740b28a336486ed6037a2a7b625b5560dd272f5"
+     },
+     {
+      "path": [
+       "relig-1.4"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "d82014b9e1009c41570c8f7a05a47b28342f29fdfea4bd1cf9bd50414b2554b4"
+     },
+     {
+      "path": [
+       "relig-1.4",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 2,
+      "before": [
+       "Al-Bīrūnī, India (Sachau’s translation)",
+       "RHRM ‘Comparison’"
+      ],
+      "after": "982dd6e6375e3c873281ded4d193c82f59ed78f1e00cec68ad69ba4e0cf75bb8"
+     },
+     {
+      "path": [
+       "relig-1.5"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Repair sentences such as “Muhammad received the Qur’an” and “the shaman pretends to travel” so that a believer, a sceptic and a historian could all accept them. A checker marks words that quietly take a side."
+       ]
+      ],
+      "after": "c038ea927443c7646f8f386f31da858c1774f876403ab323b2e9c49bd990439c"
+     },
+     {
+      "path": [
+       "relig-1.5"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "1c31a3037f4b230d5e1ce2be75c2f8cee9e135c4dec645d6fb0831ae0caccb81"
+     },
+     {
+      "path": [
+       "relig-1.5",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "RHRM ‘Introduction’"
+      ],
+      "after": "dbaa75fd8475f49769057ee4f4e87c5760965b503405a0e78c938c5e2675ecf1"
+     },
+     {
+      "path": [
+       "relig-1.6"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Compare Lent, Ramadan and a Jain fast under three different questions: what is given up, who is watching, what comes after. The most similar pair changes with the question; find a question that makes all three unlike."
+       ]
+      ],
+      "after": "61ba801b9953ebbf142b4f2500422aba665fc4b3a0c3aa030d63c85257e9d1f2"
+     },
+     {
+      "path": [
+       "relig-1.6"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "3cad9e4e9a58b103782d583fbb109ac452c409e5f538b970153f3941ef0dc731"
+     },
+     {
+      "path": [
+       "relig-1.6",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 7,
+      "before": [
+       "RHRM ‘Comparison’"
+      ],
+      "after": "de5c8be619b91c9251dbce2f0bd076472ce0ec72fa5f75f594dec2e0e5d09fe8"
+     },
+     {
+      "path": [
+       "relig-1.7"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Search two unrelated public-domain texts for striking parallels and collect as many as you can. Then run the same search on shuffled texts and see how many “borrowings” appear by chance."
+       ]
+      ],
+      "after": "aab1f6787c9f727f11b68ec3f80613c2dd4bac58cc8672277e8f6530f6354375"
+     },
+     {
+      "path": [
+       "relig-1.7"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "b906f152ecc0cab18fb798f04c2dd2411c9d777450c32b5103224dfa858c9f05"
+     },
+     {
+      "path": [
+       "relig-1.7",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "RHRM ‘Comparison’"
+      ],
+      "after": "9e85495e9bd15727cd4140dd41b8cbee0c71bed60e9e0a13656cdea507518d8f"
+     },
+     {
+      "path": [
+       "relig-1.8"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Lay the contents pages of open textbooks side by side and count the pages each tradition gets. Rebuild the list by number of followers, by age, by region or by theme, and see who disappears each time."
+       ]
+      ],
+      "after": "b7079e87016bbd40b0fbb21f1205f6ae20d0de47e45d9a5b449605406a6c016a"
+     },
+     {
+      "path": [
+       "relig-1.8"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "9780eb3029cc1dcb1d0321719f26bf0ee0b197008ff711923c9b4d11b9fac432"
+     },
+     {
+      "path": [
+       "relig-1.8",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "OHSR ‘Postcolonialism’"
+      ],
+      "after": "737602c9067dced9c8c653233ef4da0866356d90cffedf207cc56cf4bd4f6985"
+     },
+     {
+      "path": [
+       "relig-1.9"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Put the parts of Geertz’s definition next to a medieval monastery and a modern private believer. Decide which parts fit which setting, and test Asad’s claim that the definition describes one period of Christian history better than the rest."
+       ]
+      ],
+      "after": "03a9ffd4402e620445a57cf6a1f2856ad8012db0c11242ed49b5bd0a17494aa4"
+     },
+     {
+      "path": [
+       "relig-1.9"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "8affa9c1f42ae3fc51e5cd5883683ae5b0da83bd86f61dbaa58ad9aca1289b7e"
+     },
+     {
+      "path": [
+       "relig-1.9",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 8,
+      "before": [
+       "OHSR ‘Postcolonialism’"
+      ],
+      "after": "5a2f785951175c2aa1b942cf4516b03c31a37777e51d56111ecd8107c0a91442"
+     },
+     {
+      "path": [
+       "relig-1.10"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Ask one question, such as “may images be used in worship?”, of six dated sources from inside a single tradition. Sort the answers by century, region and role, then try to write one honest sentence that begins “Christians believe …” or “Buddhists believe …”."
+       ]
+      ],
+      "after": "f6053d91cb71d6f586fd4f1fddad33fdf0f994484a29968d1cab9f00dd322ace"
+     },
+     {
+      "path": [
+       "relig-1.10"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 2,
+      "before": [],
+      "after": "b7d0d67495291b2a903d943627438e3910c62645b1a1b689c2542881bd39f6b3"
+     },
+     {
+      "path": [
+       "relig-1.10",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 10,
+      "before": [
+       "OHSR ‘Tradition and Innovation’"
+      ],
+      "after": "7789cd348f0a85ae753610d592fdc0dad807c6848f6888278ef77b6b57d92bbb"
+     },
+     {
+      "path": [
+       "_ch",
+       "1"
+      ],
+      "kind": "value",
+      "before": "Everyone seems to know what a religion is until they try to define it. The word itself has a history, and many languages have no exact match for it. This chapter sets out how scholars describe what people do and say without judging whether it is true. It also asks what comparison is for, and which knowledge is not ours to display.",
+      "after": "962f1aae9edb46c94af938babcb3264b9c44e1addd650de211a3961e1fa8eb75"
+     }
+    ]
+   },
+   "home.json": {
+    "before": "c736c009b97e087f6ffd5ff1a786434239c727f8f8b8393563c686330a96e1dc",
+    "after": "088fc6cbaf7d76d957527bb54b0cafa35ee1491193edf712db378dbf35557635",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       135,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "collections",
+       135,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "collections",
+       135,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 137,
+      "after": "922c7954216ccfe7a61def609305ce1dc7c67e225f873f256d30d7a8ee4f404c"
+     },
+     {
+      "path": [
+       "collections",
+       135,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "2aa3c90b9785ed1ac31ec3d5f3433d90c305b0dd5061c5905acbeeef6f18b85b"
+     },
+     {
+      "path": [
+       "collections",
+       135,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        10
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       135,
+       "chapters",
+       0,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "collections",
+       135,
+       "chapters",
+       0,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11031,
+      "after": "80330073182669dbe05d018ab8216d2ca9e38dc0ce80c7d8d3d96997339b9bde"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 633,
+      "count": 2,
+      "before": [],
+      "after": "e4d17bbaea5e7da2000690101692f9b17ac22b5564e1ed7a2240983de0b953b6"
+     },
+     {
+      "path": [
+       "items",
+       0,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5755,
+      "after": "cccdcdb31e1727ba18521a9d9f52c18d19dc658b17a45e45e5efc568aab378af"
+     },
+     {
+      "path": [
+       "items",
+       1,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5702,
+      "after": "070c9d5ce367145768c1d7897fa916a1b37c6eef85e8118268695b1abcef8e28"
+     },
+     {
+      "path": [
+       "items",
+       2,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5696,
+      "after": "1b0fa6c4c967f1c21f9c23ecc41ef8a27528a7be52b29d65d47123f5ac18d5be"
+     },
+     {
+      "path": [
+       "items",
+       3,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5692,
+      "after": "1c0a28994f19b94eee4d5bf6b1d0540bff9330f62e4c88398184ccdfff4d12d8"
+     },
+     {
+      "path": [
+       "planned"
+      ],
+      "kind": "array",
+      "start": 1301,
+      "count": 0,
+      "before": [
+       {
+        "id": "relig-1.7",
+        "col": "relig",
+        "c": 1,
+        "num": "1.7",
+        "kind": "Paper",
+        "name": "Parallelomania",
+        "deps": [
+         "relig-1.6",
+         "stat-7.5"
+        ],
+        "planned": true,
+        "yr": 1962,
+        "au": "Sandmel"
+       },
+       {
+        "id": "relig-1.9",
+        "col": "relig",
+        "c": 1,
+        "num": "1.9",
+        "kind": "Paper",
+        "name": "Anthropological Conceptions of Religion",
+        "deps": [
+         "relig-1.1",
+         "relig-1.2"
+        ],
+        "planned": true,
+        "yr": 1983,
+        "au": "Asad"
+       }
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "home",
+       "itemCount"
+      ],
+      "kind": "value",
+      "before": 9731,
+      "after": "2450cdf3050af90899d9cea24d67550c732c672b8cbaea166cba2e5e7d84f5b4"
+     },
+     {
+      "path": [
+       "home",
+       "vizCount"
+      ],
+      "kind": "value",
+      "before": 9668,
+      "after": "90b03a959cd8da120896f1587f22828490c7409e6e7f2a31e9d2b46180266ad1"
+     },
+     {
+      "path": [
+       "home",
+       "edgeCount"
+      ],
+      "kind": "value",
+      "before": 18026,
+      "after": "aacfa383279c3315e3ceca1c24001612eae1e4b1a43330f2fa02fd448184748a"
+     }
+    ]
+   },
+   "index.json": {
+    "before": "89bda86443afd32f9cfeadbab8b942afdf45ad3f8ca8647b8844b405578e46f5",
+    "after": "785532b6e6b01f814d18cf8a19523955998bfd68e5ad3b86396c7b8b8ce25f98",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       135,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "collections",
+       135,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "collections",
+       135,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 137,
+      "after": "922c7954216ccfe7a61def609305ce1dc7c67e225f873f256d30d7a8ee4f404c"
+     },
+     {
+      "path": [
+       "collections",
+       135,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "2aa3c90b9785ed1ac31ec3d5f3433d90c305b0dd5061c5905acbeeef6f18b85b"
+     },
+     {
+      "path": [
+       "collections",
+       135,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        10
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       135,
+       "chapters",
+       0,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "collections",
+       135,
+       "chapters",
+       0,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4a44dc15364204a80fe80e9039455cc1608281820fe2b24f1e5233ade6af1dd5"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 9731,
+      "count": 10,
+      "before": [],
+      "after": "ce9ce414fa7c55d3f0494044a1bc577562b40ab9c3805d5de2473ef3d5cf5a25"
+     },
+     {
+      "path": [
+       "items",
+       0,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5755,
+      "after": "cccdcdb31e1727ba18521a9d9f52c18d19dc658b17a45e45e5efc568aab378af"
+     },
+     {
+      "path": [
+       "items",
+       1,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5702,
+      "after": "070c9d5ce367145768c1d7897fa916a1b37c6eef85e8118268695b1abcef8e28"
+     },
+     {
+      "path": [
+       "items",
+       2,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5696,
+      "after": "1b0fa6c4c967f1c21f9c23ecc41ef8a27528a7be52b29d65d47123f5ac18d5be"
+     },
+     {
+      "path": [
+       "items",
+       4,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5698,
+      "after": "8eef7b3b7db2bf8a7dcce0c554a253394f4787578b2efeed73650218c44f45bf"
+     },
+     {
+      "path": [
+       "items",
+       8,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5694,
+      "after": "7edfa8b7afb20d6de79429e12223cee9fba00847c59da2e1faa6984d024ba562"
+     },
+     {
+      "path": [
+       "items",
+       10,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5692,
+      "after": "1c0a28994f19b94eee4d5bf6b1d0540bff9330f62e4c88398184ccdfff4d12d8"
+     },
+     {
+      "path": [
+       "items",
+       35,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5573,
+      "after": "05a17f01442128f09861359c1d43e1f3828cc1314bcb307185503e63831c7e08"
+     },
+     {
+      "path": [
+       "items",
+       37,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 5406,
+      "after": "7b78859bb616ed3c3411576eb97c0fdef61e0842e685a8eb5e666595ab130d70"
+     },
+     {
+      "path": [
+       "items",
+       69,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4740,
+      "after": "256a1f649084b2fc635c05e6c563ae81a7bc01809814b7ebbfb08fd20446f6d1"
+     },
+     {
+      "path": [
+       "items",
+       117,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4944,
+      "after": "dcc29e4daf71d69ed930fed1226afabff8390db9a6ead22e08392878ffa7d65d"
+     },
+     {
+      "path": [
+       "items",
+       118,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 4294,
+      "after": "320c68a7652ebd0afd027fd6d07517f8b5341ac23f6fce03259f9a0f65114b7b"
+     },
+     {
+      "path": [
+       "items",
+       138,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 494,
+      "after": "ac1270c5058af65025e5b2a3e3014cea69460e7d9f159ae667028e1b6eab433e"
+     },
+     {
+      "path": [
+       "items",
+       140,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 3777,
+      "after": "5450f0a658b52a4b3ecc517d84581bdffb2df2d5245de45bb9c8e78c4418f675"
+     },
+     {
+      "path": [
+       "items",
+       141,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 491,
+      "after": "23e8b0175874e1bb3b4799e13a6634a8eddb456c1b8675b871e07ec09abc0c07"
+     },
+     {
+      "path": [
+       "items",
+       372,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2608,
+      "after": "b171875a25de1c92084c310cc8c323c59668112c2c680f5b161a93041cb7fed0"
+     },
+     {
+      "path": [
+       "items",
+       373,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2590,
+      "after": "cdc86d5bacca35b49d4c518e1a604f8ee3df1cf4e7ac5723a4962a73055bfbe7"
+     },
+     {
+      "path": [
+       "items",
+       386,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2573,
+      "after": "714e65ea2496fbf0e6bd4a2a9c99b282580bb9d2667220c01490d34497ab28f3"
+     },
+     {
+      "path": [
+       "items",
+       2197,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 657,
+      "after": "c22e1a4acbd2d996ff19a852585f9434883c30124f6b118eb9152fe4e5ee7994"
+     },
+     {
+      "path": [
+       "items",
+       2198,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2252,
+      "after": "605e9e90d5370dfd14f2b61f34cbc58c2c9cf5686160cc483a0c5a4b4f421fc9"
+     },
+     {
+      "path": [
+       "items",
+       2199,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2231,
+      "after": "48fe0661615dd0a2fc9cf1b77111613b4c3e7fc857b7bf89e472c233a0b35eb0"
+     },
+     {
+      "path": [
+       "items",
+       2200,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 199,
+      "after": "27badc983df1780b60c2b3fa9d3a19a00e46aac798451f0febdca52920faaddf"
+     },
+     {
+      "path": [
+       "items",
+       2206,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 152,
+      "after": "620c9c332101a5bae955c66ae72268fbcd3972766179522c8deede6a249addb7"
+     },
+     {
+      "path": [
+       "items",
+       2207,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 2222,
+      "after": "fccb6362a9a78e111197c4f93837549f6bffc9c29661d213eefb9d2df6176fd7"
+     },
+     {
+      "path": [
+       "items",
+       2208,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 941,
+      "after": "68e1e435db6ab43fd38ae5df6c6a03b50a5c9c6290f4691e1b670a786c0ebe12"
+     },
+     {
+      "path": [
+       "items",
+       2209,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 143,
+      "after": "5ec1a0c99d428601ce42b407ae9c675e0836a8ba591c8ca6e2a2cf5563d97ff0"
+     },
+     {
+      "path": [
+       "items",
+       3531,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 254,
+      "after": "9556b82499cc0aaf86aee7f0d253e17c61b7ef73d48a295f37d98f08b04ffa7f"
+     },
+     {
+      "path": [
+       "items",
+       3543,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 21,
+      "after": "785f3ec7eb32f30b90cd0fcf3657d388b5ff4297f2f9716ff66e9b69c05ddd09"
+     },
+     {
+      "path": [
+       "items",
+       3609,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 71,
+      "after": "8722616204217eddb39e7df969e0698aed8e599ba62ed2de1ce49b03ade0fede"
+     },
+     {
+      "path": [
+       "items",
+       3610,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 70,
+      "after": "7f2253d7e228b22a08bda1f09c516f6fead81df6536eb02fa991a34bb38d9be8"
+     },
+     {
+      "path": [
+       "items",
+       3630,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 17,
+      "after": "4ec9599fc203d176a301536c2e091a19bc852759b255bd6818810a42c5fed14a"
+     },
+     {
+      "path": [
+       "items",
+       3631,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 10,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "items",
+       3634,
+       "desc"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11031,
+      "after": "80330073182669dbe05d018ab8216d2ca9e38dc0ce80c7d8d3d96997339b9bde"
+     },
+     {
+      "path": [
+       "chapterEdges"
+      ],
+      "kind": "array",
+      "start": 3551,
+      "count": 1,
+      "before": [],
+      "after": "e5191a631c3a1452d03a774861b4b90215a194c906a00895c0d47e5bceb29b9e"
+     },
+     {
+      "path": [
+       "collectionEdges"
+      ],
+      "kind": "array",
+      "start": 726,
+      "count": 1,
+      "before": [],
+      "after": "c7535751172c0a71fd1189b6eca8e8b6f019619387b06571977cc89f9e65d0ab"
+     }
+    ]
+   },
+   "planned.json": {
+    "before": "5f1d626ee1148bb9131891ad9fedbd56e59cd61058334876251fc9b585a189f6",
+    "after": "adc4aa7d20346ab832cddd0727e1b9310835482f4ef1e6d010a306b124e20b97",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "cols",
+       "relig"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 0,
+      "before": [
+       [
+        "1.1",
+        1,
+        8,
+        "What counts as a religion? (contested)",
+        [],
+        2024,
+        14323
+       ],
+       [
+        "1.2",
+        1,
+        8,
+        "Words that do not quite mean “religion”",
+        [
+         "relig-1.1"
+        ],
+        2056,
+        14323
+       ],
+       [
+        "1.3",
+        1,
+        7,
+        "Did colonial rule invent Hinduism? (contested)",
+        [
+         "relig-1.2"
+        ],
+        2088,
+        14302
+       ],
+       [
+        "1.4",
+        1,
+        0,
+        "Al-Bīrūnī describes India",
+        [],
+        2024,
+        14344
+       ],
+       [
+        "1.5",
+        1,
+        14,
+        "Describing without endorsing or debunking",
+        [
+         "relig-1.4"
+        ],
+        2056,
+        14344
+       ],
+       [
+        "1.6",
+        1,
+        0,
+        "A comparison needs a question",
+        [
+         "relig-1.5"
+        ],
+        2088,
+        14344
+       ],
+       [
+        "1.7",
+        1,
+        9,
+        "Parallelomania",
+        [
+         "relig-1.6",
+         "stat-7.5"
+        ],
+        2120,
+        14344,
+        {
+         "y": 1962,
+         "a": "Sandmel"
+        }
+       ],
+       [
+        "1.8",
+        1,
+        8,
+        "The “world religions” list (contested)",
+        [
+         "relig-1.1",
+         "relig-1.3"
+        ],
+        2120,
+        14323
+       ],
+       [
+        "1.9",
+        1,
+        9,
+        "Anthropological Conceptions of Religion",
+        [
+         "relig-1.1",
+         "relig-1.2"
+        ],
+        2088,
+        14323,
+        {
+         "y": 1983,
+         "a": "Asad"
+        }
+       ],
+       [
+        "1.10",
+        1,
+        14,
+        "No tradition speaks with one voice",
+        [
+         "relig-1.5"
+        ],
+        2088,
+        14365
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     }
+    ]
+   }
+  }
+ }
+}
