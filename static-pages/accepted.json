@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "6fe37fb417ab5818c222a7742ddfa3d5371b3de1",
-  "snapshotDigest": "484be2c8533f0072958be36ff3fd1f02be025e3904945c6bd81a5571a2f15fb4",
+  "acceptedCommit": "2c2254efc393eb775b4c554469124ac6cabc3d8d",
+  "snapshotDigest": "9e6944bec70a903c8399fc36c9a34b0a39040f805b1e9eb30d20453f9b5403d7",
   "ids": [
     "acct-1.1",
     "acct-1.2",
@@ -2793,6 +2793,16 @@
     "fa-9.5",
     "fa-9.6",
     "fa-9.7",
+    "film-1.1",
+    "film-1.10",
+    "film-1.2",
+    "film-1.3",
+    "film-1.4",
+    "film-1.5",
+    "film-1.6",
+    "film-1.7",
+    "film-1.8",
+    "film-1.9",
     "fin-1.1",
     "fin-1.10",
     "fin-1.11",
@@ -9998,12 +10008,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "f820e9d646c98f8092e9a1e6ad8446a01f3f527711a52919986b7feeb9961121",
+  "dataDigest": "37ac534a2265b4c18f070135d2f7d316faef66a3c24156a05ca0f48830d78124",
   "sourceReconciliation": {
     "checkedOn": "2026-12-25",
-    "basis": "Source-backed author verification of law-1; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-law1-content.json",
-    "evidenceSha256": "84efe066c1382c8e941704a9dec8e0fa2be7868dcfddd162c5105f62ae4f6d88",
-    "verificationPath": "docs/verification/wave-law1.md"
+    "basis": "Source-backed author verification of film-1; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-film1-content.json",
+    "evidenceSha256": "056a8d12459402a081ab0800cade585fc38ae259baf1714f3e595cdcd5066f64",
+    "verificationPath": "docs/verification/wave-film1.md"
   }
 }
