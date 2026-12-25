@@ -1,0 +1,1062 @@
+{
+ "sourceCommit": "d08398ad5c01d0729ca1007574c92212bbea0ac4",
+ "addedIds": [
+  "sport-1.1",
+  "sport-1.2",
+  "sport-1.3",
+  "sport-1.4",
+  "sport-1.5",
+  "sport-1.6",
+  "sport-1.7",
+  "sport-1.8",
+  "sport-1.9",
+  "sport-1.10",
+  "sport-1.11"
+ ],
+ "bindings": {
+  "static-pages/accepted.json": {
+   "before": "4bf90d83b9808f11cc1874e08648f5795bfb3e433746daeb62048adc4773acd3",
+   "after": "ae13c54e67868383958a4915abf1239a20a11391aefaf2639e8f8f77347c4fce",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "d9cecacf34fd9083713ea1fb404cdebe9a23b7f1",
+     "after": "fb1fea774da8ccb9ccb7e97cece2ffb33a459b82e2c484d4642351dc17db87af"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "94db93c890876c86cd981455959c0620d0d00d4019a42c20c83bc7e243767314",
+     "after": "95f5014371725d97ae8dcbb72f8e5cf6bdfb7a8c4f64c51a27624913cae90519"
+    },
+    {
+     "path": [
+      "ids"
+     ],
+     "kind": "array",
+     "start": 8629,
+     "count": 11,
+     "before": [],
+     "after": "d3c6a67c64a2be588e9adfda81117ff0e556972aa53f19d548be902ac067938a"
+    },
+    {
+     "path": [
+      "dataDigest"
+     ],
+     "kind": "value",
+     "before": "6ff0966fd3848d88d4b8f6de61d1477b83fb2ce82095407864ff1b61e0b80260",
+     "after": "999824b2f5553317f0a1522f7c2531466aaacbf9be423d387b73dff5703ae0df"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "basis"
+     ],
+     "kind": "value",
+     "before": "Source-backed author verification of hist-1; no additional independent review claimed",
+     "after": "77e932d03f377341492d9b7b1ad07e2d2c0fe316811f96a5b863248a45687b8d"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/integration/wave-hist1-content.json",
+     "after": "31ac5d4503b1ed021cc84b1458e4c91af280fa253c0a6dca8fe60ff8233638fe"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidenceSha256"
+     ],
+     "kind": "value",
+     "before": "7291f1708f7b7d65763aa615b91e26ef25eef795461a0f6811f3b3338e603f65",
+     "after": "29a165dadaf723ae8b974c2fbde670231b311d8dcab3b4cd421cc09cc48d7b93"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "verificationPath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-hist1.md",
+     "after": "920da1f9b0e714881441426566ed6165c81f7a99ee9ab643810bbdfb3ef1407e"
+    }
+   ]
+  },
+  "docs/journeys/targets.json": {
+   "before": "43c9c7f5cddf49b4871c3a93c809436e8eef051776f5f227c7ef2d5494ac785e",
+   "after": "6d839fade83d4a9b65db1e74413ae1fa51037eb2c87f19a57418c6ce22de76e1",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "d9cecacf34fd9083713ea1fb404cdebe9a23b7f1",
+     "after": "fb1fea774da8ccb9ccb7e97cece2ffb33a459b82e2c484d4642351dc17db87af"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "94db93c890876c86cd981455959c0620d0d00d4019a42c20c83bc7e243767314",
+     "after": "95f5014371725d97ae8dcbb72f8e5cf6bdfb7a8c4f64c51a27624913cae90519"
+    }
+   ]
+  },
+  "docs/journeys/plans.json": {
+   "before": "95f610c4cc6601980cef5bbcb05f74a400974cfacce84e88f4a6087b59fe931e",
+   "after": "a4093afd4387667b66d5e4e2084ece0e5728698e16405c1e9748905f1b3a159a",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "authorVerification",
+      "contentDigest"
+     ],
+     "kind": "value",
+     "before": "0ebc0c97f21aae58c9c0890171c274a04d694a213fbb45c8c0e00bd6ce4afa3b",
+     "after": "672be5140146fab16bd3dad03fec3197d1465b99f704b75d0ababa25e48c6412"
+    },
+    {
+     "path": [
+      "authorVerification",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-hist1.md",
+     "after": "920da1f9b0e714881441426566ed6165c81f7a99ee9ab643810bbdfb3ef1407e"
+    }
+   ]
+  },
+  "curriculum/introductory.json": {
+   "before": "5cd8a50d136abffa7b66d7f83de386f16882ec88b3273a94706d3fecc2593139",
+   "after": "afb56702dc7452e8e418949bf68ab1c875ed345225f7695a8f09819913e71030",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "94db93c890876c86cd981455959c0620d0d00d4019a42c20c83bc7e243767314",
+     "after": "95f5014371725d97ae8dcbb72f8e5cf6bdfb7a8c4f64c51a27624913cae90519"
+    }
+   ]
+  },
+  "program/deeper-routes.json": {
+   "before": "b6a1c54f46d7b4028285a904a2f92c0036de473157faf9193fbc02d881e77fcd",
+   "after": "da45e301a929961fa389f99fd5cdeec85bbc92aea4a99f9dbaa2460c402df604",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "94db93c890876c86cd981455959c0620d0d00d4019a42c20c83bc7e243767314",
+     "after": "95f5014371725d97ae8dcbb72f8e5cf6bdfb7a8c4f64c51a27624913cae90519"
+    },
+    {
+     "path": [
+      "introductorySha256"
+     ],
+     "kind": "value",
+     "before": "5cd8a50d136abffa7b66d7f83de386f16882ec88b3273a94706d3fecc2593139",
+     "after": "c09b9e5dabf75652f2fc0ed5aa8fe8eee3dfb71ff08819b63886e3be2ee6d0d3"
+    }
+   ]
+  }
+ },
+ "data": {
+  "before": "6ff0966fd3848d88d4b8f6de61d1477b83fb2ce82095407864ff1b61e0b80260",
+  "after": "540e28e73a6458d617acb13d949a484f7d1dc1ba14d27062a2a5d337fbe5fb08",
+  "files": {
+   "col/sport.json": {
+    "before": "5044615224e1bd65ede9b3804bdb7445775d83dc8f46f197bea7661cac82858a",
+    "after": "8a07861a006bfde8cfc521847d1d2ff43ee7ff5a5975f9d60bbf9b3045ec0ead",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "sport-1.1"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Take golf, chess, tag and a day at work, and switch off one part at a time: the goal, the limited means, the rules that limit them, the wish to play. Decide each time whether a game is left, and find the case that splits your classmates."
+       ]
+      ],
+      "after": "e4ab35582406d6c1ca0fadaab474ff3a37aad535fd779938b4571e3bf3c79cc1"
+     },
+     {
+      "path": [
+       "sport-1.1"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "3c5bb7215e52c91fe9a3385cfe82cde2db82086586d3c90df08718c461c8d918"
+     },
+     {
+      "path": [
+       "sport-1.1",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 3,
+      "before": [
+       "SEP Sport §1.1"
+      ],
+      "after": "4bcd83e9c59b8f8bcf6f53f58a4a53d7fb3178c9ad095fba22d3d09bb6e1317f"
+     },
+     {
+      "path": [
+       "sport-1.2"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Run Suits’ argument as a test bench. Feed his definition ordinary cases and awkward ones, such as a race where one runner cuts across the infield, and mark where it says yes when you would say no."
+       ]
+      ],
+      "after": "84275c9d711e9ec3f13d88eae7dffe61e5a3f607c55106431f17c0a2b1c4bfce"
+     },
+     {
+      "path": [
+       "sport-1.2"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "b9d77187428faa1d9d5c57e95d2710ae4ef44dc6468a17b9327a5232be34ad75"
+     },
+     {
+      "path": [
+       "sport-1.2",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "SEP Sport §1.1"
+      ],
+      "after": "b990094602e847f99de9a6ef917e55ed5c0e2d6cb3213011d9f657ead7ec8b12"
+     },
+     {
+      "path": [
+       "sport-1.3"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Sort real clauses from the laws of football, chess and kabaddi into two trays: those without which the game would not exist, and those that only keep order. Then delete one from each tray and play a few simulated turns."
+       ]
+      ],
+      "after": "e689ff8b0fd279bea67065e6f41e04973b75b2885aea7eb00c0892f3117b565e"
+     },
+     {
+      "path": [
+       "sport-1.3"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "92c300a8d19e051eb6b58193a9b3b2282f51c8a4b7bd08663a45c0a15dd5055c"
+     },
+     {
+      "path": [
+       "sport-1.3",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "SEP Sport §1.1"
+      ],
+      "after": "173f87197d37a5b0aab90a31875a626929f2c851c7126743373fb7755bc4ff12"
+     },
+     {
+      "path": [
+       "sport-1.4"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Set sliders for bodily skill, contest, rules and a governing body, and watch chess, breaking, esports, mountaineering and yoga cross your border. Compare your line with three published ones: every line leaves somebody out."
+       ]
+      ],
+      "after": "3644ad40ced7010c99f4e0a8c7a97992d62fb8891f7697c852f5dfb1b884e2ee"
+     },
+     {
+      "path": [
+       "sport-1.4"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "995bd96a02df9d57bfdf866835536b8524326388e0d2eff1cf13658994e94999"
+     },
+     {
+      "path": [
+       "sport-1.4",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 7,
+      "before": [
+       "SEP Sport §1.1"
+      ],
+      "after": "82ce2f2132b7d1db5d7c420afe603730c8ac25bfa197bf74938b52f320f71e5a"
+     },
+     {
+      "path": [
+       "sport-1.5"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Place thirty games on Caillois’ four corners: agôn, alea, mimicry and ilinx. Then add dice to a contest or a mask to a race, and see how far the point moves and which corner stays empty in your own childhood."
+       ]
+      ],
+      "after": "3ecdf8a8d8feae1aa784927a79484977d4bca5155036c79a34010fb3ce4266d2"
+     },
+     {
+      "path": [
+       "sport-1.5"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "381f0f2f9dfb97e00bf9f094cabd20be51335a0d2cc504f8db03ed444b06534b"
+     },
+     {
+      "path": [
+       "sport-1.5",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 3,
+      "before": [
+       "Caillois, Man, Play and Games"
+      ],
+      "after": "f7631e4eb7c5737ef8fabdb5081546c711e1a38fe7db22db247f59a76d779a22"
+     },
+     {
+      "path": [
+       "sport-1.6"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Hold Huizinga’s five marks of play against a law court, a carnival, a stock exchange, a professional match and two wrestling puppies. Tick each mark, count, and judge whether the idea explains much or simply fits everything."
+       ]
+      ],
+      "after": "b5e8f22926c9132f65cbd07b08376190e362627b4e8580cc2436cbb48a7da631"
+     },
+     {
+      "path": [
+       "sport-1.6"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "6e7850cdc02568628b86f6a040ccc1be2526d5e8fa63c6d594835fc42f6069bc"
+     },
+     {
+      "path": [
+       "sport-1.6",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 3,
+      "before": [
+       "Huizinga, Homo Ludens"
+      ],
+      "after": "22e1dbe7b2c80010f2782b627ca6dfcec9cd6406706731b10ec26016fff03714"
+     },
+     {
+      "path": [
+       "sport-1.7"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Sort unlabelled pitches and courts from around the world by who may go where and who may touch the object. The families appear, and so do the misfits: kabaddi, sumō and climbing refuse every tray."
+       ]
+      ],
+      "after": "24effe11c677a8217fbdc292d55354ad2fa98a0c8510eef3cd8edbec7421f4f5"
+     },
+     {
+      "path": [
+       "sport-1.7"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "72472b4cf75e6e0a6bd8e97c59bead5169d2a0d0244a5a8746126506d5bc1209"
+     },
+     {
+      "path": [
+       "sport-1.7",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Almond 1986"
+      ],
+      "after": "ffaf430e55351d036c2d5f3ae86051fe30087435790a9859d9b133f2e55209ab"
+     },
+     {
+      "path": [
+       "sport-1.8"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Rule on five awkward moments, such as a quick goal while a rival lies hurt or a mistake the rule book forgot, first by the letter, then by custom, then by what the game is meant to test. Change one fact at a time and find the moment where the three judges part."
+       ]
+      ],
+      "after": "8e267fb8b8a2abe1869c647ff1e8776c3d065c8a23f2b4a114551a9370ee4264"
+     },
+     {
+      "path": [
+       "sport-1.8"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "d945a332994322d8dad7e001f2e16aa7ddea17c51ded2afc959dc63268ca1319"
+     },
+     {
+      "path": [
+       "sport-1.8",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 3,
+      "count": 6,
+      "before": [],
+      "after": "af7e9ba2c5365c02c34ff4fbfe633da5817bafab9984c4cf7be4e67136a420c5"
+     },
+     {
+      "path": [
+       "sport-1.9"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Compare chalk plans of marelle, rayuela, amarelinha, piko and tiào fángzi. Strip each to its squares and moves, draw the graph beneath, and find which differences change the play and which change only the picture."
+       ]
+      ],
+      "after": "41a42147e02b8081b0a791f6557ecb02056612aaa59f83097d5440b28c4bbf63"
+     },
+     {
+      "path": [
+       "sport-1.9"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "bf18de5e12ff71f88ff929960a4b1df4aab6a860614869117bfc2651ce90db43"
+     },
+     {
+      "path": [
+       "sport-1.9",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 1,
+      "count": 5,
+      "before": [],
+      "after": "a1004a069de86ca238a87428dabcc6b0a3c3bcb57ed560f3da046386accd5e5b"
+     },
+     {
+      "path": [
+       "sport-1.10"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Rebuild the 1959 tables that link games of skill, chance and strategy to the kind of society that plays them. Recode doubtful cases, merge related societies, and see how much of the pattern lives on."
+       ]
+      ],
+      "after": "c29edac6ae257ad7ffba893dacae97c4c669de66ab4ebae87d15ab226a32dc32"
+     },
+     {
+      "path": [
+       "sport-1.10"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 2,
+      "before": [],
+      "after": "f1667a4b43b8d7e7a168c9e2fdb96aef30879799f106503f351e07dbfad2c92d"
+     },
+     {
+      "path": [
+       "sport-1.10",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 1,
+      "count": 4,
+      "before": [],
+      "after": "7f1215a1d5bb2e3f81973c497a57be7407f60cbdf3cc4ec9109b93544786f87d"
+     },
+     {
+      "path": [
+       "sport-1.11"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Drag gymnastics, diving, a long rally, a chess mate and a scrappy one-goal win along two scales: how much beauty counts for the result, and how much it matters to you. Swap the scoring rules and see whether judged and measured sports change places."
+       ]
+      ],
+      "after": "4193476adb2e72ee016a0e13c673926a5a1a5af3afe0ec1f62772f6d308eaf53"
+     },
+     {
+      "path": [
+       "sport-1.11"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "4a1f34f590f100ad8dd1bba8ef21300013586ea97215c91d66837b85672d11e8"
+     },
+     {
+      "path": [
+       "sport-1.11",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 1,
+      "count": 6,
+      "before": [],
+      "after": "e4e5a1b078a0ad32ebf5fc060b3be6b162435f7d46a54073005c3fb9a56e3f12"
+     },
+     {
+      "path": [
+       "_ch",
+       "1"
+      ],
+      "kind": "value",
+      "before": "Before anyone can win, people must agree to play. This chapter takes games apart: their goals, their rules, their fields and the spirit in which they are entered. It asks where play ends and sport begins, and it treats that border as an open question. The reader changes single rules, judges hard cases and sees which games survive.",
+      "after": "62433243156cf9ae4aa975ae290cc1d63d94250ca467371140b0d114345c184b"
+     }
+    ]
+   },
+   "home.json": {
+    "before": "b4bc6a7acb966559a318367ee0886a8d239bd826700683887f19b210a384cbfd",
+    "after": "4daa1a039995ae199b9cb9dca4131004e2f6a17f7809c3e718d7542ab3fa0040",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       119,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "collections",
+       119,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "collections",
+       119,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 143,
+      "after": "dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6"
+     },
+     {
+      "path": [
+       "collections",
+       119,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "a0982df08518b9652a88ce154d1479b649d11c98f452557cb3aa40b92dd24889"
+     },
+     {
+      "path": [
+       "collections",
+       119,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        11
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       119,
+       "chapters",
+       0,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "collections",
+       119,
+       "chapters",
+       0,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11107,
+      "after": "d865ced9f5605e91f538012560352696f82d722e3ae44ad6e7881e30471a78a6"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 571,
+      "count": 2,
+      "before": [],
+      "after": "a82a2130cab5d09be8b81d03880e9aaea1332fb6c88d6637d73d4d45bfd0018c"
+     },
+     {
+      "path": [
+       "planned"
+      ],
+      "kind": "array",
+      "start": 1086,
+      "count": 0,
+      "before": [
+       {
+        "id": "sport-1.2",
+        "col": "sport",
+        "c": 1,
+        "num": "1.2",
+        "kind": "Paper",
+        "name": "What Is a Game?",
+        "deps": [
+         "sport-1.1"
+        ],
+        "planned": true,
+        "yr": 1967,
+        "au": "Suits",
+        "intro": [
+         "sport-1.1"
+        ]
+       },
+       {
+        "id": "sport-1.10",
+        "col": "sport",
+        "c": 1,
+        "num": "1.10",
+        "kind": "Paper",
+        "name": "Games in Culture",
+        "deps": [
+         "sport-1.5"
+        ],
+        "planned": true,
+        "yr": 1959,
+        "au": "Roberts et al."
+       }
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "home",
+       "itemCount"
+      ],
+      "kind": "value",
+      "before": 9655,
+      "after": "4506cf8abcffb70470dc469efa2e3bcc6b24dc369f6a616f96b8f22dcbf5698a"
+     },
+     {
+      "path": [
+       "home",
+       "vizCount"
+      ],
+      "kind": "value",
+      "before": 9592,
+      "after": "091943436a6273fb665375735e716ba2d5c12fac19c232df2e27e5e023735a81"
+     },
+     {
+      "path": [
+       "home",
+       "edgeCount"
+      ],
+      "kind": "value",
+      "before": 17937,
+      "after": "690ef8482b21fa77fdf533db95daa5559db82ef7106ee5514dd0cbff9efeb769"
+     }
+    ]
+   },
+   "index.json": {
+    "before": "a4c3217b1d5f1c43dd7e8c160c2c164d32b66d5e0cc3292ad74af5983f8d75bc",
+    "after": "5cb91c11c96f3656b6fbe41c8af9c7181790bdfefc3feadcbc27a3f7406b6eea",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       119,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "collections",
+       119,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "collections",
+       119,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 143,
+      "after": "dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6"
+     },
+     {
+      "path": [
+       "collections",
+       119,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "a0982df08518b9652a88ce154d1479b649d11c98f452557cb3aa40b92dd24889"
+     },
+     {
+      "path": [
+       "collections",
+       119,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        11
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       119,
+       "chapters",
+       0,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "collections",
+       119,
+       "chapters",
+       0,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 8950,
+      "count": 11,
+      "before": [],
+      "after": "d99fc136d464f1e17c8bca81bb02c2c966199b4488ce785bd103b8bc353b90ae"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11107,
+      "after": "d865ced9f5605e91f538012560352696f82d722e3ae44ad6e7881e30471a78a6"
+     }
+    ]
+   },
+   "planned.json": {
+    "before": "c0d71d859a5a001f938db3729d429ebb9a9b3041f7dd71b311fd9a305d8b1738",
+    "after": "792728f9cfa541273a2b820cf6f4aac636ca4ce24c481199ea57aeecb8ad3978",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "cols",
+       "sport"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 0,
+      "before": [
+       [
+        "1.1",
+        1,
+        8,
+        "Four parts of a game: goal, means, rules, attitude",
+        [],
+        6996,
+        11854
+       ],
+       [
+        "1.2",
+        1,
+        9,
+        "What Is a Game?",
+        [
+         "sport-1.1"
+        ],
+        7028,
+        11833,
+        {
+         "y": 1967,
+         "a": "Suits",
+         "i": [
+          "sport-1.1"
+         ]
+        }
+       ],
+       [
+        "1.3",
+        1,
+        8,
+        "Rules that create a game, rules that tidy it",
+        [
+         "sport-1.1"
+        ],
+        7028,
+        11854
+       ],
+       [
+        "1.4",
+        1,
+        7,
+        "Where does sport begin? (contested)",
+        [
+         "sport-1.1",
+         "sport-1.3"
+        ],
+        7060,
+        11823
+       ],
+       [
+        "1.5",
+        1,
+        8,
+        "Contest, chance, make-believe and dizziness",
+        [
+         "sport-1.1"
+        ],
+        7028,
+        11875
+       ],
+       [
+        "1.6",
+        1,
+        7,
+        "Play is older than culture (Huizinga, contested)",
+        [
+         "sport-1.5"
+        ],
+        7060,
+        11886
+       ],
+       [
+        "1.7",
+        1,
+        8,
+        "Four families of sport: invade, net, target, strike",
+        [
+         "sport-1.3"
+        ],
+        7060,
+        11802
+       ],
+       [
+        "1.8",
+        1,
+        7,
+        "Letter, custom or point: what binds players? (debated)",
+        [
+         "sport-1.3"
+        ],
+        7060,
+        11844
+       ],
+       [
+        "1.9",
+        1,
+        8,
+        "Hopscotch: one skeleton, many street games",
+        [
+         "sport-1.3"
+        ],
+        7060,
+        11865
+       ],
+       [
+        "1.10",
+        1,
+        9,
+        "Games in Culture",
+        [
+         "sport-1.5"
+        ],
+        7060,
+        11907,
+        {
+         "y": 1959,
+         "a": "Roberts et al."
+        }
+       ],
+       [
+        "1.11",
+        1,
+        7,
+        "Is sport an art? (debated)",
+        [
+         "sport-1.4",
+         "sport-1.8"
+        ],
+        7092,
+        11854
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     }
+    ]
+   }
+  }
+ }
+}

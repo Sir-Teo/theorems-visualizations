@@ -1,0 +1,26 @@
+{
+  "checkedOn": "2026-12-25",
+  "sourceCommit": "d08398ad5c01d0729ca1007574c92212bbea0ac4",
+  "baseManifestSha256": "4bf90d83b9808f11cc1874e08648f5795bfb3e433746daeb62048adc4773acd3",
+  "retainedIdeas": 9655,
+  "addedIdeas": 11,
+  "mergedIdeas": 9666,
+  "addedIds": [
+    "sport-1.1",
+    "sport-1.2",
+    "sport-1.3",
+    "sport-1.4",
+    "sport-1.5",
+    "sport-1.6",
+    "sport-1.7",
+    "sport-1.8",
+    "sport-1.9",
+    "sport-1.10",
+    "sport-1.11"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "a876cb50a29ee5422ddab91b6d82b763c1f2682e9ef23815fab020887365bd69",
+  "dataDigest": "540e28e73a6458d617acb13d949a484f7d1dc1ba14d27062a2a5d337fbe5fb08",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}
