@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "de0c9647e27684e89995e31f5b2d8daf531ad652",
-  "snapshotDigest": "f533ac232c9eddad51a7ef2822a85f83b9e2b8e62b8633b3c7621ac5ee762a93",
+  "acceptedCommit": "23fc1986e2f96a91db787a623168a21d39830c06",
+  "snapshotDigest": "6cf9b05386a43848b7193cf335758e66275cf3a0b997aad06ac0a189ffe3f949",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -1779,6 +1779,19 @@
     "deep-7.7",
     "deep-7.8",
     "deep-7.9",
+    "deep-8.1",
+    "deep-8.10",
+    "deep-8.11",
+    "deep-8.12",
+    "deep-8.13",
+    "deep-8.2",
+    "deep-8.3",
+    "deep-8.4",
+    "deep-8.5",
+    "deep-8.6",
+    "deep-8.7",
+    "deep-8.8",
+    "deep-8.9",
     "demo-1.1",
     "demo-1.10",
     "demo-1.2",
@@ -9875,12 +9888,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "b4bcbb92bb77132633c898491cead0244ffbec908fc6d36c9b340a4c40cca8d3",
+  "dataDigest": "1e34900b8fc4ed69415ddf29e330f5b5f164a608da000ce988627e9cdd4bf677",
   "sourceReconciliation": {
     "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of ling-9; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-ling9-content.json",
-    "evidenceSha256": "1d683e5fbd8a640982079b3cb1a7caa5ec322951a05b2797a20f38fba8a11380",
-    "verificationPath": "docs/verification/wave-ling9.md"
+    "basis": "Source-backed author verification of deep-8; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-deep8-content.json",
+    "evidenceSha256": "a2ead4af852ab9b30e96d182fc40d201c06d1c8da8b70269646dc030a8b882b0",
+    "verificationPath": "docs/verification/wave-deep8.md"
   }
 }
