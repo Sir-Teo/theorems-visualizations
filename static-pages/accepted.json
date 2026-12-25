@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "5cb9e65a1b99dcb48bf2e24fcfa37bf2bba0ba59",
-  "snapshotDigest": "171b946994f1a43f11c67822210da0c3131023597cb610692754e4c0194c52b2",
+  "acceptedCommit": "208ff06d8669238dccbb9b9d3d58547bf7a103f4",
+  "snapshotDigest": "3019d937ae95dcd5237c870993f1ba8d35fa57d1f541af9426d923afa2cd8399",
   "ids": [
     "aero-1.1",
     "aero-1.2",
@@ -443,6 +443,18 @@
     "algo-9.7",
     "algo-9.8",
     "algo-9.9",
+    "anthro-1.1",
+    "anthro-1.10",
+    "anthro-1.11",
+    "anthro-1.12",
+    "anthro-1.2",
+    "anthro-1.3",
+    "anthro-1.4",
+    "anthro-1.5",
+    "anthro-1.6",
+    "anthro-1.7",
+    "anthro-1.8",
+    "anthro-1.9",
     "arch-1.1",
     "arch-1.2",
     "arch-1.3",
@@ -9898,12 +9910,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "706844cef49ab8f26e4914a7c2d92e58c31ddbd144d6a75357c5115bf03f59b0",
+  "dataDigest": "2b9722f19ecbc817274292f68788ae55c06605d11809aafd40d1367d38953939",
   "sourceReconciliation": {
-    "checkedOn": "2026-12-24",
-    "basis": "Source-backed author verification of dist-7; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-dist7-content.json",
-    "evidenceSha256": "344871597a1125256edb1ccacdff9ab19c60a1399423435a15b081c70116bae7",
-    "verificationPath": "docs/verification/wave-dist7.md"
+    "checkedOn": "2026-12-25",
+    "basis": "Source-backed author verification of anthro-1; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-anthro1-content.json",
+    "evidenceSha256": "184bc738b7a4276ded3a9095a29a9d93f4452b83a434e50f81d69802ae46efea",
+    "verificationPath": "docs/verification/wave-anthro1.md"
   }
 }

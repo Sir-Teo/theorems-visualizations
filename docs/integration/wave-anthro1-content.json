@@ -1,0 +1,27 @@
+{
+  "checkedOn": "2026-12-25",
+  "sourceCommit": "208ff06d8669238dccbb9b9d3d58547bf7a103f4",
+  "baseManifestSha256": "207163ba85e31b1d7e6829387b9e3776045f282ae5a723b51482382e04103e8e",
+  "retainedIdeas": 9588,
+  "addedIdeas": 12,
+  "mergedIdeas": 9600,
+  "addedIds": [
+    "anthro-1.1",
+    "anthro-1.2",
+    "anthro-1.3",
+    "anthro-1.4",
+    "anthro-1.5",
+    "anthro-1.6",
+    "anthro-1.7",
+    "anthro-1.8",
+    "anthro-1.9",
+    "anthro-1.10",
+    "anthro-1.11",
+    "anthro-1.12"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "3019d937ae95dcd5237c870993f1ba8d35fa57d1f541af9426d923afa2cd8399",
+  "dataDigest": "2b9722f19ecbc817274292f68788ae55c06605d11809aafd40d1367d38953939",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}
