@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "2c2254efc393eb775b4c554469124ac6cabc3d8d",
-  "snapshotDigest": "9e6944bec70a903c8399fc36c9a34b0a39040f805b1e9eb30d20453f9b5403d7",
+  "acceptedCommit": "ca70057ccd2a29cbca2e3cf5a5bce8fecda6c9af",
+  "snapshotDigest": "51606ef1ff920edaba7e179290bb7f0565bf7b9f617e12aeb556a0c896c0d0a9",
   "ids": [
     "acct-1.1",
     "acct-1.2",
@@ -1549,6 +1549,15 @@
     "cplx-7.7",
     "cplx-7.8",
     "cplx-7.9",
+    "craft-1.1",
+    "craft-1.2",
+    "craft-1.3",
+    "craft-1.4",
+    "craft-1.5",
+    "craft-1.6",
+    "craft-1.7",
+    "craft-1.8",
+    "craft-1.9",
     "crypto-1.1",
     "crypto-1.10",
     "crypto-1.11",
@@ -10008,12 +10017,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "37ac534a2265b4c18f070135d2f7d316faef66a3c24156a05ca0f48830d78124",
+  "dataDigest": "3b5fd757f827ea36498594a635fff3cf8f87c9897848c4ca3d85a887ec339a5f",
   "sourceReconciliation": {
     "checkedOn": "2026-12-25",
-    "basis": "Source-backed author verification of film-1; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-film1-content.json",
-    "evidenceSha256": "056a8d12459402a081ab0800cade585fc38ae259baf1714f3e595cdcd5066f64",
-    "verificationPath": "docs/verification/wave-film1.md"
+    "basis": "Source-backed author verification of craft-1; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-craft1-content.json",
+    "evidenceSha256": "07606af3bf958e247390b044d9fcfc2a78b768423db36400fe0528adb30b0cdd",
+    "verificationPath": "docs/verification/wave-craft1.md"
   }
 }

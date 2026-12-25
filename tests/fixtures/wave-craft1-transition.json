@@ -1,0 +1,921 @@
+{
+ "sourceCommit": "ca70057ccd2a29cbca2e3cf5a5bce8fecda6c9af",
+ "addedIds": [
+  "craft-1.1",
+  "craft-1.2",
+  "craft-1.3",
+  "craft-1.4",
+  "craft-1.5",
+  "craft-1.6",
+  "craft-1.7",
+  "craft-1.8",
+  "craft-1.9"
+ ],
+ "bindings": {
+  "static-pages/accepted.json": {
+   "before": "87f76589cd9452ea1ca67bef93cbdab3d8cab1149cdfb92b701c0b23a222b827",
+   "after": "04203854aa0129fab824a8a15e3dc82869214f702b257d368e270621de9c50ee",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "2c2254efc393eb775b4c554469124ac6cabc3d8d",
+     "after": "9465f62940ec26748333623ed22f53124e56bdd7b6fd7f609b3018c3103edbf8"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "9e6944bec70a903c8399fc36c9a34b0a39040f805b1e9eb30d20453f9b5403d7",
+     "after": "310381d2274165dc0f607a5f8153ca2d5a6f5ec0bb0f671c18f949f3ab3cca51"
+    },
+    {
+     "path": [
+      "ids"
+     ],
+     "kind": "array",
+     "start": 1546,
+     "count": 9,
+     "before": [],
+     "after": "22c2859b72bf9149cee3638cfec86a9d334042e0ef186bba85b274d74f78aa95"
+    },
+    {
+     "path": [
+      "dataDigest"
+     ],
+     "kind": "value",
+     "before": "37ac534a2265b4c18f070135d2f7d316faef66a3c24156a05ca0f48830d78124",
+     "after": "1fcdde772bfc3ca90af3ec0149520fd287b2946a42e2a816e70e66561f70d77a"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "basis"
+     ],
+     "kind": "value",
+     "before": "Source-backed author verification of film-1; no additional independent review claimed",
+     "after": "cc728da9139bd514bba0f5cf32be29a83e80593bd4f3494776d0ab8abdd296e2"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/integration/wave-film1-content.json",
+     "after": "351ca4fd30cd4cb550c7af185a439b3d5d7c41304034ef8ef8cefb337b787739"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidenceSha256"
+     ],
+     "kind": "value",
+     "before": "056a8d12459402a081ab0800cade585fc38ae259baf1714f3e595cdcd5066f64",
+     "after": "76aefc0be20162e43e3ccb18502b6c9f119c2c23fefde2deb1cc1096d74167f7"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "verificationPath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-film1.md",
+     "after": "56801b7a5cf68537af01d04720113a58ada22797b1f04c589be0856dc170f283"
+    }
+   ]
+  },
+  "docs/journeys/targets.json": {
+   "before": "8ec70b51aa4965d8a542a5370f37d33fca6c87ea71910a32b7e2e3147baa7e8d",
+   "after": "a68910022c91c858011714ad11c22bf6172218f08bb4c7f4e07d849c2439636c",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "2c2254efc393eb775b4c554469124ac6cabc3d8d",
+     "after": "9465f62940ec26748333623ed22f53124e56bdd7b6fd7f609b3018c3103edbf8"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "9e6944bec70a903c8399fc36c9a34b0a39040f805b1e9eb30d20453f9b5403d7",
+     "after": "310381d2274165dc0f607a5f8153ca2d5a6f5ec0bb0f671c18f949f3ab3cca51"
+    }
+   ]
+  },
+  "docs/journeys/plans.json": {
+   "before": "3bba9b78b10c407add66834fddea216a235b8a02a2a62ae49a24b23e32b35469",
+   "after": "359e6aed5531bb1a7f4b3c5d235c479bf2664d040b132b2cc40ce4a15a20f94f",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "authorVerification",
+      "contentDigest"
+     ],
+     "kind": "value",
+     "before": "d1675422b2560d6376afa18c38687b35a4dd192e008deb37414bd66b3b79c581",
+     "after": "b906701902de5d668f75fd28a66b3ea671cd953aed20edf6c61dea15e8da11a4"
+    },
+    {
+     "path": [
+      "authorVerification",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-film1.md",
+     "after": "56801b7a5cf68537af01d04720113a58ada22797b1f04c589be0856dc170f283"
+    }
+   ]
+  },
+  "curriculum/introductory.json": {
+   "before": "1022f4ba39f91ea19171337bb23a203821dd17cfe329f9b754dde91e9b071994",
+   "after": "e7a764ebc3b6c86107b4542933283cb8fc6e159d641378c3aad5fb72b235c086",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "9e6944bec70a903c8399fc36c9a34b0a39040f805b1e9eb30d20453f9b5403d7",
+     "after": "310381d2274165dc0f607a5f8153ca2d5a6f5ec0bb0f671c18f949f3ab3cca51"
+    }
+   ]
+  },
+  "program/deeper-routes.json": {
+   "before": "a63b5259f86f9a19626965b81dbf3a05727148132d5b2eb99e2e1c6753d46a5f",
+   "after": "4aa537f3d118b248c166173cbc115599c1077d6f69169dbfc88f2831a0e02635",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "9e6944bec70a903c8399fc36c9a34b0a39040f805b1e9eb30d20453f9b5403d7",
+     "after": "310381d2274165dc0f607a5f8153ca2d5a6f5ec0bb0f671c18f949f3ab3cca51"
+    },
+    {
+     "path": [
+      "introductorySha256"
+     ],
+     "kind": "value",
+     "before": "1022f4ba39f91ea19171337bb23a203821dd17cfe329f9b754dde91e9b071994",
+     "after": "cd2b6176cba6b566b40fd07f89338c55f75dd6a85fec43e25b1847b451421dff"
+    }
+   ]
+  }
+ },
+ "data": {
+  "before": "37ac534a2265b4c18f070135d2f7d316faef66a3c24156a05ca0f48830d78124",
+  "after": "3b5fd757f827ea36498594a635fff3cf8f87c9897848c4ca3d85a887ec339a5f",
+  "files": {
+   "col/craft.json": {
+    "before": "1d244b5792a0038bc22dec30f8dcb51dec42fc729a2d6c2038488a40f496d81b",
+    "after": "e5e89faa1eaa27f779c4af09cc9f7ec8685ebc26748e4b953af0570378a8cb1e",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "craft-1.1"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Turn an unlabelled object and mark the traces you see: throwing rings, a seam, a saw line, wear. Each mark rules some ways of making in or out. Then compare your reading with the museum record."
+       ]
+      ],
+      "after": "08e68a1b5753b2fcdf68d6493a4ccaa4392e414e91baac1ca4a4096204215790"
+     },
+     {
+      "path": [
+       "craft-1.1"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 2,
+      "before": [],
+      "after": "94f81c7f531c28af6cee02850c22074fca1fa1c8054f0a57b392f5cd25691ab3"
+     },
+     {
+      "path": [
+       "craft-1.1",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Adamson, introduction"
+      ],
+      "after": "13b411963a23171cad448f87c5cf153b3c6111e9d11d94794c04de20e6b2a968"
+     },
+     {
+      "path": [
+       "craft-1.2"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Make the same cup by carving, coiling, hammering and stave-building. Compare waste, time, joints and weak spots, and find which material refuses which way."
+       ]
+      ],
+      "after": "638d5ccd6ca16f263094af70d2fe310cd608c31ea3a67d1602ced94f575df884"
+     },
+     {
+      "path": [
+       "craft-1.2"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 2,
+      "before": [],
+      "after": "f3e30e17bd1ae3cfda49c63d843b2bd4cf34436397fadac95851c6932531ac29"
+     },
+     {
+      "path": [
+       "craft-1.2",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "McCreight, “Shaping”"
+      ],
+      "after": "ccb0f156fc181918b03aa40cf193a24dd43fb386974e9357870f4702dae3059c"
+     },
+     {
+      "path": [
+       "craft-1.3"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Cut a line freehand, along a ruler and in a jig. The spread of errors shrinks at each step while the freedom to change course goes. Place twelve real tools on the scale and defend your order."
+       ]
+      ],
+      "after": "13ea29df3d804f5f8ff873aca3f6204e589e7b487640b6334d3c8abb7608f195"
+     },
+     {
+      "path": [
+       "craft-1.3"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "7eb74d3f66a96b755d9b0d932c7eed84f976841f3535f81114f8613b357f7bc1"
+     },
+     {
+      "path": [
+       "craft-1.3",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Pye, The Nature and Art of Workmanship",
+       "Adamson"
+      ],
+      "after": "e12e011035da0453030d2a46458a6d8e3b2933be7fa630c340607eb715fa3d74"
+     },
+     {
+      "path": [
+       "craft-1.4"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Lay out a box with only a hand span, a knotted string and dividers, then change the hand. Every size changes but the fit stays. Find out when such a workshop fails: two makers, one joint."
+       ]
+      ],
+      "after": "136ec94583886c3f60b978628e752e090f397d561bd153725f09175afb366f1b"
+     },
+     {
+      "path": [
+       "craft-1.4"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 2,
+      "before": [],
+      "after": "90269832a1e0c4ed8cc73094a2e64f23a5fe2bee81edb1edbcd58cfa3f6732d6"
+     },
+     {
+      "path": [
+       "craft-1.4",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "Hoadley"
+      ],
+      "after": "2872d8ee91e46ab7a9dea58a40dafd2f4b610d073f0e4ba0cf9e9cd9ef4d2266"
+     },
+     {
+      "path": [
+       "craft-1.5"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Drag the steps of a jug, a shirt and a chair into an order. Swapped steps show their price: a handle cracks, a seam is trapped. Mark the last moment at which each mistake can still be undone."
+       ]
+      ],
+      "after": "70e9c9b9c5a584d4ef27aa90902598c8074cffb20d8dae095456a73c3e99e9f5"
+     },
+     {
+      "path": [
+       "craft-1.5"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 2,
+      "before": [],
+      "after": "c290158b90831a769a774f6499448b93fccb6d7273cc86a4bab8b3a84e5c7bf9"
+     },
+     {
+      "path": [
+       "craft-1.5",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "Binns, ch. VIII–XVII"
+      ],
+      "after": "84b3d635e36cd2fd87662e468a5efc8b7d0622e9285fd2062d6ac0c135c82615"
+     },
+     {
+      "path": [
+       "craft-1.6"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Plan six test tiles or six swatches to find why a batch failed. Change two things at once and the answer stays open; change one and it closes. Then try a grid that tests two causes together."
+       ]
+      ],
+      "after": "0faebfbf3bae855aaef5a230209f170a2864d929b42bb8be99192c0d3191e161"
+     },
+     {
+      "path": [
+       "craft-1.6"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 2,
+      "before": [],
+      "after": "edd6b3cdc086bec2bd5b5f01e093c0a08615bb6c6b2328c2f879a0efcf3cb061"
+     },
+     {
+      "path": [
+       "craft-1.6",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Rhodes, on testing"
+      ],
+      "after": "faee61c53054f4020e8f1cdc2379690683474d563b7ec583b06a318566d10c06"
+     },
+     {
+      "path": [
+       "craft-1.7"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Sort real museum pieces: clay with false rivets, stone with carved lashings, plastic with stitched seams. For each, decide whether the borrowed detail still does a job, then remove it and test the object."
+       ]
+      ],
+      "after": "0703b7521e9bee791dc3e7c0963fe2ad482df8c1c19f955e922f2d026a8dbd4d"
+     },
+     {
+      "path": [
+       "craft-1.7"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "d2ceb4da7211aa2eff2a3cd3465bcb56c817ebacb85fc10ccbce580078c60fd5"
+     },
+     {
+      "path": [
+       "craft-1.7",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 1,
+      "count": 7,
+      "before": [],
+      "after": "a0cbb30cdf30137387207fd13148b33abf1594e0ea93c47a1906617fe2480cc0"
+     },
+     {
+      "path": [
+       "craft-1.8"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Count named makers by material and region in the Met Open Access table. Then change the counting rule and see how workshops, women and colonised peoples drop out of the record."
+       ]
+      ],
+      "after": "93233d131bd73eb4f9da7ecfd3133dbbe320e562fecb76bcae99826b4677173a"
+     },
+     {
+      "path": [
+       "craft-1.8"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "a66c1acb0bf2da64c0e126b28e616b935596a8bdb0bb8dc691901371281b2afe"
+     },
+     {
+      "path": [
+       "craft-1.8",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 1,
+      "count": 5,
+      "before": [],
+      "after": "03c631ed59655b4bddf2cd89544180983a591bf9e6a77fbbbe2b0ef5df34460d"
+     },
+     {
+      "path": [
+       "craft-1.9"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 5,
+      "before": [
+       [
+        "pic",
+        "Weave a virtual basket twice: once to a fixed drawing, once by answering each rod as it bends. Then score the steps of four real crafts as planned, found or both. See where Ingold’s claim, that makers follow materials rather than impose form, is strong and where it strains."
+       ]
+      ],
+      "after": "2acbea28c4641eba2010e210e98e651fc42d7b99801f86c48b76acbcc4bd94ec"
+     },
+     {
+      "path": [
+       "_ch",
+       "1"
+      ],
+      "kind": "value",
+      "before": "A crafted thing is an answer to four questions: what is it made of, which tools shaped it, what did the hand decide, and what is it for? This chapter gives a vocabulary that works for a basket, a bowl and a door alike. It looks at risk, at order, at measuring without numbers, and at the makers whom museum labels forget.",
+      "after": "b61883b926d4a87561dc16a27aad2e57df829dc3957d3dcdcf1d331bb94d6201"
+     }
+    ]
+   },
+   "home.json": {
+    "before": "1b9bf95cb7c7015be5c2cafeda0e6bcc9dee72a89bb96ba7d41247c3d36168d6",
+    "after": "c48f388705fd895cc826505a3de33aa3744174201fe1170ff34863780ba6216e",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       126,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+     },
+     {
+      "path": [
+       "collections",
+       126,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+     },
+     {
+      "path": [
+       "collections",
+       126,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 145,
+      "after": "36ebe205bcdfc499a25e6923f4450fa8d48196ceb4fa0ce077d9d8ec4a36926d"
+     },
+     {
+      "path": [
+       "collections",
+       126,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "ae2ebf5fc6f815862054102898e481b2f2be2de93bbdd4fa299435fb274c9960"
+     },
+     {
+      "path": [
+       "collections",
+       126,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        9
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       126,
+       "chapters",
+       0,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+     },
+     {
+      "path": [
+       "collections",
+       126,
+       "chapters",
+       0,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11064,
+      "after": "6d25a3c61295b556f84ad3032f2e8daa6093064f184baee4eccf0b009b590276"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 604,
+      "count": 1,
+      "before": [],
+      "after": "11469fb9d3d7c57afa33617e6d97292646b4c4de4d6cac73e961f23cda11d23f"
+     },
+     {
+      "path": [
+       "planned"
+      ],
+      "kind": "array",
+      "start": 1181,
+      "count": 0,
+      "before": [
+       {
+        "id": "craft-1.9",
+        "col": "craft",
+        "c": 1,
+        "num": "1.9",
+        "kind": "Paper",
+        "name": "The Textility of Making",
+        "deps": [
+         "craft-1.3",
+         "craft-1.5"
+        ],
+        "planned": true,
+        "yr": 2010,
+        "au": "Ingold"
+       }
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "home",
+       "itemCount"
+      ],
+      "kind": "value",
+      "before": 9698,
+      "after": "ef06a3e3dbe5cf048f28865d32b7a25699d4127ba0ba1997781d703c7fbbff84"
+     },
+     {
+      "path": [
+       "home",
+       "vizCount"
+      ],
+      "kind": "value",
+      "before": 9635,
+      "after": "3c6e8808c22aa924bdb995be04e00b282f5981af1106d20d45f61ebbe5fa170c"
+     },
+     {
+      "path": [
+       "home",
+       "edgeCount"
+      ],
+      "kind": "value",
+      "before": 17985,
+      "after": "ca1b7797566e850c3e583a2fbda610a51d5504ca9b0d611a0a3e2770c912d52d"
+     }
+    ]
+   },
+   "index.json": {
+    "before": "a6633ca937f93a7ed5896f592022bfc1c0220038ac8565b06d028943382d38ad",
+    "after": "d4babd2c686ace8023571768284c34b6b06ff5fe91508880dfeba0e933c1bdd2",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       126,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+     },
+     {
+      "path": [
+       "collections",
+       126,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+     },
+     {
+      "path": [
+       "collections",
+       126,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 145,
+      "after": "36ebe205bcdfc499a25e6923f4450fa8d48196ceb4fa0ce077d9d8ec4a36926d"
+     },
+     {
+      "path": [
+       "collections",
+       126,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "ae2ebf5fc6f815862054102898e481b2f2be2de93bbdd4fa299435fb274c9960"
+     },
+     {
+      "path": [
+       "collections",
+       126,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        9
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       126,
+       "chapters",
+       0,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+     },
+     {
+      "path": [
+       "collections",
+       126,
+       "chapters",
+       0,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 9323,
+      "count": 9,
+      "before": [],
+      "after": "67a1101c068881ecc0e1add16f34ad3d715fea26ddaab7feea0de515414cc3a3"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11064,
+      "after": "6d25a3c61295b556f84ad3032f2e8daa6093064f184baee4eccf0b009b590276"
+     }
+    ]
+   },
+   "planned.json": {
+    "before": "660a22f15e88ac45bfe895879dbde34f329840ea7bb3a43249dcd3271d40a199",
+    "after": "d3b23faa12bdd9fdbf76d0ee858cdf3bfef5ed25bdb92b3529d5b9bc715708a3",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "cols",
+       "craft"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 0,
+      "before": [
+       [
+        "1.1",
+        1,
+        8,
+        "Reading a made object: material, tool, hand, use",
+        [],
+        11552,
+        11138
+       ],
+       [
+        "1.2",
+        1,
+        8,
+        "Four ways to give form: take off, add, move, join",
+        [
+         "craft-1.1"
+        ],
+        11584,
+        11117
+       ],
+       [
+        "1.3",
+        1,
+        14,
+        "Workmanship of risk and of certainty (Pye)",
+        [
+         "craft-1.2"
+        ],
+        11616,
+        11128
+       ],
+       [
+        "1.4",
+        1,
+        0,
+        "Measuring without numbers: span, string and dividers",
+        [
+         "craft-1.3"
+        ],
+        11648,
+        11117
+       ],
+       [
+        "1.5",
+        1,
+        0,
+        "The order of work and the point of no return",
+        [
+         "craft-1.2"
+        ],
+        11616,
+        11149
+       ],
+       [
+        "1.6",
+        1,
+        0,
+        "The test piece: change one thing at a time",
+        [
+         "craft-1.5",
+         "stat-13.8"
+        ],
+        11648,
+        11159
+       ],
+       [
+        "1.7",
+        1,
+        5,
+        "Skeuomorphs: one material dressed as another",
+        [
+         "craft-1.1"
+        ],
+        11584,
+        11138
+       ],
+       [
+        "1.8",
+        1,
+        5,
+        "Why the label says “maker unknown”",
+        [
+         "craft-1.1"
+        ],
+        11584,
+        11159
+       ],
+       [
+        "1.9",
+        1,
+        9,
+        "The Textility of Making",
+        [
+         "craft-1.3",
+         "craft-1.5"
+        ],
+        11648,
+        11138,
+        {
+         "y": 2010,
+         "a": "Ingold"
+        }
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     }
+    ]
+   }
+  }
+ }
+}

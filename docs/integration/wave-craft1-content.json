@@ -1,0 +1,24 @@
+{
+  "checkedOn": "2026-12-25",
+  "sourceCommit": "ca70057ccd2a29cbca2e3cf5a5bce8fecda6c9af",
+  "baseManifestSha256": "87f76589cd9452ea1ca67bef93cbdab3d8cab1149cdfb92b701c0b23a222b827",
+  "retainedIdeas": 9698,
+  "addedIdeas": 9,
+  "mergedIdeas": 9707,
+  "addedIds": [
+    "craft-1.1",
+    "craft-1.2",
+    "craft-1.3",
+    "craft-1.4",
+    "craft-1.5",
+    "craft-1.6",
+    "craft-1.7",
+    "craft-1.8",
+    "craft-1.9"
+  ],
+  "changedRetainedItems": [],
+  "snapshotDigest": "51606ef1ff920edaba7e179290bb7f0565bf7b9f617e12aeb556a0c896c0d0a9",
+  "dataDigest": "3b5fd757f827ea36498594a635fff3cf8f87c9897848c4ca3d85a887ec339a5f",
+  "flaggedForVerification": [],
+  "independentAcceptance": "none claimed; author verification only"
+}
