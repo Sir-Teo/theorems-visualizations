@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "acceptedCommit": "f6c4df81be3e675415b6819d9e74bdc6c5e9066d",
-  "snapshotDigest": "e4cdd3b0b1992b91399702a87f6c138cf7ada6dd9a65ee2db79dc52d7e7b8a15",
+  "acceptedCommit": "311f61efb7528efb6353a253155daa01e09341c6",
+  "snapshotDigest": "0cd5220551a5abb5b0f6ce03b3047fca26b2981c66f86275355a0a6cc16974f6",
   "ids": [
     "acct-1.1",
     "acct-1.2",
@@ -2470,6 +2470,19 @@
     "epi-8.8",
     "epi-8.9",
     "epi-9.11",
+    "ethics-1.1",
+    "ethics-1.10",
+    "ethics-1.11",
+    "ethics-1.12",
+    "ethics-1.13",
+    "ethics-1.2",
+    "ethics-1.3",
+    "ethics-1.4",
+    "ethics-1.5",
+    "ethics-1.6",
+    "ethics-1.7",
+    "ethics-1.8",
+    "ethics-1.9",
     "fa-1.10",
     "fa-1.11",
     "fa-1.12",
@@ -9939,12 +9952,12 @@
       "to": "sig-4.4"
     }
   ],
-  "dataDigest": "9b1c80df23e39e9446d2ba929f7ce830bd6ff57b7acbdbb5ae5fb915aa173eb9",
+  "dataDigest": "eff967185386925cfd91ff103e8e04fcd1461a5c6afef18a16ce84e779e1aaaf",
   "sourceReconciliation": {
     "checkedOn": "2026-12-25",
-    "basis": "Source-backed author verification of agri-1; no additional independent review claimed",
-    "evidencePath": "docs/integration/wave-agri1-content.json",
-    "evidenceSha256": "0f8753f0fa072af745501e99b1eb1405daf8158ff6ef3dfcd36bda18f8bedc05",
-    "verificationPath": "docs/verification/wave-agri1.md"
+    "basis": "Source-backed author verification of ethics-1; no additional independent review claimed",
+    "evidencePath": "docs/integration/wave-ethics1-content.json",
+    "evidenceSha256": "ba27b41a369b57d7f8f8046f3e3db7456b855beb0ea5e724dab1dd2c1159c0fb",
+    "verificationPath": "docs/verification/wave-ethics1.md"
   }
 }
