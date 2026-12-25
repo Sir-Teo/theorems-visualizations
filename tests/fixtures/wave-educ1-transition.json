@@ -1,0 +1,1067 @@
+{
+ "sourceCommit": "7d8d4ac59d02fe43d425b64fa966f1d2db0069c7",
+ "addedIds": [
+  "educ-1.1",
+  "educ-1.2",
+  "educ-1.3",
+  "educ-1.4",
+  "educ-1.5",
+  "educ-1.6",
+  "educ-1.7",
+  "educ-1.8",
+  "educ-1.9",
+  "educ-1.10",
+  "educ-1.11"
+ ],
+ "bindings": {
+  "static-pages/accepted.json": {
+   "before": "9e9674360c6f2f7075be8a7f3bfeab71b21b8046e616b2ada230551761204935",
+   "after": "08deddca958cfb0cefe12eed343760735dcf4cef60ddf8d8cf1dd65295792d9b",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "208ff06d8669238dccbb9b9d3d58547bf7a103f4",
+     "after": "9f930749ab84ceee8e88d7d5083b3ae45b6e7eb9ed05ca6231f5eb100896ffbe"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "3019d937ae95dcd5237c870993f1ba8d35fa57d1f541af9426d923afa2cd8399",
+     "after": "2a42cd09bb88e7b8f70d01b03e28c88d8b6216f5bf12b4cd91055dd167b80da8"
+    },
+    {
+     "path": [
+      "ids"
+     ],
+     "kind": "array",
+     "start": 2147,
+     "count": 11,
+     "before": [],
+     "after": "f9852f78b52ecdd7139624bbf445b63d6e40bd3178cab6d8e764fd4e67562632"
+    },
+    {
+     "path": [
+      "dataDigest"
+     ],
+     "kind": "value",
+     "before": "2b9722f19ecbc817274292f68788ae55c06605d11809aafd40d1367d38953939",
+     "after": "5c47f14e21ecd385b43c746da1fe5647135cb93ae56763296a88ae2d441bf303"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "basis"
+     ],
+     "kind": "value",
+     "before": "Source-backed author verification of anthro-1; no additional independent review claimed",
+     "after": "44ae1cdd890c1450d8ac2eb7937c01e7861d9fc40ea0376293bbf23fdf66eb74"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/integration/wave-anthro1-content.json",
+     "after": "fefb6a6010e3060921863f9ce34c762d77f20fe4169afd69c7ae7a96e8c394aa"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "evidenceSha256"
+     ],
+     "kind": "value",
+     "before": "184bc738b7a4276ded3a9095a29a9d93f4452b83a434e50f81d69802ae46efea",
+     "after": "835484ea498bf4ba004a21184fc3896ee4da40ea57fefca22b840895ce923c81"
+    },
+    {
+     "path": [
+      "sourceReconciliation",
+      "verificationPath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-anthro1.md",
+     "after": "17f41ce919825bc1552607d8f4413cb579035c10e6ed73351854054b52c24ef8"
+    }
+   ]
+  },
+  "docs/journeys/targets.json": {
+   "before": "ff8fc9951d9f1e9caabf2d536c79dff503f5097888a9dde4ea074fca64e5e384",
+   "after": "c1ba8d5d4298fa199f67a91dd935d0994caff5de6db81c8491215db8510e8a61",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "acceptedCommit"
+     ],
+     "kind": "value",
+     "before": "208ff06d8669238dccbb9b9d3d58547bf7a103f4",
+     "after": "9f930749ab84ceee8e88d7d5083b3ae45b6e7eb9ed05ca6231f5eb100896ffbe"
+    },
+    {
+     "path": [
+      "snapshotDigest"
+     ],
+     "kind": "value",
+     "before": "3019d937ae95dcd5237c870993f1ba8d35fa57d1f541af9426d923afa2cd8399",
+     "after": "2a42cd09bb88e7b8f70d01b03e28c88d8b6216f5bf12b4cd91055dd167b80da8"
+    }
+   ]
+  },
+  "docs/journeys/plans.json": {
+   "before": "9f156db259b645ab47f3b167c6c5ed69b991b738d026ae40e6abec0f0ceaae80",
+   "after": "3b717f4836bfa34b59fe60aa4715d5c311919cff8e6fbec53834d64dca2113ed",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "authorVerification",
+      "contentDigest"
+     ],
+     "kind": "value",
+     "before": "6b865c2f5ad466bcf117d827f2a4a9f4b115e52bc6b84153ed33105607847860",
+     "after": "b7ff90e24b4160d5c2733d118022ba4082ed7af45b15c379d16a2d7c3c54499c"
+    },
+    {
+     "path": [
+      "authorVerification",
+      "evidencePath"
+     ],
+     "kind": "value",
+     "before": "docs/verification/wave-anthro1.md",
+     "after": "17f41ce919825bc1552607d8f4413cb579035c10e6ed73351854054b52c24ef8"
+    }
+   ]
+  },
+  "curriculum/introductory.json": {
+   "before": "ba11176eba4ce3a32bd9349c2e4eef9a2d05722ea58d4e1b28cdb8aa6ea0660d",
+   "after": "0905f88d8849898c643f9924273fa18dcfec8e590e24ebba22cba8dce46e8e6e",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "3019d937ae95dcd5237c870993f1ba8d35fa57d1f541af9426d923afa2cd8399",
+     "after": "2a42cd09bb88e7b8f70d01b03e28c88d8b6216f5bf12b4cd91055dd167b80da8"
+    }
+   ]
+  },
+  "program/deeper-routes.json": {
+   "before": "d7dda223a1866f3700524f7db64b5753d36e2d27704540d1ecf465afaff1a360",
+   "after": "a7644e051b01e1bb0681cd5971be8e83e03050bace0528d885ffec396fac0d00",
+   "indent": 2,
+   "end": "\n",
+   "edits": [
+    {
+     "path": [
+      "legacySnapshot"
+     ],
+     "kind": "value",
+     "before": "3019d937ae95dcd5237c870993f1ba8d35fa57d1f541af9426d923afa2cd8399",
+     "after": "2a42cd09bb88e7b8f70d01b03e28c88d8b6216f5bf12b4cd91055dd167b80da8"
+    },
+    {
+     "path": [
+      "introductorySha256"
+     ],
+     "kind": "value",
+     "before": "ba11176eba4ce3a32bd9349c2e4eef9a2d05722ea58d4e1b28cdb8aa6ea0660d",
+     "after": "b1b71553790ae30256d20a275ef49f9b5125caa0851b17bf419b912d6d71efa3"
+    }
+   ]
+  }
+ },
+ "data": {
+  "before": "2b9722f19ecbc817274292f68788ae55c06605d11809aafd40d1367d38953939",
+  "after": "e5e7c97a2bb2fbd66f65eec37e6ec305d6661f33c0f46589d549a7478e8c9304",
+  "files": {
+   "col/educ.json": {
+    "before": "c9d532b6dba6c47886040fe628366e1bb31ab6c83c67de387d8009bbd0623cde",
+    "after": "5290cb90df910d7f4b0fc50564fc1b676c4e3d7d4be781662eadc49c461cd1a2",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "educ-1.1"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Run an invented learner through practice, then test at once, after a day and after a month. Choose two schedules so that the one that looks better in practice looks worse later, and state which measurement you would call learning."
+       ]
+      ],
+      "after": "9169b68859ea4bf1537c0b3bd84bbf377c47c403e1043cb76317a4472522fd0b"
+     },
+     {
+      "path": [
+       "educ-1.1"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "2572dd88069b3c8bab3f0bebd56dd73993c48ac2b0a9e9c6f42b5f954efa3a1c"
+     },
+     {
+      "path": [
+       "educ-1.1",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "HPL II ch. 3",
+       "CHLS ch. 1"
+      ],
+      "after": "51e3567b02ed3545666a3c0b266f2af2939e6f2019b1da061ba78af9effceb51"
+     },
+     {
+      "path": [
+       "educ-1.2"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Move the before and after scores of two invented classes. Rank them by final score, by raw gain and by share of the possible gain, and find a case where all three rankings disagree."
+       ]
+      ],
+      "after": "edba01f9f40ff554cace1a1ebe5b1d7089eaf9240e85babbc47d0e86f3afa724"
+     },
+     {
+      "path": [
+       "educ-1.2"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "2f3ff711af7b76f74eece582d75be4ffc85e7774a9488aa9ed618574fa9ae43b"
+     },
+     {
+      "path": [
+       "educ-1.2",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Seifert & Sutton ch. 11",
+       "Standards ch. 5"
+      ],
+      "after": "0ef5c9899082032ed33a86fbabaa72416dfdfe5ddfb510434e81579a844006ad"
+     },
+     {
+      "path": [
+       "educ-1.3"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Rewrite vague aims (“understand volcanoes”) by picking a verb, a condition and a standard. Then sort six pupil answers with each version, and see how far two markers agree before and after your edit."
+       ]
+      ],
+      "after": "e162175a1eeab22c5e5b84de8346f07da262370fcecb7e770f7ed1903a7a96a3"
+     },
+     {
+      "path": [
+       "educ-1.3"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "021e70449440f8ff2702aeeda6d3720982d34d2eb284a15b0ec10e9c01f1c3aa"
+     },
+     {
+      "path": [
+       "educ-1.3",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 7,
+      "before": [
+       "Seifert & Sutton ch. 10"
+      ],
+      "after": "0a8a17c348b93bc5469e83437f4922ea992782e31655352a26dd2187ac1d3c6d"
+     },
+     {
+      "path": [
+       "educ-1.4"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Sort real public-domain examination questions into the levels of the 1956 scheme and of its 2001 revision. Your sorting is compared with a second sorter’s, and you hunt for a “recall” question that is harder than an “analysis” one."
+       ]
+      ],
+      "after": "80d5cb366e4595e097571c2821921e5d53e997a813a66008afc8bf9b943cd4a8"
+     },
+     {
+      "path": [
+       "educ-1.4"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "07efc3b94ed8cf88377e98fd429e211d430c275fe00cd06365f84711202df0a4"
+     },
+     {
+      "path": [
+       "educ-1.4",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "Seifert & Sutton ch. 9–10"
+      ],
+      "after": "3740ab6af50be689fcb9449c3697a2873252307339c36964f182f100175fc2d7"
+     },
+     {
+      "path": [
+       "educ-1.5"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Drag activities and test tasks onto the aims of a short unit; a grid shows aims never practised and tasks never taught. Repair the unit with the fewest changes, then judge what the grid cannot see."
+       ]
+      ],
+      "after": "bfe4fea08f97fe932d0b577f42ee707e1b5951a55bca6a77700e425f4707f5c5"
+     },
+     {
+      "path": [
+       "educ-1.5"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "961502e7e5ae2b3165dd591816dccbf286bdfb657d7b4f6b3cfdc5d672426768"
+     },
+     {
+      "path": [
+       "educ-1.5",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "Seifert & Sutton ch. 10",
+       "CHLS ch. 12"
+      ],
+      "after": "1338b77d2c68005de5b58220e09b81488da067dc7ddab729644b601248c8bf3f"
+     },
+     {
+      "path": [
+       "educ-1.6"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Follow one topic through three layers: the official text, the lessons given and the pupils’ answers. Set invented losses at each step, then use the tables that TIMSS publishes on topics taught to ask where a real gap opens."
+       ]
+      ],
+      "after": "72e3571471989b78f2f63cc714e3e2d63b776c2ee43d4a8a21cc9bb1cb99f361"
+     },
+     {
+      "path": [
+       "educ-1.6"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "95c46a17186d3e7674ed5ca0ceee767f375d7b0784d4b1d4a260a5cff30f5733"
+     },
+     {
+      "path": [
+       "educ-1.6",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 5,
+      "before": [
+       "HPL II ch. 7"
+      ],
+      "after": "b780546050962aabc445eebc233c6b3919a2819f67a4e39c491634318f6e1230"
+     },
+     {
+      "path": [
+       "educ-1.7"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Place eight tasks on a scale from near to far from what was practised, bet on which will improve, and compare with published results on practice in chess, music and memory training. Decide how much evidence “it trains the mind” would need."
+       ]
+      ],
+      "after": "621048864af159eb18df31c619b5c41b6aea8d3d22856dbed23ed494085778f3"
+     },
+     {
+      "path": [
+       "educ-1.7"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 2,
+      "before": [],
+      "after": "fbdffa41e6a4c21748d4854cf0171302dcd17b5b57e69c405964f47cdf32cdda"
+     },
+     {
+      "path": [
+       "educ-1.7",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 7,
+      "before": [
+       "HPL II ch. 5",
+       "CHLS ch. 2"
+      ],
+      "after": "b1d12722a3980938c9d8eb3cb0224ce863629078185494a91ffc01518d37c2fb"
+     },
+     {
+      "path": [
+       "educ-1.8"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Repeat the core of the 1901 test: practise judging the area of rectangles, then judge other shapes and sizes. Compare your gain on each with the published pattern, and test the claim that school subjects train general powers."
+       ]
+      ],
+      "after": "51791108c740c46c8a67bfa64fac3b5b3ea426c8b71f8e9c73398e045f588c45"
+     },
+     {
+      "path": [
+       "educ-1.8"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "bf90dc22295a0b63efe5545816cc7fef5756601f6f3ae5064b026b2a7a416a7f"
+     },
+     {
+      "path": [
+       "educ-1.8",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 3,
+      "before": [
+       "HPL II ch. 5"
+      ],
+      "after": "34f87d022ab6d9f32269d8faba451031a87fdd6a1e17f2dea8a80d7e2707ec8c"
+     },
+     {
+      "path": [
+       "educ-1.9"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Code short scenes from public-domain accounts of childhood: who shows, who tells, who corrects, who watches. Build a profile for cooking, herding, weaving and a school lesson, and find what a school does that the others do not."
+       ]
+      ],
+      "after": "cfff3b8cd8c708442c59f5ee44bd6950c38b97331f2b83efc2c04d6826c50e79"
+     },
+     {
+      "path": [
+       "educ-1.9"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "6285fab86adb9727523e76ed26e0dc401bdf680c598c18e98313ebf2b556f0f5"
+     },
+     {
+      "path": [
+       "educ-1.9",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 8,
+      "before": [
+       "CHLS ch. 7",
+       "HPL II ch. 2"
+      ],
+      "after": "1b422e7514ffcac559c6f8facafd06fcea5af17831ac68e09a4b93ee976dddeb"
+     },
+     {
+      "path": [
+       "educ-1.10"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "A tailor’s apprentice can see the seam; a pupil cannot see how a good writer decides. Mark the hidden decisions in an expert’s commentary on one paragraph, then rebuild the lesson from modelling, coaching and fading cards and test which decisions a beginner can now make alone."
+       ]
+      ],
+      "after": "16773591ac69151372ce29eb92e6f2338329fa5e8142183ece183efea3f33914"
+     },
+     {
+      "path": [
+       "educ-1.10"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "b895f3f10e6c8f6e51b34954a725e4feaad38a8275b362cd3bec9bfccec4f07c"
+     },
+     {
+      "path": [
+       "educ-1.10",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 6,
+      "before": [
+       "CHLS ch. 8"
+      ],
+      "after": "d422d101de06d0155bf3e909f6b96a96c9911f38c595f1dcd67afa39408e0b31"
+     },
+     {
+      "path": [
+       "educ-1.11"
+      ],
+      "kind": "object",
+      "start": 0,
+      "count": 1,
+      "before": [
+       [
+        "pic",
+        "Search the open text for “experience”, “habit” and “growth” and code twenty passages for what Dewey accepts and what he rejects. Use your coding to judge three classroom scenes that all claim to be “learning by doing”."
+       ]
+      ],
+      "after": "96ca3e0c04a5792281fac89e3b4e365c2263315bb0e185727ab7771b687e9b1a"
+     },
+     {
+      "path": [
+       "educ-1.11"
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 3,
+      "before": [],
+      "after": "25d7567e619130a8f95ddbcfb1769422628fca0d3671128a3c5184a64659a793"
+     },
+     {
+      "path": [
+       "educ-1.11",
+       "refs"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 4,
+      "before": [
+       "Seifert & Sutton ch. 2"
+      ],
+      "after": "e22ef87859b0be981333638138a25e40ba13bcdcdee7df4513c3adccc92f11f9"
+     },
+     {
+      "path": [
+       "_ch",
+       "1"
+      ],
+      "kind": "value",
+      "before": "Learning is a lasting change in what someone knows or can do, and it cannot be seen directly. We infer it from performance, which is easily flattered by a kind test or a recent lesson. This chapter builds the first tools: how to state an aim, how to line up aim, task and check, and how to tell learning from a good day. It also looks at learning far away from any school.",
+      "after": "5080bf9392345c47b0cd34ff6b432429a9401f299ff4e7f85f18e10ab7d7a4fd"
+     }
+    ]
+   },
+   "home.json": {
+    "before": "df6cd2d5f57494979e58782adf54b00e4c29ae8bf6dd1db8577959b622f08b5d",
+    "after": "06a93c77a072bdf230ca2594b9b6d1b04b5c42e985f429f19705d67dfce48549",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       118,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "collections",
+       118,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "collections",
+       118,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 143,
+      "after": "dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6"
+     },
+     {
+      "path": [
+       "collections",
+       118,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "15f830d21e919c3629aba633cfff6954d9a20fed6e5742686014aa8662df9ed7"
+     },
+     {
+      "path": [
+       "collections",
+       118,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        11
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       118,
+       "chapters",
+       0,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "collections",
+       118,
+       "chapters",
+       0,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11162,
+      "after": "23528faca474b14fa02787b122b4417891fccb554a21a228fa04b3e7ee178878"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 566,
+      "count": 2,
+      "before": [],
+      "after": "244917fc5bea1ca1d622c3eded92fdaf6a16cbd65a424245e714e0bdcbee16f7"
+     },
+     {
+      "path": [
+       "planned"
+      ],
+      "kind": "array",
+      "start": 1057,
+      "count": 0,
+      "before": [
+       {
+        "id": "educ-1.8",
+        "col": "educ",
+        "c": 1,
+        "num": "1.8",
+        "kind": "Paper",
+        "name": "Improvement in one mental function and other functions",
+        "deps": [
+         "educ-1.7"
+        ],
+        "planned": true,
+        "yr": 1901,
+        "au": "Woodworth & Thorndike"
+       },
+       {
+        "id": "educ-1.11",
+        "col": "educ",
+        "c": 1,
+        "num": "1.11",
+        "kind": "Paper",
+        "name": "Democracy and Education",
+        "deps": [
+         "educ-1.9"
+        ],
+        "planned": true,
+        "yr": 1916,
+        "au": "Dewey"
+       }
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "home",
+       "itemCount"
+      ],
+      "kind": "value",
+      "before": 9600,
+      "after": "5ff9c44401cc8e764b6fdb8f658305912b775d6616756ed41da7e9073bc15fd0"
+     },
+     {
+      "path": [
+       "home",
+       "vizCount"
+      ],
+      "kind": "value",
+      "before": 9537,
+      "after": "0c921bbabc0503bc23abfa92b5a4dab3c14f362b16096238fb4a71c279bc0eeb"
+     },
+     {
+      "path": [
+       "home",
+       "edgeCount"
+      ],
+      "kind": "value",
+      "before": 17873,
+      "after": "2b2ac07813fde25641019289246d80a85054b31d93cd9dd4d8f4a3e717a017e1"
+     }
+    ]
+   },
+   "index.json": {
+    "before": "cb93f948260d80edb13c3d0d4fc7ef921259ceb98341fdcbb48f0b28ce7ac4d2",
+    "after": "b5b13c8cb602a69e35cb31ab7aa9f1c942db37f302327e1a3fbd7ae2330f3874",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "collections",
+       118,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "collections",
+       118,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "collections",
+       118,
+       "planned"
+      ],
+      "kind": "value",
+      "before": 143,
+      "after": "dbb1ded63bc70732626c5dfe6c7f50ced3d560e970f30b15335ac290358748f6"
+     },
+     {
+      "path": [
+       "collections",
+       118,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 2,
+      "count": 1,
+      "before": [],
+      "after": "15f830d21e919c3629aba633cfff6954d9a20fed6e5742686014aa8662df9ed7"
+     },
+     {
+      "path": [
+       "collections",
+       118,
+       "chapters",
+       0
+      ],
+      "kind": "object",
+      "start": 5,
+      "count": 0,
+      "before": [
+       [
+        "planned",
+        11
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     },
+     {
+      "path": [
+       "collections",
+       118,
+       "chapters",
+       0,
+       "count"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "collections",
+       118,
+       "chapters",
+       0,
+       "viz"
+      ],
+      "kind": "value",
+      "before": 0,
+      "after": "4fc82b26aecb47d2868c4efbe3581732a3e7cbcc6c2efb32062c08170a05eeb8"
+     },
+     {
+      "path": [
+       "items"
+      ],
+      "kind": "array",
+      "start": 8921,
+      "count": 11,
+      "before": [],
+      "after": "f5db808dcfd28a813d1c0110f02d81d044d8a8c9314591d6bde589af18e098a7"
+     },
+     {
+      "path": [
+       "plannedCount"
+      ],
+      "kind": "value",
+      "before": 11162,
+      "after": "23528faca474b14fa02787b122b4417891fccb554a21a228fa04b3e7ee178878"
+     }
+    ]
+   },
+   "planned.json": {
+    "before": "04a43bd1a2a0106c37eda715be8b21c39d796a5310f9f1680a12559900ad7bd1",
+    "after": "55d05b21305c3d1991ee00286bb4696495b456ac33d2ecde284cdc7498bb2275",
+    "indent": 0,
+    "end": "",
+    "edits": [
+     {
+      "path": [
+       "cols",
+       "educ"
+      ],
+      "kind": "array",
+      "start": 0,
+      "count": 0,
+      "before": [
+       [
+        "1.1",
+        1,
+        8,
+        "Learning is not the same as performance",
+        [
+         "psych-9.8"
+        ],
+        6996,
+        11486
+       ],
+       [
+        "1.2",
+        1,
+        1,
+        "Gain, status and normalised gain",
+        [
+         "educ-1.1"
+        ],
+        7028,
+        11454
+       ],
+       [
+        "1.3",
+        1,
+        0,
+        "Writing a learning aim that can be checked",
+        [],
+        6996,
+        11507
+       ],
+       [
+        "1.4",
+        1,
+        4,
+        "Bloom’s taxonomy: is it really a ladder? (contested)",
+        [
+         "educ-1.3"
+        ],
+        7028,
+        11517
+       ],
+       [
+        "1.5",
+        1,
+        14,
+        "Aligning aim, activity and check",
+        [
+         "educ-1.3"
+        ],
+        7028,
+        11538
+       ],
+       [
+        "1.6",
+        1,
+        8,
+        "Intended, taught and attained curriculum",
+        [
+         "educ-1.5"
+        ],
+        7060,
+        11528
+       ],
+       [
+        "1.7",
+        1,
+        5,
+        "Transfer: does learning travel?",
+        [
+         "educ-1.1"
+        ],
+        7028,
+        11475
+       ],
+       [
+        "1.8",
+        1,
+        9,
+        "Improvement in one mental function and other functions",
+        [
+         "educ-1.7"
+        ],
+        7060,
+        11465,
+        {
+         "y": 1901,
+         "a": "Woodworth & Thorndike"
+        }
+       ],
+       [
+        "1.9",
+        1,
+        5,
+        "Learning by joining in",
+        [
+         "educ-1.1"
+        ],
+        7028,
+        11496
+       ],
+       [
+        "1.10",
+        1,
+        8,
+        "Cognitive apprenticeship: making thinking visible",
+        [
+         "educ-1.9"
+        ],
+        7060,
+        11486
+       ],
+       [
+        "1.11",
+        1,
+        9,
+        "Democracy and Education",
+        [
+         "educ-1.9"
+        ],
+        7060,
+        11507,
+        {
+         "y": 1916,
+         "a": "Dewey"
+        }
+       ]
+      ],
+      "after": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+     }
+    ]
+   }
+  }
+ }
+}
